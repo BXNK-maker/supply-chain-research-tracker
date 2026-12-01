@@ -2,6 +2,14 @@
 
 This file is auto-generated from daily discussion notes.
 
+## 2026-12
+_1 notes. Highlights: The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large_
+
+### Week 2026-W49
+_1 notes. Highlights: The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large_
+
+- [2026-12-01](/discussions/daily/2026-12-01) — The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large
+
 ## 2026-11
 _8 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-; Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
 
@@ -28,11 +36,3 @@ _3 notes. Highlights: Today’s batch of papers showcases a strong, cohesive foc
 _1 notes. Highlights: Today’s research papers showcase a clear intersection between **large-scale combinatorial optimization, machine learning_
 
 - [2026-11-01](/discussions/daily/2026-11-01) — Today’s research papers showcase a clear intersection between **large-scale combinatorial optimization, machine learning
-
-## 2026-10
-_1 notes. Highlights: Today's batch of papers showcases a unifying theme: **the tension between structural constraints and flexible generaliza_
-
-### Week 2026-W44
-_1 notes. Highlights: Today's batch of papers showcases a unifying theme: **the tension between structural constraints and flexible generaliza_
-
-- [2026-10-31](/discussions/daily/2026-10-31) — Today's batch of papers showcases a unifying theme: **the tension between structural constraints and flexible generaliza

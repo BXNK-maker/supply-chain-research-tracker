@@ -4,15 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "GLIDE: Scalable and Event-Aware Inductive Forecasting over Evolving Logistics Graphs"
-description: "Accurate order volume forecasting at scale-effect hotspots is crucial for efficient order pooling in on-demand food delivery platforms, but is hindered by dynamic topologies, scale-volume heterogeneity, and event-driven disruptions. To address these challenges, this paper presents GLIDE, a production-ready framework that models evolving logistics graphs in a scalable latent space. GLIDE introduces a Graph-Guided Latent Aggregation mechanism that dynamically projects varying physical subgraphs into a fixed-size, semantically stable latent space via differentiable sparse assignment, effectively adapting to heterogeneous demand regimes and exogenous shifts."
+description: "The paper presents GLIDE, a production-ready framework for scalable and event-aware inductive forecasting over evolving logistics graphs in on-demand food delivery platforms. It addresses key challenges such as dynamic topologies, scale-volume heterogeneity, and event-driven disruptions by employing a graph-guided latent aggregation mechanism that projects varying physical subgraphs into a fixed-size latent space. This design allows accurate order volume forecasting at scale-effect hotspots while overcoming computational bottlenecks and prediction bias."
 resource: "https://arxiv.org/abs/2611.23942"
 tags:
-  - "time-series"
   - "demand-forecasting"
-  - "fleet-scheduling"
-  - "last-mile-delivery"
-  - "retail-automation"
-timestamp: "2026-11-30T16:27:37Z"
+  - "time-series"
+  - "machine-learning"
+timestamp: "2026-12-01T23:22:52Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -40,8 +38,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-11-30T16:27:37Z"
-created_at: "2026-11-30T16:27:37Z"
+processed_at: "2026-12-01T23:22:52Z"
+created_at: "2026-12-01T23:22:52Z"
 ---
 
 # GLIDE: Scalable and Event-Aware Inductive Forecasting over Evolving Logistics Graphs
@@ -52,21 +50,21 @@ created_at: "2026-11-30T16:27:37Z"
 
 ## Summary
 
-Accurate order volume forecasting at scale-effect hotspots is crucial for efficient order pooling in on-demand food delivery platforms, but is hindered by dynamic topologies, scale-volume heterogeneity, and event-driven disruptions. To address these challenges, this paper presents GLIDE, a production-ready framework that models evolving logistics graphs in a scalable latent space. GLIDE introduces a Graph-Guided Latent Aggregation mechanism that dynamically projects varying physical subgraphs into a fixed-size, semantically stable latent space via differentiable sparse assignment, effectively adapting to heterogeneous demand regimes and exogenous shifts.
+The paper presents GLIDE, a production-ready framework for scalable and event-aware inductive forecasting over evolving logistics graphs in on-demand food delivery platforms. It addresses key challenges such as dynamic topologies, scale-volume heterogeneity, and event-driven disruptions by employing a graph-guided latent aggregation mechanism that projects varying physical subgraphs into a fixed-size latent space. This design allows accurate order volume forecasting at scale-effect hotspots while overcoming computational bottlenecks and prediction bias.
 
 ## Key Contributions
 
-- Introduces GLIDE, a production-ready framework for scalable and event-aware inductive forecasting over evolving logistics graphs in on-demand food delivery platforms.
-- Proposes a Graph-Guided Latent Aggregation mechanism to dynamically project varying physical subgraphs into a fixed-size, semantically stable latent space via differentiable sparse assignment.
-- Addresses dynamic topology, scale-volume heterogeneity, and event-driven disruptions in large-scale logistics networks.
+- Proposed GLIDE, a production-ready framework for inductive forecasting over evolving logistics graphs in on-demand food delivery.
+- Introduced a Graph-Guided Latent Aggregation mechanism to project varying physical subgraphs into a fixed-size, semantically stable latent space via differentiable sparse assignment.
+- Addressed dynamic topologies, scale-volume heterogeneity, and event-driven disruptions in large-scale logistics networks.
 
 ## Archivist Review
 
-Applied strict filtering standards to reject paper-local framework titles and hyper-specific modulation tuning questions, ensuring the vault only retains widely reusable concepts and generalizable bottlenecks.
+The proposed framework GLIDE and its associated open question are specific to logistics demand forecasting and on-demand food delivery rather than representing broadly reusable foundational primitives or core research bottlenecks. Therefore, both candidates have been rejected to maintain vault selectivity.
 
 ### Rejected Candidates
-- [concept] GLIDE (`glide`) - paper_local: GLIDE is a specific end-to-end framework and system name tailored for on-demand food delivery scale-effect hotspot forecasting rather than a broadly reusable methodological primitive.
-- [open_question] Event Knowledge Bank Calibration (`llm-event-knowledge-bank-calibration`) - low_impact: The calibration of LLM-distilled event impact vectors is too specific to the prompt's particular event modulation component and does not represent a broadly enduring research challenge.
+- [concept] GLIDE (`glide`) - not_reusable: Specific application framework for logistics order forecasting rather than a broadly reusable machine learning primitive.
+- [open_question] LLM Event Knowledge Calibration (`llm-event-knowledge-calibration-logistics`) - low_impact: Domain-specific calibration issue for logistics event knowledge banks rather than a foundational open bottleneck in machine learning.
 
 ## Links
 

@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Technology-Enabled Fuel Supply Chain Resilience: An Integrated Information System for Real-Time Monitoring and Decision Support"
-description: "This study evaluates and extends a transactional information system for fuel supply chain logistics to enhance real-time monitoring and decision support. By comparing a source-derived baseline (R0) with a revised SQL Server system (R1) across twelve scenarios, the authors demonstrate significant reductions in integration defect rates alongside the introduction of stock-movement records, automated alerts, and recovery controls. While technical data integration and reporting accuracy improved, national weekly demand forecasting did not significantly outperform the previous-year baseline, and organizational benefits from simulations relied heavily on modelling assumptions."
+description: "This study evaluates and extends a transactional information system for fuel logistics, comparing a baseline system (R0) against a revised SQL Server architecture (R1) across twelve scenarios using synthetic transactions and public US energy data. The revised system (R1) successfully reduces integration defect rates and introduces stock-movement records, automated alerts, and recovery controls. However, demand forecasting models did not outperform historical means, and organizational benefits like reduced replenishment delays were observed via simulation rather than operational settings."
 resource: "https://arxiv.org/abs/2611.25542"
 tags:
   - "demand-forecasting"
   - "time-series"
-timestamp: "2026-11-30T16:27:25Z"
+timestamp: "2026-12-01T23:22:42Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-11-30T16:27:25Z"
-created_at: "2026-11-30T16:27:25Z"
+processed_at: "2026-12-01T23:22:42Z"
+created_at: "2026-12-01T23:22:42Z"
 ---
 
 # Technology-Enabled Fuel Supply Chain Resilience: An Integrated Information System for Real-Time Monitoring and Decision Support
@@ -43,25 +43,24 @@ created_at: "2026-11-30T16:27:25Z"
 
 ## Summary
 
-This study evaluates and extends a transactional information system for fuel supply chain logistics to enhance real-time monitoring and decision support. By comparing a source-derived baseline (R0) with a revised SQL Server system (R1) across twelve scenarios, the authors demonstrate significant reductions in integration defect rates alongside the introduction of stock-movement records, automated alerts, and recovery controls. While technical data integration and reporting accuracy improved, national weekly demand forecasting did not significantly outperform the previous-year baseline, and organizational benefits from simulations relied heavily on modelling assumptions.
+This study evaluates and extends a transactional information system for fuel logistics, comparing a baseline system (R0) against a revised SQL Server architecture (R1) across twelve scenarios using synthetic transactions and public US energy data. The revised system (R1) successfully reduces integration defect rates and introduces stock-movement records, automated alerts, and recovery controls. However, demand forecasting models did not outperform historical means, and organizational benefits like reduced replenishment delays were observed via simulation rather than operational settings.
 
 ## Key Contributions
 
-- Evaluated and extended a transactional information system for fuel supply chain resilience across twelve evaluation scenarios using synthetic transactions and public US energy data.
-- Demonstrated that the revised SQL Server system (R1) reduced integration defect rates from 2.90-3.46 percent (R0 baseline) to 0.14-0.49 percent.
-- Introduced stock-movement records, automated alerts, and recovery controls into the fuel logistics architecture.
-- Distinguished experimentally measured information-system performance improvements from simulated organizational outcomes in supply chain disruption scenarios.
+- Proposed a revised transactional information system architecture (R1) for fuel logistics that improves data integration, reporting accuracy, and stock-movement traceability compared to baseline systems.
+- Reduced integration defect rates from 2.90-3.46% (R0) to 0.14-0.49% (R1) across controlled SQL Server tests and twelve evaluation scenarios.
+- Demonstrated through simulation that traceable inventory records, automated alerts, and recovery controls can mitigate manual workload and replenishment delays, while noting that demand forecasting methods did not significantly outperform historical means.
 
 ## Limitations
 
-Demand forecasting methods did not significantly outperform the previous-year mean, and simulated organizational improvements in manual workload and replenishment delays depended heavily on modelling assumptions rather than operational observations.
+Demand forecasting methods failed to significantly outperform the previous-year mean, and simulated organizational benefits regarding manual workload and replenishment delays depend on modelling assumptions rather than direct operational settings.
 
 ## Archivist Review
 
-All candidate items were reviewed against vault standards. The single proposed open question represents routine application-level future work (deploying in operational settings and adding features) rather than a foundational or widely applicable ML research bottleneck. Therefore, no items were approved for the permanent vault.
+Applied strict scarcity and generality standards. The paper presents a domain-specific transactional information system for fuel supply chain logistics and database performance evaluation rather than a transferable machine learning methodology, architectural pattern, or foundational research question. Therefore, no standalone concepts, datasets, or open questions were approved.
 
 ### Rejected Candidates
-- [open_question] Operational Evaluation and Automatic Measurements (`operational-user-evaluation-and-automatic-measurements`) - other: Boilerplate future work requesting operational deployment and feature extensions without addressing a core algorithmic bottleneck.
+- [open_question] Operational Field Evaluation and User Studies (`operational-field-evaluation-fuel-logistics`) - not_reusable: Routine call for future field testing and user studies specific to a domain-specific IT system rather than a core machine learning bottleneck.
 
 ## Links
 

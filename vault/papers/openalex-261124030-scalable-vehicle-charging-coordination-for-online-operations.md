@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Scalable Vehicle Charging Coordination for Online Operations: A Column Generation Approach"
-description: "This paper investigates coordinated electric vehicle charging scheduling for long-haul freight transport to mitigate congestion and waiting times during online operations. The authors formulate the problem as a set partitioning model and solve it using a column generation framework equipped with a label-correcting algorithm and pruning strategies. Empirical evaluation using Swedish freight telematics data demonstrates that the approach scales to 1000 vehicles within seconds and significantly reduces vehicle downtime compared to uncoordinated baselines."
+description: "The paper addresses the electric vehicle charging scheduling problem for long-haul freight transport by proposing a scalable column generation framework with a label-correcting algorithm. Formulated as a set partitioning model, the approach incorporates feasibility and dominance pruning to limit label growth and achieve computational efficiency for online operations. Using freight telematics data from Sweden, the method successfully computes optimized schedules for 1,000 vehicles within seconds, reducing vehicle operation downtime by 78.6% relative to uncoordinated scheduling."
 resource: "https://arxiv.org/abs/2611.24030"
 tags:
   - "fleet-scheduling"
-  - "time-series"
-  - "machine-learning"
-timestamp: "2026-11-30T16:30:49Z"
+  - "vehicle-routing-problem"
+  - "decarbonization"
+timestamp: "2026-12-01T23:24:53Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -35,8 +35,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-11-30T16:30:49Z"
-created_at: "2026-11-30T16:30:49Z"
+processed_at: "2026-12-01T23:24:53Z"
+created_at: "2026-12-01T23:24:53Z"
 ---
 
 # Scalable Vehicle Charging Coordination for Online Operations: A Column Generation Approach
@@ -47,13 +47,17 @@ created_at: "2026-11-30T16:30:49Z"
 
 ## Summary
 
-This paper investigates coordinated electric vehicle charging scheduling for long-haul freight transport to mitigate congestion and waiting times during online operations. The authors formulate the problem as a set partitioning model and solve it using a column generation framework equipped with a label-correcting algorithm and pruning strategies. Empirical evaluation using Swedish freight telematics data demonstrates that the approach scales to 1000 vehicles within seconds and significantly reduces vehicle downtime compared to uncoordinated baselines.
+The paper addresses the electric vehicle charging scheduling problem for long-haul freight transport by proposing a scalable column generation framework with a label-correcting algorithm. Formulated as a set partitioning model, the approach incorporates feasibility and dominance pruning to limit label growth and achieve computational efficiency for online operations. Using freight telematics data from Sweden, the method successfully computes optimized schedules for 1,000 vehicles within seconds, reducing vehicle operation downtime by 78.6% relative to uncoordinated scheduling.
 
 ## Key Contributions
 
-- Formulates the electric vehicle charging scheduling problem for long-haul freight transport as a set partitioning model for online operations.
-- Develops a column generation framework incorporating a label-correcting algorithm with feasibility and dominance pruning to solve large-scale instances efficiently.
-- Demonstrates via freight telematics data from Sweden that the proposed method computes optimized schedules for 1000 vehicles within seconds and reduces vehicle operation downtime by 78.6% compared to uncoordinated scheduling.
+- Formulates an electric vehicle charging scheduling problem for long-haul freight transport as a set partitioning model with a column generation framework and label-correcting algorithm.
+- Demonstrates through theoretical complexity analysis and empirical measurements that feasibility and dominance pruning effectively limit label growth in online operations.
+- Shows using Swedish freight telematics data that the proposed method computes optimized schedules for 1,000 vehicles within seconds and reduces vehicle operation downtime by 78.6% compared to uncoordinated scheduling.
+
+## Archivist Review
+
+No concepts or datasets met the strict novelty and reusability criteria for permanent vault notes.
 
 ## Links
 

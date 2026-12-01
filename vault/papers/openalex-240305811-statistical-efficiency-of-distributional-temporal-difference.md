@@ -4,11 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces"
-description: "This paper investigates the non-asymptotic statistical efficiency of distributional temporal difference (TD) learning for policy evaluation. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), establishing minimax optimal sample complexity bounds under generative and Markovian data-generating processes. To obtain these sharp rates, they introduce a novel Freedman's inequality in Hilbert spaces, which is broadly applicable to infinite-dimensional online learning."
+description: "This paper investigates the non-asymptotic statistical rates of distributional temporal difference (TD) learning for distributional policy evaluation in reinforcement learning. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), establishing minimax optimal sample complexity bounds under generative and Markovian data-generating processes using variance-reduction techniques. To achieve these sharp statistical rates, the paper establishes a novel Freedman's inequality in Hilbert spaces, which is of independent interest for infinite-dimensional online learning problems. Numerical experiments on an inventory management problem validate the theoretical findings."
 resource: "https://arxiv.org/abs/2403.05811"
 tags:
   - "reinforcement-learning"
-timestamp: "2026-11-30T16:27:52Z"
+  - "time-series"
+timestamp: "2026-12-01T23:23:47Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -25,15 +26,16 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "freedmans-inequality-in-hilbert-spaces"
-    description: "A novel Freedman's inequality generalized to Hilbert spaces for analyzing infinite-dimensional online learning problems."
+  - name: "non-parametric-distributional-temporal-difference-learning"
+    description: "A non-parametric distributional temporal difference learning algorithm designed for theoretical analysis of return distributions in reinforcement learning."
 datasets:
   []
 open_questions:
-  []
+  - name: "vanilla-distributional-td-markovian-sample-complexity"
+    description: "Determine whether vanilla (non-variance-reduced) distributional temporal difference learning in the Markovian setting can achieve a tight sample complexity bound matching the variance-reduced variants or classic policy evaluation results."
 skill: "GeneralMLSkill"
-processed_at: "2026-11-30T16:27:52Z"
-created_at: "2026-11-30T16:27:52Z"
+processed_at: "2026-12-01T23:23:47Z"
+created_at: "2026-12-01T23:23:47Z"
 ---
 
 # Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces
@@ -44,25 +46,35 @@ created_at: "2026-11-30T16:27:52Z"
 
 ## Summary
 
-This paper investigates the non-asymptotic statistical efficiency of distributional temporal difference (TD) learning for policy evaluation. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), establishing minimax optimal sample complexity bounds under generative and Markovian data-generating processes. To obtain these sharp rates, they introduce a novel Freedman's inequality in Hilbert spaces, which is broadly applicable to infinite-dimensional online learning.
+This paper investigates the non-asymptotic statistical rates of distributional temporal difference (TD) learning for distributional policy evaluation in reinforcement learning. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), establishing minimax optimal sample complexity bounds under generative and Markovian data-generating processes using variance-reduction techniques. To achieve these sharp statistical rates, the paper establishes a novel Freedman's inequality in Hilbert spaces, which is of independent interest for infinite-dimensional online learning problems. Numerical experiments on an inventory management problem validate the theoretical findings.
 
 ## Key Contributions
 
-- Proposed non-parametric distributional TD learning (NTD) and established minimax optimal sample complexity bounds in tabular MDPs using the supremum 1-Wasserstein distance.
-- Proved that categorical distributional TD learning (CTD) achieves the same non-asymptotic convergence bounds as NTD.
-- Developed variance-reduced variants of NTD and CTD for the Markovian sampling setting, matching state-of-the-art statistical results for classic policy evaluation.
-- Established a novel Freedman's inequality in Hilbert spaces of independent interest for infinite-dimensional online learning problems.
+- Proposed non-parametric distributional temporal difference learning (NTD) and established a minimax optimal sample complexity bound of Õ(ε−2 μ min−1 (1−γ)−3) under a generative model.
+- Revisited categorical distributional TD learning (CTD) and proved matching non-asymptotic convergence bounds.
+- Proposed variance-reduced variants of NTD and CTD for the Markovian setting, matching state-of-the-art statistical results for classic policy evaluation.
+- Established a novel Freedman’s inequality in Hilbert spaces to achieve sharp statistical rates, of independent interest for infinite-dimensional online learning.
+
+## Open Questions & Future Work
+
+- [[vanilla-distributional-td-markovian-sample-complexity]]
 
 ## Key Concepts
 
-- [[freedmans-inequality-in-hilbert-spaces]]: A novel Freedman's inequality generalized to Hilbert spaces for analyzing infinite-dimensional online learning problems.
+- [[non-parametric-distributional-temporal-difference-learning]]: A non-parametric distributional temporal difference learning algorithm designed for theoretical analysis of return distributions in reinforcement learning.
 
 ## Archivist Review
 
-Approved Freedman's inequality in Hilbert spaces as a genuinely novel and reusable theoretical mathematical tool for infinite-dimensional online learning. No other candidates met the rigorous standards for vault inclusion.
+Freedman's Inequality in Hilbert Spaces is already present in the vault, so it was filtered out as a duplicate. Non-Parametric Distributional Temporal Difference Learning is approved as a core theoretical concept. The open question regarding vanilla distributional TD sample complexity is approved as it addresses a precise unresolved algorithmic gap.
 
 ### Approved Concepts
-- Freedman's Inequality in Hilbert Spaces: Establishes a novel concentration inequality for infinite-dimensional online learning problems that is crucial for achieving sharp statistical rates in distributional TD learning.
+- Non-Parametric Distributional Temporal Difference Learning: It is the core algorithmic framework introduced for analyzing the non-asymptotic statistical rates of distributional policy evaluation.
+
+### Approved Open Questions
+- Vanilla Distributional TD Sample Complexity: Resolving this would clarify whether variance reduction is strictly necessary for optimal sample complexity in asynchronous distributional reinforcement learning, streamlining algorithm design for infinite-dimensional distributional policy evaluation.
+
+### Rejected Candidates
+- [concept] Freedman's Inequality in Hilbert Spaces (`freedmans-inequality-in-hilbert-spaces`) - duplicate_existing: Already exists in vault as freedmans-inequality-in-hilbert-spaces.
 
 ## Links
 
