@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "An Exact Branch-Price-and-Cut Algorithm for the Vehicle Routing Problem with Floating Targets"
-description: "This paper proposes an exact branch-price-and-cut algorithm to solve the Vehicle Routing Problem with Floating Targets (VRPFT), where delivery targets can actively move toward vehicles at a bounded speed. The key algorithmic contribution is a novel dominance criterion for the pricing labeling algorithm, leveraging closed-form lower and upper bounds on vehicle trajectory costs. Additionally, a relaxed pruning criterion yields a fast heuristic that matches all certified optima on the benchmark while improving computation time over prior dynamic programming approaches."
+description: "This paper presents an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), where targets can actively move toward vehicles at a bounded speed. The primary technical contribution is a novel dominance criterion for the pricing labeling algorithm based on closed-form lower and upper bounds of trajectory costs, which preserves optimality while outperforming prior exact dynamic programming. Additionally, a relaxed pruning criterion yields a faster heuristic that matches all certified optima on the benchmark instances."
 resource: "https://arxiv.org/abs/2611.34490"
 tags:
   - "vehicle-routing-problem"
   - "combinatorial-optimization"
-timestamp: "2026-12-01T23:23:53Z"
+  - "fleet-scheduling"
+timestamp: "2026-12-03T04:32:16Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -17,7 +18,6 @@ author:
   - literal: "Anoop Bhat"
   - literal: "Zhongqiang Ren"
   - literal: "Howie Choset"
-  - literal: ""
 issued:
   date-parts:
     - [2026, 11, 25]
@@ -34,37 +34,33 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:23:53Z"
-created_at: "2026-12-01T23:23:53Z"
+processed_at: "2026-12-03T04:32:16Z"
+created_at: "2026-12-03T04:32:16Z"
 ---
 
 # An Exact Branch-Price-and-Cut Algorithm for the Vehicle Routing Problem with Floating Targets
 
-**Authors**: Michał Paradowski, Anoop Bhat, Zhongqiang Ren, Howie Choset, 
+**Authors**: Michał Paradowski, Anoop Bhat, Zhongqiang Ren, Howie Choset
 **Date**: 2026-11-25
 **Paper ID**: [openalex:2611.34490](https://arxiv.org/abs/2611.34490)
 
 ## Summary
 
-This paper proposes an exact branch-price-and-cut algorithm to solve the Vehicle Routing Problem with Floating Targets (VRPFT), where delivery targets can actively move toward vehicles at a bounded speed. The key algorithmic contribution is a novel dominance criterion for the pricing labeling algorithm, leveraging closed-form lower and upper bounds on vehicle trajectory costs. Additionally, a relaxed pruning criterion yields a fast heuristic that matches all certified optima on the benchmark while improving computation time over prior dynamic programming approaches.
+This paper presents an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), where targets can actively move toward vehicles at a bounded speed. The primary technical contribution is a novel dominance criterion for the pricing labeling algorithm based on closed-form lower and upper bounds of trajectory costs, which preserves optimality while outperforming prior exact dynamic programming. Additionally, a relaxed pruning criterion yields a faster heuristic that matches all certified optima on the benchmark instances.
 
 ## Key Contributions
 
-- Proposed an exact branch-price-and-cut algorithm to solve the Vehicle Routing Problem with Floating Targets (VRPFT) exactly.
-- Developed a novel dominance criterion for the pricing labeling algorithm using closed-form lower and upper bounds on vehicle trajectory costs.
-- Introduced a relaxed pruning criterion that yields a faster heuristic matching every certified optimum on the benchmark.
-
-## Limitations
-
-Limitations are not explicitly detailed in the abstract, but focus on exact and heuristic solution times for floating target routing.
+- Proposed an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT).
+- Developed a novel dominance criterion for the pricing labeling algorithm utilizing closed-form bounds on trajectory costs.
+- Demonstrated lower computation time compared to prior exact dynamic programming approaches on identical hardware.
+- Introduced a relaxed aggressive pruning heuristic that matches every certified optimum on benchmark instances while running faster.
 
 ## Archivist Review
 
-The proposed concept and open question are highly specific to operations research and vehicle routing problems with floating targets rather than broad machine learning methodology. Therefore, both candidates are rejected to maintain vault focus on general machine learning techniques and core algorithmic paradigms.
+The paper introduces an exact branch-price-and-cut algorithm for a specific variant of the vehicle routing problem with moving targets. While solid operationally, the problem formulation and algorithms are specific to combinatorial optimization and routing rather than general machine learning methods or architectures suitable for a permanent ML knowledge vault.
 
 ### Rejected Candidates
-- [concept] Vehicle Routing Problem with Floating Targets (`vehicle-routing-problem-with-floating-targets`) - not_reusable: This is a domain-specific combinatorial optimization problem variant rather than a general machine learning mechanism or reusable architectural pattern.
-- [open_question] Target-Specific Dominance and Time Windows (`dominance-test-and-time-windows-vrpft`) - low_impact: This open question is extremely narrow and specific to branch-price-and-cut algorithms for the vehicle routing problem with floating targets.
+- [concept] Vehicle Routing Problem with Floating Targets (`vehicle-routing-problem-with-floating-targets`) - low_impact: Domain-specific combinatorial optimization problem variant rather than a general machine learning method, architectural pattern, or recurring algorithmic technique.
 
 ## Links
 

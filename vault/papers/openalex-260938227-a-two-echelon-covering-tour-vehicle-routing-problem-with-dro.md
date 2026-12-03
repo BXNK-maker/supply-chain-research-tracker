@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A two-echelon covering tour vehicle routing problem with drones for post-disaster relief"
-description: "The paper introduces the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) to optimize post-disaster relief distribution using trucks and drones. In the first echelon, trucks transport supplies and drones from a central depot to satellites; in the second echelon, drones launched from satellites deliver supplies to victim clusters. To solve this mixed integer linear program, the authors propose a hybrid metaheuristic, GRASP-ILS-PR, which integrates greedy randomized adaptive search, iterated local search, and path relinking. Experiments on a new benchmark set of 110 instances demonstrate that the proposed metaheuristic matches or improves upon commercial solver solutions efficiently while providing robust performance across different fleet configurations."
+description: "This paper introduces the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) to optimize post-disaster relief distribution via a multi-echelon fleet of trucks and drones. The authors formulate the problem as a mixed integer linear program and develop a hybrid metaheuristic, GRASP-ILS-PR, which integrates greedy randomized construction, iterated local search, and path relinking. Evaluated on a new benchmark suite of 110 instances, GRASP-ILS-PR successfully matches known optimal solutions and outperforms commercial solvers on larger problem instances. Furthermore, comparative fleet analyses reveal that deploying many small trucks achieves more rapid and equitable delivery of critical supplies to affected populations than relying on a few large trucks."
 resource: "https://arxiv.org/abs/2609.38227"
 tags:
   - "vehicle-routing-problem"
-  - "last-mile-delivery"
   - "combinatorial-optimization"
-timestamp: "2026-12-01T23:24:03Z"
+  - "fleet-scheduling"
+  - "autonomous-delivery"
+timestamp: "2026-12-03T04:34:33Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,10 +32,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "victim-centric-uncertainty-humanitarian-routing"
+    description: "Future work should investigate optimizing victim-centered measures directly, explicitly accounting for uncertainty in travel times, demands, and road conditions, relaxing synchronization constraints between trucks and drones, integrating satellite location decisions into the model, and validating approaches on real-world disaster data."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:24:03Z"
-created_at: "2026-12-01T23:24:03Z"
+processed_at: "2026-12-03T04:34:33Z"
+created_at: "2026-12-03T04:34:33Z"
 ---
 
 # A two-echelon covering tour vehicle routing problem with drones for post-disaster relief
@@ -45,13 +47,28 @@ created_at: "2026-12-01T23:24:03Z"
 
 ## Summary
 
-The paper introduces the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) to optimize post-disaster relief distribution using trucks and drones. In the first echelon, trucks transport supplies and drones from a central depot to satellites; in the second echelon, drones launched from satellites deliver supplies to victim clusters. To solve this mixed integer linear program, the authors propose a hybrid metaheuristic, GRASP-ILS-PR, which integrates greedy randomized adaptive search, iterated local search, and path relinking. Experiments on a new benchmark set of 110 instances demonstrate that the proposed metaheuristic matches or improves upon commercial solver solutions efficiently while providing robust performance across different fleet configurations.
+This paper introduces the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) to optimize post-disaster relief distribution via a multi-echelon fleet of trucks and drones. The authors formulate the problem as a mixed integer linear program and develop a hybrid metaheuristic, GRASP-ILS-PR, which integrates greedy randomized construction, iterated local search, and path relinking. Evaluated on a new benchmark suite of 110 instances, GRASP-ILS-PR successfully matches known optimal solutions and outperforms commercial solvers on larger problem instances. Furthermore, comparative fleet analyses reveal that deploying many small trucks achieves more rapid and equitable delivery of critical supplies to affected populations than relying on a few large trucks.
 
 ## Key Contributions
 
-- Introduced the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) for post-disaster relief supply distribution.
-- Formulated the problem as a mixed integer linear program and developed a hybrid metaheuristic (GRASP-ILS-PR) combining greedy randomized construction, iterated local search, and path relinking.
-- Evaluated GRASP-ILS-PR on a new benchmark set of 110 instances, finding all known optimal solutions within 30 seconds and improving on commercial solver solutions by up to 11% on larger instances with 50 satellites.
+- Introduced the two-echelon covering tour vehicle routing problem with drones (2E-CTVRP) for post-disaster relief logistics.
+- Formulated the 2E-CTVRP as a mixed integer linear program and proposed a hybrid metaheuristic combining greedy randomized adaptive search, iterated local search, and path relinking (GRASP-ILS-PR).
+- Evaluated GRASP-ILS-PR on a new benchmark set of 110 instances, finding all known optimal solutions within 30 seconds and improving on commercial solver solutions by up to 11% on larger instances.
+- Demonstrated through fleet configuration analysis that a larger number of small trucks provides earlier and more equitable relief delivery compared to fewer large trucks.
+
+## Open Questions & Future Work
+
+- [[victim-centric-uncertainty-humanitarian-routing]]
+
+## Archivist Review
+
+Applied strict criteria for concepts, datasets, and open questions. No concepts or datasets qualified as sufficiently novel or reusable for the permanent vault. The open question touches upon standard deterministic-to-stochastic and objective-formulation extensions in humanitarian routing, but is rejected due to low distinctiveness relative to existing routing research challenges.
+
+### Approved Open Questions
+- Uncertainty and Victim-Centric Humanitarian Routing: Extends current deterministic multi-modal routing models towards robust, victim-centric, and operationally flexible humanitarian logistics frameworks.
+
+### Rejected Candidates
+- [open_question] Uncertainty and Victim-Centric Humanitarian Routing (`victim-centric-uncertainty-humanitarian-routing`) - low_impact: Although detailed, this touches upon standard extensions in routing (uncertainty, objective changes) that overlap broadly with existing operational research challenges.
 
 ## Links
 

@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Approximation Algorithms for Asymmetric Multi-Path TSP"
-description: "This paper investigates approximation algorithms for Asymmetric Multi-Path TSP, a generalization of the Asymmetric Traveling Salesperson Problem requiring k walks with prescribed start and end vertices to cover all vertices while minimizing total length. The authors design an O(k)-approximation algorithm running in time n^{O(k)}, resolving a long-standing open question, and further develop polynomial-time constant-factor and bicriteria approximations for important special cases such as identical start/end vertices and multi-depot settings. Additionally, these results yield improved approximation algorithms for related routing problems like Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP."
+description: "This paper studies the Asymmetric Multi-Path TSP, a generalization of the asymmetric traveling salesperson problem seeking $k$ walks with prescribed start and end vertices to cover all vertices while minimizing total length. The authors show an $O(k)$-approximation running in $n^{O(k)}$ time, resolving a long-standing open question. They also provide polynomial-time constant-factor and bicriteria approximations for important special cases, such as identical start/end vertices and multi-depot settings, leading to improved algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP."
 resource: "https://arxiv.org/abs/2611.26188"
 tags:
   - "approximation-algorithms"
   - "combinatorial-optimization"
-timestamp: "2026-12-01T23:25:03Z"
+  - "vehicle-routing-problem"
+timestamp: "2026-12-03T04:35:33Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,11 +30,10 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "constant-factor-approximation-multi-path-tsp"
-    description: "Determine whether there exists a constant-factor approximation algorithm for the Asymmetric Multi-Path TSP whose approximation guarantee is completely independent of the number of terminal pairs k."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:25:03Z"
-created_at: "2026-12-01T23:25:03Z"
+processed_at: "2026-12-03T04:35:33Z"
+created_at: "2026-12-03T04:35:33Z"
 ---
 
 # Approximation Algorithms for Asymmetric Multi-Path TSP
@@ -44,33 +44,26 @@ created_at: "2026-12-01T23:25:03Z"
 
 ## Summary
 
-This paper investigates approximation algorithms for Asymmetric Multi-Path TSP, a generalization of the Asymmetric Traveling Salesperson Problem requiring k walks with prescribed start and end vertices to cover all vertices while minimizing total length. The authors design an O(k)-approximation algorithm running in time n^{O(k)}, resolving a long-standing open question, and further develop polynomial-time constant-factor and bicriteria approximations for important special cases such as identical start/end vertices and multi-depot settings. Additionally, these results yield improved approximation algorithms for related routing problems like Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.
+This paper studies the Asymmetric Multi-Path TSP, a generalization of the asymmetric traveling salesperson problem seeking $k$ walks with prescribed start and end vertices to cover all vertices while minimizing total length. The authors show an $O(k)$-approximation running in $n^{O(k)}$ time, resolving a long-standing open question. They also provide polynomial-time constant-factor and bicriteria approximations for important special cases, such as identical start/end vertices and multi-depot settings, leading to improved algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.
 
 ## Key Contributions
 
-- Proves an O(k)-approximation algorithm in time n^{O(k)} for Asymmetric Multi-Path TSP, resolving an open question by Friggstad [2013].
-- Obtains an O(k)-approximation in polynomial time and an (O(1/\epsilon), 1+\epsilon)-bicriteria approximation for the special case where all start vertices s_i and end vertices t_i are identical.
-- Obtains a constant-factor approximation in polynomial time for the multi-depot setting where s_i = t_i for all i.
-- Yields improved constant-factor approximation algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.
+- Proved an $O(k)$-approximation algorithm for Asymmetric Multi-Path TSP running in $n^{O(k)}$ time, answering an open question by Friggstad [2013].
+- Developed an $O(k)$-approximation in polynomial time and an $(O(\frac{1}{\varepsilon}), 1+\varepsilon)$-bicriteria approximation for the special case where all start vertices and all end vertices are identical.
+- Obtained a constant-factor approximation in polynomial time for the multi-depot setting where $s_i = t_i$ for all $i$.
+- Derived improved constant-factor approximation algorithms for Asymmetric Regret-Bounded Vehicle Routing and unit-weight Path ATSP.
 
 ## Limitations
 
-The general problem is NP-hard to approximate in polynomial time depending on the number of vertices, requiring quasipolynomial or exponential time in k for the general result.
-
-## Open Questions & Future Work
-
-- [[constant-factor-approximation-multi-path-tsp]]
+The general Asymmetric Multi-Path TSP approximation requires $n^{O(k)}$ time, which is quasi-polynomial or exponential in the number of paths $k$.
 
 ## Archivist Review
 
-No standalone concepts or datasets were proposed or found appropriate for the ML/algorithms vault. One core theoretical open question regarding parameter-independent approximation bounds for Multi-Path TSP was approved, while the narrower LP integrality gap question was rejected due to lower general impact.
-
-### Approved Open Questions
-- Constant-Factor Approximation for Multi-Path TSP: Resolving the parameter dependency on k is a central theoretical question in understanding the approximability limits of generalized multi-path routing problems.
+The paper presents theoretical approximation results for Asymmetric Multi-Path TSP. No general machine learning concepts or datasets are introduced. The proposed open questions duplicate existing routing approximation topics or target very narrow subproblem integrality gaps, so none were approved.
 
 ### Rejected Candidates
-- [open_question] Constant-Factor Approximation for Multi-Path TSP (`constant-factor-approximation-multi-path-tsp`) - other: Approved.
-- [open_question] Integrality Gap of SSSS Multi-Path TSP LP (`integrality-gap-ssss-multi-path-tsp`) - low_impact: Too niche and problem-specific to the standard LP relaxation of a single variant of multi-path TSP for a general ML/algorithms vault.
+- [open_question] Independent-k Approximation for Multi-Path TSP (`independent-k-approximation-multi-path-tsp`) - duplicate_existing: The vault already contains constant-factor-approximation-multi-path-tsp which covers related optimization bounds for multi-path routing.
+- [open_question] Constant Integrality Gap for SSSS Multi-Path TSP (`constant-integrality-gap-ssss-multi-path-tsp`) - low_impact: Specific LP integrality gap questions for narrow graph theory problem variants are too niche for permanent vault tracking.
 
 ## Links
 

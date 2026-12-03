@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Solving the capacitated vehicle routing problem with polygonal neighborhoods using a metaheuristic enhanced with block coordinate descent"
-description: "This paper studies the capacitated vehicle routing problem with polygonal neighborhoods, where customers are represented by convex or non-convex planar regions rather than fixed points. The authors propose a variable neighborhood search framework combined with a novel block coordinate descent procedure to efficiently determine visit points along vehicle routes. Extensive experiments on newly generated and adapted benchmark instances demonstrate that the approach matches optimal CPLEX solutions and improves upon existing literature bounds."
+description: "This paper studies the capacitated vehicle routing problem where customers are represented as simple polygonal neighborhoods rather than fixed points, requiring the simultaneous determination of vehicle routes and specific visit points. The authors propose a variable neighborhood search framework enhanced by a block coordinate descent procedure that efficiently optimizes visit points within convex and non-convex polygons. Extensive experiments demonstrate that the approach matches or outperforms CPLEX on benchmark instances and consistently improves upon classical CVRP-based upper bounds."
 resource: "https://arxiv.org/abs/2611.33583"
 tags:
   - "vehicle-routing-problem"
   - "combinatorial-optimization"
-  - "approximation-algorithms"
-timestamp: "2026-12-01T23:24:51Z"
+timestamp: "2026-12-03T04:34:39Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:24:51Z"
-created_at: "2026-12-01T23:24:51Z"
+processed_at: "2026-12-03T04:34:39Z"
+created_at: "2026-12-03T04:34:39Z"
 ---
 
 # Solving the capacitated vehicle routing problem with polygonal neighborhoods using a metaheuristic enhanced with block coordinate descent
@@ -44,23 +43,23 @@ created_at: "2026-12-01T23:24:51Z"
 
 ## Summary
 
-This paper studies the capacitated vehicle routing problem with polygonal neighborhoods, where customers are represented by convex or non-convex planar regions rather than fixed points. The authors propose a variable neighborhood search framework combined with a novel block coordinate descent procedure to efficiently determine visit points along vehicle routes. Extensive experiments on newly generated and adapted benchmark instances demonstrate that the approach matches optimal CPLEX solutions and improves upon existing literature bounds.
+This paper studies the capacitated vehicle routing problem where customers are represented as simple polygonal neighborhoods rather than fixed points, requiring the simultaneous determination of vehicle routes and specific visit points. The authors propose a variable neighborhood search framework enhanced by a block coordinate descent procedure that efficiently optimizes visit points within convex and non-convex polygons. Extensive experiments demonstrate that the approach matches or outperforms CPLEX on benchmark instances and consistently improves upon classical CVRP-based upper bounds.
 
 ## Key Contributions
 
-- Proposed a general variable neighborhood search framework for the capacitated vehicle routing problem with simple polygonal customer neighborhoods and Euclidean distances.
-- Introduced a block coordinate descent procedure to efficiently compute high-quality visit points within polygonal neighborhoods during route construction.
-- Matched all solutions proven optimal by CPLEX and matched or improved best solutions found by CPLEX on newly generated and adapted benchmark instances.
-- Improved upon all CVRP-based upper bounds derived from the traditional CVRP literature across all adapted test instances.
+- Proposed a general variable neighborhood search framework combined with block coordinate descent for the capacitated vehicle routing problem with polygonal neighborhoods.
+- Designed a block coordinate descent procedure to efficiently compute high-quality visit points within simple convex or non-convex polygonal neighborhoods at a low computational cost.
+- Demonstrated through extensive experiments that the framework matches all solutions proven optimal by CPLEX and matches or improves best solutions found by CPLEX on benchmark instances.
+- Improved upon existing CVRP-based upper bounds for all instances adapted from the standard CVRP literature.
 
 ## Archivist Review
 
-Applied strict selectivity against paper-local algorithmic adaptations and routine empirical future work directions. Block coordinate descent for CVRP neighborhoods is an application-specific metaheuristic component rather than a reusable core ML concept, and the proposed open questions represent narrow extensions rather than major foundational bottlenecks.
+Applied strict scarcity and reusability standards. The proposed concept is a domain-specific application of block coordinate descent rather than a foundational ML/optimization concept, and the open questions are routine application extensions and parameter studies rather than major conceptual bottlenecks.
 
 ### Rejected Candidates
-- [concept] Block Coordinate Descent for CVRP with Polygonal Neighborhoods (`block-coordinate-descent-cvrp-neighborhoods`) - paper_local: Block coordinate descent is a standard optimization technique; applying it inside a specific vehicle routing metaheuristic is too paper-local and narrow for a permanent standalone vault note.
-- [open_question] Neighborhood Size Routing Difficulty Analysis (`neighborhood-size-routing-difficulty-analysis`) - low_impact: A routine empirical investigation into how parameter scales affect instance difficulty rather than a foundational theoretical bottleneck.
-- [open_question] Joint Sequence and Visit-Point Neighborhoods (`joint-sequence-visit-point-neighborhoods`) - low_impact: A standard incremental algorithmic extension (combining sequence and point optimization in search neighborhoods) rather than a deep unresolved scientific bottleneck.
+- [concept] Block Coordinate Descent for CVRP with Polygonal Neighborhoods (`block-coordinate-descent-cvrp-neighborhoods`) - paper_local: Block coordinate descent is a standard optimization technique applied here to a specific routing subproblem, making it too specialized and domain-local for a permanent standalone vault note.
+- [open_question] Neighborhood Scale Impact on Hardness (`neighborhood-scale-impact-on-hardness`) - low_impact: This is a minor empirical curiosity regarding instance difficulty parameters rather than a major foundational open bottleneck in machine learning or optimization.
+- [open_question] 3D Extension and Rich Routing Variants (`3d-extension-and-rich-routing-variants`) - not_reusable: This is standard routine future work proposing to add more features (3D, time windows, heterogeneous fleets, multiple depots) to an application variant.
 
 ## Links
 

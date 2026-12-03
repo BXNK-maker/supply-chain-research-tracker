@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents"
-description: "General-purpose LLM agents often rely on problem-specific engineered workflows, limiting the reuse of solver-development expertise. To address this, the authors propose AutoSECO, an automated skill evolution method that links solver evaluation feedback to guidance deficiencies by tracing code and development decisions. Evolved solely on the traveling salesperson problem, AutoSECO successfully transfers reusable skills to capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing, significantly outperforming existing baselines."
+description: "AutoSECO is an automated skill evolution method that enables general-purpose LLM agents to learn reusable solver-development guidance for combinatorial optimization problems from experience. By tracing performance shortfalls through solver code and development decisions, AutoSECO refines general instructions that improve solver generation. Evolved solely on the traveling salesperson problem (TSP), the frozen skill successfully guides fresh agents in developing competitive solvers for capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing without further training."
 resource: "https://arxiv.org/abs/2611.30139"
 tags:
   - "combinatorial-optimization"
   - "machine-learning"
-timestamp: "2026-12-01T23:26:02Z"
+  - "vehicle-routing-problem"
+timestamp: "2026-12-03T04:35:50Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,15 +30,15 @@ architectures:
   []
 concepts:
   - name: "autoseco"
-    description: "An automated skill evolution method that learns reusable solver-development guidance from experience for cross-problem combinatorial optimization."
+    description: "An automated skill evolution method for LLM agents that learns reusable solver-development guidance from experience across combinatorial optimization problems."
 datasets:
   []
 open_questions:
-  - name: "stopping-rules-for-agentic-skill-evolution"
-    description: "An open question in automated skill evolution for combinatorial optimization agents is how to incorporate stopping rules that balance expected solution improvement against computational effort. Specifically, recording the evidence used during solver development, together with the gains and costs of further iteration, could inform principled criteria for halting evolution or development runs when marginal returns diminish."
+  - name: "cross-problem-skill-generalization-source-diversity"
+    description: "Investigate how source diversity, multi-source training coverage, and cross-domain adaptation affect the transferability and generality of evolved solver-development skills across heterogeneous combinatorial optimization problems."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:26:02Z"
-created_at: "2026-12-01T23:26:02Z"
+processed_at: "2026-12-03T04:35:50Z"
+created_at: "2026-12-03T04:35:50Z"
 ---
 
 # AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents
@@ -48,35 +49,36 @@ created_at: "2026-12-01T23:26:02Z"
 
 ## Summary
 
-General-purpose LLM agents often rely on problem-specific engineered workflows, limiting the reuse of solver-development expertise. To address this, the authors propose AutoSECO, an automated skill evolution method that links solver evaluation feedback to guidance deficiencies by tracing code and development decisions. Evolved solely on the traveling salesperson problem, AutoSECO successfully transfers reusable skills to capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing, significantly outperforming existing baselines.
+AutoSECO is an automated skill evolution method that enables general-purpose LLM agents to learn reusable solver-development guidance for combinatorial optimization problems from experience. By tracing performance shortfalls through solver code and development decisions, AutoSECO refines general instructions that improve solver generation. Evolved solely on the traveling salesperson problem (TSP), the frozen skill successfully guides fresh agents in developing competitive solvers for capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing without further training.
 
 ## Key Contributions
 
-- Proposed AutoSECO, an automated skill evolution method that learns reusable solver-development guidance from experience for LLM agents.
-- Achieved a final mean benchmark gap of 0.52% on the traveling salesperson problem (TSP), outperforming the baseline SkillOpt (0.98%).
-- Demonstrated zero-shot transfer of evolved skills from TSP to capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing without further skill evolution.
-- Showed that frozen evolved skills robustly support solver development across alternative model-harness configurations.
+- Proposed AutoSECO, an automated skill evolution method that learns reusable solver-development guidance from experience for general-purpose LLM agents.
+- Connected external evaluation feedback to guidance deficiencies by tracing performance shortfalls through solver code and recorded development decisions.
+- Achieved superior generalization across capacitated vehicle routing, job-shop scheduling, and three-dimensional bin packing using a skill evolved solely on the traveling salesperson problem (TSP).
+- Reduced the mean benchmark gap on TSP to 0.52%, outperforming the skill-evolution baseline SkillOpt (0.98%).
+
+## Limitations
+
+Evaluated primarily on classical combinatorial optimization problems (TSP, CVRP, JSSP, 3D bin packing) using general-purpose LLM agents.
 
 ## Open Questions & Future Work
 
-- [[stopping-rules-for-agentic-skill-evolution]]
+- [[cross-problem-skill-generalization-source-diversity]]
 
 ## Key Concepts
 
-- [[autoseco]]: An automated skill evolution method that learns reusable solver-development guidance from experience for cross-problem combinatorial optimization.
+- [[autoseco]]: An automated skill evolution method for LLM agents that learns reusable solver-development guidance from experience across combinatorial optimization problems.
 
 ## Archivist Review
 
-Approved the core conceptual framework AutoSECO and the open question regarding stopping rules for agentic skill evolution, while adhering to scarcity guidelines and rejecting comparison baselines.
+Approved AutoSECO as a core concept representing automated skill evolution for code-generating LLM agents, and the open question regarding cross-problem skill generalization and source diversity. Both meet the vault's high standards for conceptual novelty and reusability.
 
 ### Approved Concepts
-- AutoSECO: Central to the paper as the proposed automated skill evolution method for cross-problem combinatorial optimization using LLM agents.
+- AutoSECO: AutoSECO introduces an automated skill evolution method that enables LLM agents to learn reusable solver-development guidance across diverse combinatorial optimization problems.
 
 ### Approved Open Questions
-- Stopping Rules for Agentic Skill Evolution: Establishing principled stopping criteria helps prevent wasted computational budgets during automated agentic algorithm design and skill evolution.
-
-### Rejected Candidates
-- [concept] SkillOpt (`skillopt`) - not_novel: Baseline method used for comparison; not the primary reusable contribution of this work.
+- Cross-Problem Skill Generalization and Source Diversity: Understanding how training source diversity impacts skill transfer is crucial for building robust, universally applicable optimization agents.
 
 ## Links
 

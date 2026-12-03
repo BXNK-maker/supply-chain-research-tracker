@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Service location flexibility in dynamic vehicle routing"
-description: "This paper studies service location flexibility—where a vehicle can serve customers anywhere within a radius r of their demand locations, modeling parcel lockers and delivery robots—within the dynamic traveling repairman problem under heavy traffic. Using queueing and routing analysis, the authors show that such flexibility reduces the optimal mean system time scaling from (1-rho)^-2 to (1-rho)^-1(1 + min(1/r, 1/(1-rho)) as load rho approaches one. Furthermore, they demonstrate that repeating a fixed covering route achieves this optimal scaling when the radius r is on the order of (1-rho) or larger."
+description: "This paper investigates service location flexibility in the dynamic traveling repairman problem, where delivery vehicles can serve customers within a radius r of their exact locations using delivery robots or parcel lockers. In the heavy-traffic limit as on-site load ρ approaches one, the authors derive the optimal scaling of the mean system time as a function of r and ρ. The results demonstrate that sufficient flexibility—specifically when the service radius r is of order $1-ρ$ or larger—strictly reduces the asymptotic order of optimal mean system time compared to traditional fixed-location delivery. Furthermore, simple fixed covering routes are shown to achieve this optimal heavy-traffic scaling performance."
 resource: "https://arxiv.org/abs/2611.31596"
 tags:
-  - "fleet-scheduling"
   - "vehicle-routing-problem"
-timestamp: "2026-12-01T23:23:03Z"
+  - "last-mile-delivery"
+  - "stochastic-demands"
+timestamp: "2026-12-03T04:31:57Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -35,8 +36,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:23:03Z"
-created_at: "2026-12-01T23:23:03Z"
+processed_at: "2026-12-03T04:31:57Z"
+created_at: "2026-12-03T04:31:57Z"
 ---
 
 # Service location flexibility in dynamic vehicle routing
@@ -47,19 +48,21 @@ created_at: "2026-12-01T23:23:03Z"
 
 ## Summary
 
-This paper studies service location flexibility—where a vehicle can serve customers anywhere within a radius r of their demand locations, modeling parcel lockers and delivery robots—within the dynamic traveling repairman problem under heavy traffic. Using queueing and routing analysis, the authors show that such flexibility reduces the optimal mean system time scaling from (1-rho)^-2 to (1-rho)^-1(1 + min(1/r, 1/(1-rho)) as load rho approaches one. Furthermore, they demonstrate that repeating a fixed covering route achieves this optimal scaling when the radius r is on the order of (1-rho) or larger.
+This paper investigates service location flexibility in the dynamic traveling repairman problem, where delivery vehicles can serve customers within a radius r of their exact locations using delivery robots or parcel lockers. In the heavy-traffic limit as on-site load ρ approaches one, the authors derive the optimal scaling of the mean system time as a function of r and ρ. The results demonstrate that sufficient flexibility—specifically when the service radius r is of order $1-ρ$ or larger—strictly reduces the asymptotic order of optimal mean system time compared to traditional fixed-location delivery. Furthermore, simple fixed covering routes are shown to achieve this optimal heavy-traffic scaling performance.
 
 ## Key Contributions
 
-- Establishes that service location flexibility within a radius r reduces the order of optimal mean system time in the dynamic traveling repairman problem under heavy traffic from (1-rho)^-2 to (1-rho)^-1(1 + min(1/r, 1/(1-rho))).
-- Proves that when the flexibility radius r scales as (1-rho) or larger, a simple fixed covering route passing within r of every location achieves the optimal heavy-traffic scaling order.
+- Analyzed the dynamic traveling repairman problem with service location flexibility where demands can be served within a radius r of their location.
+- Proved that in the heavy-traffic regime as on-site load ρ tends to one, the optimal mean system time is of order $(1-ρ)^{-1}(1+\min\{1/r,1/(1-ρ)\})$.
+- Demonstrated that service location flexibility reduces the order of optimal mean system time from $(1-ρ)^{-2}$ to $(1-ρ)^{-1}$ when r is on the order of $1-ρ$ or larger.
+- Showed that fixed covering routes (such as a grid route through parcel lockers) can attain the optimal routing order under sufficient radius flexibility.
 
 ## Archivist Review
 
-The paper investigates service location flexibility in the dynamic traveling repairman problem under heavy traffic. The proposed open question focuses on empirical customer acceptance and incentive design, which falls outside core algorithmic machine learning or operations-research technical bottlenecks suitable for permanent vault notes.
+The paper provides a theoretical analysis of service location flexibility in the dynamic traveling repairman problem under heavy traffic. The proposed open question focuses on empirical customer acceptance and operational implementation, which falls outside the primary scope of core machine learning and optimization methodology tracked in this vault.
 
 ### Rejected Candidates
-- [open_question] Empirical customer acceptance of pickup distances (`empirical-customer-acceptance-pickup-distances-routing`) - low_impact: The question asks about empirical customer behavior and incentive design rather than an architectural or technical machine learning bottleneck.
+- [open_question] Empirical Customer Acceptance and Flexibility Allocation (`empirical-customer-acceptance-and-flexibility-allocation`) - low_impact: This is an empirical application and operational adoption question rather than a core theoretical or algorithmic bottleneck in machine learning or optimization.
 
 ## Links
 

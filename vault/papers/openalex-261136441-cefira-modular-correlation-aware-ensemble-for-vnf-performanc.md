@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum"
-description: "Accurate VNF performance forecasting is challenging due to complex inter-metric correlations, topological dependencies, and real-world failures. This paper proposes CEFIRA, a modular correlation-aware ensemble framework that combines intra-VNF residual learning, topology-aware message passing with crash-aware gating, and heterogeneous temporal forecasting. Evaluated on containerized Service Function Chain testbeds, CEFIRA achieves an average R2 of up to 0.98, with crash-aware gating yielding error reductions of up to 22% on high-crash-rate VNFs."
+description: "Accurate VNF performance forecasting in cloud-native environments is challenging due to metric interdependencies, topological constraints, and node failures. This paper introduces CEFIRA, a modular ensemble model featuring a residual module for intra-VNF correlations, a topology-aware gated message-passing module with crash-aware gating, and a heterogeneous temporal forecasting module. Evaluated on a containerized SFC testbed, CEFIRA achieves an average R2 of up to 0.98 and significantly reduces forecasting error under high-crash-rate conditions."
 resource: "https://arxiv.org/abs/2611.36441"
 tags:
   - "time-series"
   - "demand-forecasting"
   - "machine-learning"
-timestamp: "2026-12-01T23:25:19Z"
+timestamp: "2026-12-03T04:35:38Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +29,14 @@ architectures:
   []
 concepts:
   - name: "cefira"
-    description: "A modular correlation-aware ensemble model for Virtual Network Function performance and resource demand forecasting in computing continua."
+    description: "A modular correlation-aware ensemble model for VNF performance forecasting that jointly captures intra-VNF metric correlations, inter-VNF topological dependencies, and crash failures."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-01T23:25:19Z"
-created_at: "2026-12-01T23:25:19Z"
+processed_at: "2026-12-03T04:35:38Z"
+created_at: "2026-12-03T04:35:38Z"
 ---
 
 # CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum
@@ -47,28 +47,28 @@ created_at: "2026-12-01T23:25:19Z"
 
 ## Summary
 
-Accurate VNF performance forecasting is challenging due to complex inter-metric correlations, topological dependencies, and real-world failures. This paper proposes CEFIRA, a modular correlation-aware ensemble framework that combines intra-VNF residual learning, topology-aware message passing with crash-aware gating, and heterogeneous temporal forecasting. Evaluated on containerized Service Function Chain testbeds, CEFIRA achieves an average R2 of up to 0.98, with crash-aware gating yielding error reductions of up to 22% on high-crash-rate VNFs.
+Accurate VNF performance forecasting in cloud-native environments is challenging due to metric interdependencies, topological constraints, and node failures. This paper introduces CEFIRA, a modular ensemble model featuring a residual module for intra-VNF correlations, a topology-aware gated message-passing module with crash-aware gating, and a heterogeneous temporal forecasting module. Evaluated on a containerized SFC testbed, CEFIRA achieves an average R2 of up to 0.98 and significantly reduces forecasting error under high-crash-rate conditions.
 
 ## Key Contributions
 
-- Proposed CEFIRA, a modular correlation-aware ensemble model that jointly captures intra-VNF performance correlations, inter-VNF topological dependencies, and heterogeneous temporal dynamics.
-- Designed a topology-aware gated message-passing module that utilizes a binary crash indicator to suppress corrupted signals from crashing or recovering neighbors.
+- CEFIRA jointly models intra-VNF performance correlations, inter-VNF topological dependencies, and heterogeneous temporal dynamics for VNF resource demand forecasting.
+- A topology-aware gated message-passing module incorporates a binary crash indicator to suppress corrupted signals from crashing or recovering neighbors in service function chains.
 - Evaluated on a containerized SFC testbed across two topologies under non-shared and shared-VNF configurations, achieving an average R2 of up to 0.98.
-- Demonstrated that crash-aware gating achieves error reductions of up to 22% on high-crash-rate VNFs.
+- Crash-aware gating achieves error reductions of up to 22% on high-crash-rate VNFs compared to standard message-passing approaches.
 
 ## Key Concepts
 
-- [[cefira]]: A modular correlation-aware ensemble model for Virtual Network Function performance and resource demand forecasting in computing continua.
+- [[cefira]]: A modular correlation-aware ensemble model for VNF performance forecasting that jointly captures intra-VNF metric correlations, inter-VNF topological dependencies, and crash failures.
 
 ## Archivist Review
 
-Approved CEFIRA as a distinctive concept for modular VNF performance forecasting with crash-aware message passing. The open question was rejected because evaluating downstream autoscaling loops is a routine applied integration step rather than an architectural or algorithmic blocker. No standalone dataset candidates were present.
+The CEFIRA concept is approved as a domain-specific modular ensemble for cloud-native VNF performance forecasting. The open question regarding proactive autoscaling integration is rejected as standard downstream application future work.
 
 ### Approved Concepts
-- CEFIRA: It introduces a modular correlation-aware ensemble framework for VNF performance forecasting that models intra-VNF correlations, inter-VNF topological dependencies, and crash-aware gating.
+- CEFIRA: It introduces a modular correlation-aware ensemble architecture specifically designed for VNF performance forecasting in service function chains, handling topology, intra-VNF metrics, and crash failures.
 
 ### Rejected Candidates
-- [open_question] End-to-End Proactive Autoscaling Evaluation (`end-to-end-proactive-autoscaling-evaluation`) - low_impact: This open question is a standard pipeline integration study rather than a fundamental theoretical or methodological bottleneck in machine learning.
+- [open_question] Proactive Autoscaling System Integration (`proactive-autoscaling-integration`) - not_novel: Boilerplate future work suggesting the integration of model forecasts into downstream resource management systems.
 
 ## Links
 
