@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Hierarchical forecast reconciliation for urban rail transit demand prediction under operational disruptions"
-description: "This paper presents a hierarchical forecast reconciliation framework for urban rail transit demand prediction, employing a neural Fully Connected Reconciler (FCR) to guarantee exact structural consistency between origin-destination flows and station-level aggregates. Evaluated on smart-card and operational data from the Copenhagen S-train system under both normal conditions and operational disruptions, FCR consistently outperforms classical reconciliation methods across one-step and multi-step settings. The approach successfully resolves cross-level inconsistencies while yielding statistically significant improvements in prediction accuracy."
+description: "This paper introduces a hierarchical forecast reconciliation framework using a neural Fully Connected Reconciler (FCR) to ensure exact structural consistency between station-level and origin-destination (OD) demand predictions in urban rail transit systems. Evaluated on a Copenhagen S-train subnetwork dataset under both regular and disrupted conditions, FCR outperforms classical and machine-learning reconciliation methods such as MinT variants. The framework successfully maintains structural coherence and reduces OD forecasting error during train delays and cancellations."
 resource: "https://arxiv.org/abs/2606.07044"
 tags:
   - "demand-forecasting"
   - "time-series"
-timestamp: "2026-12-03T04:36:35Z"
+  - "machine-learning"
+timestamp: "2026-12-05T14:01:21Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -27,14 +28,16 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "fully-connected-reconciler"
+    description: "A neural reconciliation architecture that maps incoherent base forecasts to structurally coherent hierarchical predictions by construction."
 datasets:
   []
 open_questions:
-  []
+  - name: "scalable-structural-reconciliation-architecture"
+    description: "Extending the fully connected reconciler architecture to scale efficiently to substantially larger rail networks by reducing parameter growth from O(N^4) to O(N^2) through structurally constrained variants remains an important direction for future work."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:36:35Z"
-created_at: "2026-12-03T04:36:35Z"
+processed_at: "2026-12-05T14:01:21Z"
+created_at: "2026-12-05T14:01:21Z"
 ---
 
 # Hierarchical forecast reconciliation for urban rail transit demand prediction under operational disruptions
@@ -45,20 +48,35 @@ created_at: "2026-12-03T04:36:35Z"
 
 ## Summary
 
-This paper presents a hierarchical forecast reconciliation framework for urban rail transit demand prediction, employing a neural Fully Connected Reconciler (FCR) to guarantee exact structural consistency between origin-destination flows and station-level aggregates. Evaluated on smart-card and operational data from the Copenhagen S-train system under both normal conditions and operational disruptions, FCR consistently outperforms classical reconciliation methods across one-step and multi-step settings. The approach successfully resolves cross-level inconsistencies while yielding statistically significant improvements in prediction accuracy.
+This paper introduces a hierarchical forecast reconciliation framework using a neural Fully Connected Reconciler (FCR) to ensure exact structural consistency between station-level and origin-destination (OD) demand predictions in urban rail transit systems. Evaluated on a Copenhagen S-train subnetwork dataset under both regular and disrupted conditions, FCR outperforms classical and machine-learning reconciliation methods such as MinT variants. The framework successfully maintains structural coherence and reduces OD forecasting error during train delays and cancellations.
 
 ## Key Contributions
 
-- Develops a hierarchical forecast reconciliation framework using a neural Fully Connected Reconciler (FCR) to map incoherent base forecasts to structurally coherent passenger demand predictions in urban rail transit systems.
-- Demonstrates that FCR achieves the lowest one-step error across OD, station, and full-hierarchy levels compared to classical and machine-learning reconciliation methods, with a shared-weight multi-step extension outperforming horizon-specific MinT across all horizons.
-- Shows that under operational disruptions such as train delays and destination-side cancellations, FCR reduces OD MSE by 5-6%, outperforming traditional reconciliation baselines.
+- Develops a neural Fully Connected Reconciler (FCR) that maps incoherent base forecasts to structurally coherent hierarchical predictions by construction.
+- Demonstrates that FCR achieves lower one-step error than classical and machine-learning-based MinT variants at OD, station, and full-hierarchy levels.
+- Shows that FCR reduces origin-destination Mean Squared Error by 5-6% under train delays and destination-side cancellations.
+
+## Limitations
+
+Study is evaluated on a single 12-station subnetwork of the Copenhagen S-train system.
+
+## Open Questions & Future Work
+
+- [[scalable-structural-reconciliation-architecture]]
+
+## Key Concepts
+
+- [[fully-connected-reconciler]]: A neural reconciliation architecture that maps incoherent base forecasts to structurally coherent hierarchical predictions by construction.
 
 ## Archivist Review
 
-Applied strict quality filters: rejected the proposed open question as a routine extension of point-forecasting models to probabilistic outputs without a novel structural bottleneck. No concepts or datasets met the strict bar for vault inclusion.
+Applied strict selectivity standards: approved the core neural reconciliation architecture as a reusable concept and retained the explicit scaling bottleneck as an open question. No datasets met the criteria for standalone architectural importance or general cross-paper reuse beyond this specific regional evaluation.
 
-### Rejected Candidates
-- [open_question] Probabilistic Hierarchical Forecast Reconciliation (`probabilistic-hierarchical-reconciliation`) - low_impact: Extending point forecasting frameworks to probabilistic/distributional forecasts is a standard incremental extension across time-series applications rather than a distinct structural research bottleneck.
+### Approved Concepts
+- Fully Connected Reconciler: Serves as the core neural framework for enforcing structural coherence across hierarchical transit demand levels.
+
+### Approved Open Questions
+- Scalable Structural Reconciliation Architectures: Parameter scaling is a critical bottleneck for deploying hierarchical forecast reconciliation in large-scale metropolitan transit systems with dozens or hundreds of stations.
 
 ## Links
 

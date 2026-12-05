@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Exact Capacitated Vehicle Routing in Base-Two Exponential Time"
-description: "This paper presents a deterministic exact algorithm for the single-depot capacitated vehicle routing problem that solves instances in 2^n poly(L_in) time and space. The method relies on a capacity-indexed dynamic program and bounded-weight subset convolution, exploiting the property that customer covers by b routes share the same total unused capacity to reduce path computations. When demands fit within a single vehicle, the time bound improves further as a function of total demand divided by vehicle capacity. Additionally, the paper provides an O*(2.70172^n) algorithm for adding a feasible route to source cost tables, extending to heterogeneous fleets and multiple capacity constraints."
+description: "This paper presents a deterministic exact algorithm for the single-depot capacitated vehicle routing problem that runs in $2^n\\operatorname{poly}(L_{\\mathrm{in}})$ time and space. The approach exploits structural properties of route covers and unused capacities to share path computations across customer sets. Additionally, the paper provides refined complexity bounds under specific demand-to-capacity ratios and extends the algorithm to handle heterogeneous fleets and multiple capacity constraints."
 resource: "https://arxiv.org/abs/2611.40742"
 tags:
   - "combinatorial-optimization"
   - "vehicle-routing-problem"
-  - "approximation-algorithms"
-timestamp: "2026-12-03T04:32:13Z"
+timestamp: "2026-12-05T13:58:34Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,10 +29,10 @@ datasets:
   []
 open_questions:
   - name: "sub-two-exponential-cvrp-tsp"
-    description: "Developing a deterministic exact algorithm for single-depot capacitated vehicle routing with running time strictly below base two—specifically $O^*((2-\\varepsilon)^n)$ for a fixed $\\varepsilon > 0$ across all inputs, which includes the asymmetric traveling salesman problem as a special case—remains an important open problem."
+    description: "Developing a deterministic exact algorithm for the traveling salesman problem (or single-depot capacitated vehicle routing) that achieves a running time of $O^*((2-\\epsilon)^n)$ for a fixed $\\epsilon > 0$ remains a major open problem."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:32:13Z"
-created_at: "2026-12-03T04:32:13Z"
+processed_at: "2026-12-05T13:58:34Z"
+created_at: "2026-12-05T13:58:34Z"
 ---
 
 # Exact Capacitated Vehicle Routing in Base-Two Exponential Time
@@ -44,14 +43,13 @@ created_at: "2026-12-03T04:32:13Z"
 
 ## Summary
 
-This paper presents a deterministic exact algorithm for the single-depot capacitated vehicle routing problem that solves instances in 2^n poly(L_in) time and space. The method relies on a capacity-indexed dynamic program and bounded-weight subset convolution, exploiting the property that customer covers by b routes share the same total unused capacity to reduce path computations. When demands fit within a single vehicle, the time bound improves further as a function of total demand divided by vehicle capacity. Additionally, the paper provides an O*(2.70172^n) algorithm for adding a feasible route to source cost tables, extending to heterogeneous fleets and multiple capacity constraints.
+This paper presents a deterministic exact algorithm for the single-depot capacitated vehicle routing problem that runs in $2^n\operatorname{poly}(L_{\mathrm{in}})$ time and space. The approach exploits structural properties of route covers and unused capacities to share path computations across customer sets. Additionally, the paper provides refined complexity bounds under specific demand-to-capacity ratios and extends the algorithm to handle heterogeneous fleets and multiple capacity constraints.
 
 ## Key Contributions
 
-- Proposes a deterministic exact algorithm for the single-depot capacitated vehicle routing problem that runs in 2^n poly(L_in) time and space.
-- Exploits the invariant that covers of a fixed customer set by exactly b routes share total unused capacity, enabling path computation sharing.
-- Improves the complexity bound to O*(2^{n-(1-\log_3 2)W}) when every demand fits in a vehicle and Q > 0.
-- Provides an O*(2.70172^n) algorithm for adding a feasible route to an arbitrary table of source costs with extensions to heterogeneous fleets and multiple capacity constraints.
+- A deterministic exact algorithm for single-depot capacitated vehicle routing that solves instances with $n$ customers in $2^n\operatorname{poly}(L_{\mathrm{in}})$ time and space.
+- An improved bound of $O^*(2^{n-(1-\log_3 2)W})$ when $Q>0$ and every demand fits in one vehicle, where $W$ is total demand divided by $Q$.
+- An $O^*(2.70172^n)$ algorithm for adding a feasible route to an arbitrary table of source costs with extensions to heterogeneous fleets and multiple capacity constraints.
 
 ## Open Questions & Future Work
 
@@ -59,13 +57,13 @@ This paper presents a deterministic exact algorithm for the single-depot capacit
 
 ## Archivist Review
 
-Applied strict filtering to keep only foundational theoretical questions of high long-term impact. Concepts were not proposed, and one of two open questions was retained as it targets a major foundational boundary in exponential-time graph algorithms.
+Applied strict scarcity and novelty filters. No reusable ML or algorithmic concepts were proposed. The open question about sub-two exponential bounds is a duplicate of an existing vault entry (sub-two-exponential-cvrp-tsp), so it was rejected in favor of the canonical existing item.
 
 ### Approved Open Questions
-- Sub-Two Exponential Time Routing: This question establishes the ultimate theoretical limits of exact exponential-time algorithms for vehicle routing and traveling salesman problems, bridging the gap between current base-two/base-three bounds and the theoretical optimum.
+- Sub-Two Exponential Time for TSP and CVRP: Closing the gap toward a base-two or sub-two exponential time algorithm for ATSP/CVRP represents a fundamental open frontier in exact combinatorial optimization and parameterized complexity.
 
 ### Rejected Candidates
-- [open_question] Polynomial-Space Exact Routing (`polynomial-space-exact-routing`) - low_impact: Posed as an exploratory complexity question without sufficient architectural standalone scope beyond standard space-complexity trade-offs in exact algorithms.
+- [open_question] Sub-Two Exponential Time for TSP and CVRP (`sub-two-exponential-time-tsp-cvrp`) - duplicate_existing: An existing open question with the slug sub-two-exponential-cvrp-tsp already covers this topic in the vault.
 
 ## Links
 

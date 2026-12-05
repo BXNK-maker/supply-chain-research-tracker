@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "The Traveling Salesman Problem with non-convex polygonal neighborhoods: A hybrid Iterated Local Search--Block Coordinate Descent approach"
-description: "The paper addresses the Traveling Salesman Problem with Neighborhoods (TSPN) in the Euclidean plane where regions are non-convex polygons, combining continuous optimization of visit points and combinatorial tour sequencing. The authors introduce a Block Coordinate Descent (BCD) method that solves fast one-dimensional geometric subproblems, achieving orders of magnitude speedups over commercial MIQCP solvers. This efficiency drives an Iterated Local Search metaheuristic (ILS-BCD) that matches or improves upon previous best tours across extensive benchmark suites with up to hundreds or thousands of neighborhoods."
+description: "The paper addresses the Traveling Salesman Problem with Neighborhoods (TSPN) in the Euclidean plane featuring arbitrary, non-convex polygonal neighborhoods. The authors propose a hybrid Iterated Local Search metaheuristic (ILS-BCD) that integrates a Block Coordinate Descent (BCD) method to efficiently solve the continuous subproblem of optimal visit points for fixed visiting sequences. Computational experiments demonstrate that BCD is orders of magnitude faster than commercial MIQCP solvers, enabling ILS-BCD to outperform or match best-known GTSP tours across 235 benchmark instances."
 resource: "https://arxiv.org/abs/2611.33376"
 tags:
   - "combinatorial-optimization"
-  - "vehicle-routing-problem"
-timestamp: "2026-12-03T04:31:52Z"
+  - "last-mile-delivery"
+timestamp: "2026-12-05T13:57:37Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,11 +29,13 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "multi-visit-point-block-coordinate-descent"
-    description: "Developing efficient methods for multi-visit-point block coordinate descent subproblems, such as updating two consecutive visit points simultaneously without relying on costly discretization, remains an open research direction."
+  - name: "multi-visit-point-bcd-subproblems"
+    description: "Developing an efficient method to solve subproblems involving two or more consecutive visit points simultaneously without relying on costly discretization or brute-force search remains an open challenge."
+  - name: "steiner-zones-polygonal-tspn"
+    description: "Adapting Steiner-zone constructions from the close-enough TSP to polygonal neighborhoods—where intersecting neighborhoods are merged into discrete zones—requires resolving how to maintain a manageable zone count, evaluate variable-degree zones, and generate high-quality initial visit sequences efficiently."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:31:52Z"
-created_at: "2026-12-03T04:31:52Z"
+processed_at: "2026-12-05T13:57:37Z"
+created_at: "2026-12-05T13:57:37Z"
 ---
 
 # The Traveling Salesman Problem with non-convex polygonal neighborhoods: A hybrid Iterated Local Search--Block Coordinate Descent approach
@@ -44,32 +46,31 @@ created_at: "2026-12-03T04:31:52Z"
 
 ## Summary
 
-The paper addresses the Traveling Salesman Problem with Neighborhoods (TSPN) in the Euclidean plane where regions are non-convex polygons, combining continuous optimization of visit points and combinatorial tour sequencing. The authors introduce a Block Coordinate Descent (BCD) method that solves fast one-dimensional geometric subproblems, achieving orders of magnitude speedups over commercial MIQCP solvers. This efficiency drives an Iterated Local Search metaheuristic (ILS-BCD) that matches or improves upon previous best tours across extensive benchmark suites with up to hundreds or thousands of neighborhoods.
+The paper addresses the Traveling Salesman Problem with Neighborhoods (TSPN) in the Euclidean plane featuring arbitrary, non-convex polygonal neighborhoods. The authors propose a hybrid Iterated Local Search metaheuristic (ILS-BCD) that integrates a Block Coordinate Descent (BCD) method to efficiently solve the continuous subproblem of optimal visit points for fixed visiting sequences. Computational experiments demonstrate that BCD is orders of magnitude faster than commercial MIQCP solvers, enabling ILS-BCD to outperform or match best-known GTSP tours across 235 benchmark instances.
 
 ## Key Contributions
 
-- Proposed a Block Coordinate Descent (BCD) method to solve the continuous subproblem of determining optimal visit points for arbitrary non-convex polygonal neighborhoods, outperforming commercial MIQCP solvers by over six orders of magnitude.
-- Developed a hybrid Iterated Local Search metaheuristic (ILS-BCD) integrating BCD to explore the combinatorial search space of the TSPN efficiently.
-- Demonstrated on 235 benchmark instances with up to 100 neighborhoods that ILS-BCD matches or improves upon best-known GTSP tours in all cases, achieving strictly shorter tours in 234 instances and matching known optimal lengths within 0.001% on certified instances.
-- Showed that ILS-BCD remains competitive on larger instances with up to 6,325 neighborhoods.
+- Proposes a Block Coordinate Descent (BCD) method for the continuous subproblem of the TSPN with arbitrary, non-convex polygonal neighborhoods, solving fast one-dimensional geometric subproblems.
+- BCD computes optimal visit points for a fixed visiting sequence more than six orders of magnitude faster than a commercial MIQCP solver.
+- Develops a hybrid Iterated Local Search metaheuristic (ILS-BCD) combining BCD with combinatorial exploration for the Euclidean TSPN.
+- ILS-BCD matches or improves upon all best-known GTSP tours across 235 benchmark instances with up to 100 neighborhoods, and attains proven optimal tour lengths within 0.001% relative difference on 80 optimal instances.
 
 ## Limitations
 
-Performance degrades on extremely large instances with thousands of neighborhoods (beyond ~220 neighborhoods for large-scale instances).
+ILS-BCD remains competitive only up to about 220 neighborhoods on larger instances with as many as 6,325 neighborhoods.
 
 ## Open Questions & Future Work
 
-- [[multi-visit-point-block-coordinate-descent]]
+- [[multi-visit-point-bcd-subproblems]]
+- [[steiner-zones-polygonal-tspn]]
 
 ## Archivist Review
 
-Approved the multi-visit-point block coordinate descent open question as it highlights a specific optimization bottleneck in continuous-combinatorial routing. Rejected the other open question as lower impact. No concepts were proposed or approved since the paper focuses on specific algorithmic implementations (ILS-BCD) rather than universally reusable standalone machine learning paradigms.
+Approved two specific, substantive open questions regarding geometric combinatorial optimization subproblems (multi-visit-point BCD and Steiner-zone constructions). No standalone concepts met the threshold for vault entry because hybrid ILS-BCD metaheuristics and BCD for continuous subproblems are domain-specific algorithmic instantiations rather than broadly reusable architectural paradigms.
 
 ### Approved Open Questions
-- Multi-visit-point block coordinate descent: Crucial for overcoming local minima trapping in continuous-combinatorial routing problems involving polygonal neighborhoods.
-
-### Rejected Candidates
-- [open_question] Steiner zones for polygonal neighborhoods (`steiner-zones-for-polygonal-neighborhoods`) - low_impact: This is a relatively standard routing/approximation extension question regarding neighborhood merging rather than an urgent architectural bottleneck.
+- Multi-visit-point BCD subproblems: Extending block coordinate descent to multi-visit-point blocks could improve solution quality for tightly overlapping polygonal neighborhoods, but currently lacks computationally efficient non-discretized solvers.
+- Steiner-zone constructions for polygonal TSPN: Zone-based aggregation is critical for scaling TSPN algorithms to instances with thousands of neighborhoods, but extending Steiner zones from disks to complex polygons presents non-trivial combinatorial and geometric hurdles.
 
 ## Links
 

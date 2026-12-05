@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Beyond Decoupled Decisions: Jointly Learning Label Extension and Column Selection in Column Generation for Vehicle Routing"
-description: "This paper introduces Coupled-CG, a two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection to accelerate column generation in large-scale vehicle routing problems. By formulating the coupled bottlenecks as sequential decisions within a shared Markov decision process, Coupled-CG uses stage-specific conservative regularization and coupled Bellman updates on pre-collected trajectories. Experiments on CVRPTW benchmarks demonstrate significant reductions in labeling effort and end-to-end solution runtime."
+description: "Column generation for large-scale vehicle routing is bottlenecked by redundant candidate columns from labeling-based pricing problems. This paper proposes Coupled-CG, a two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection using pre-collected CG trajectories. By leveraging coupled Bellman updates and stage-specific conservative regularization, Coupled-CG significantly reduces labeling effort and end-to-end runtime on CVRPTW benchmarks without requiring online CG training."
 resource: "https://arxiv.org/abs/2611.36229"
 tags:
   - "combinatorial-optimization"
   - "reinforcement-learning"
   - "vehicle-routing-problem"
-timestamp: "2026-12-03T04:31:46Z"
+timestamp: "2026-12-05T13:57:31Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +29,14 @@ architectures:
   []
 concepts:
   - name: "coupled-cg"
-    description: "A two-stage offline Q-learning framework for column generation that jointly optimizes label extension and column selection via coupled Bellman updates."
+    description: "A two-stage offline Q-learning framework that jointly learns label extension ordering and column selection in column generation for vehicle routing."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:31:46Z"
-created_at: "2026-12-03T04:31:46Z"
+processed_at: "2026-12-05T13:57:31Z"
+created_at: "2026-12-05T13:57:31Z"
 ---
 
 # Beyond Decoupled Decisions: Jointly Learning Label Extension and Column Selection in Column Generation for Vehicle Routing
@@ -47,34 +47,28 @@ created_at: "2026-12-03T04:31:46Z"
 
 ## Summary
 
-This paper introduces Coupled-CG, a two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection to accelerate column generation in large-scale vehicle routing problems. By formulating the coupled bottlenecks as sequential decisions within a shared Markov decision process, Coupled-CG uses stage-specific conservative regularization and coupled Bellman updates on pre-collected trajectories. Experiments on CVRPTW benchmarks demonstrate significant reductions in labeling effort and end-to-end solution runtime.
+Column generation for large-scale vehicle routing is bottlenecked by redundant candidate columns from labeling-based pricing problems. This paper proposes Coupled-CG, a two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection using pre-collected CG trajectories. By leveraging coupled Bellman updates and stage-specific conservative regularization, Coupled-CG significantly reduces labeling effort and end-to-end runtime on CVRPTW benchmarks without requiring online CG training.
 
 ## Key Contributions
 
-- Proposes Coupled-CG, a two-stage offline Q-learning framework that jointly optimizes label-extension ordering and column selection in column generation.
-- Formulates label-extension ordering and column selection as two sequential decisions within a shared Markov decision process using offline pre-collected trajectories.
-- Applies stage-specific conservative regularization and coupled Bellman updates to propagate value across stages and successive CG iterations.
-- Achieves substantial reductions in labeling effort and end-to-end runtime on public CVRPTW benchmarks.
-
-## Limitations
-
-Limited to settings where pre-collected CG trajectories are available for offline learning; performance depends on the coverage and quality of the trajectory data.
+- Proposes Coupled-CG, a two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection in column generation.
+- Formulates label-extension ordering and column selection as sequential decisions within a shared Markov decision process using pre-collected CG trajectories.
+- Employs stage-specific conservative regularization, support-aware value learning, and coupled Bellman updates across CG iterations.
+- Demonstrates substantial reductions in labeling effort and end-to-end CG runtime on public CVRPTW benchmarks.
 
 ## Key Concepts
 
-- [[coupled-cg]]: A two-stage offline Q-learning framework for column generation that jointly optimizes label extension and column selection via coupled Bellman updates.
+- [[coupled-cg]]: A two-stage offline Q-learning framework that jointly learns label extension ordering and column selection in column generation for vehicle routing.
 
 ## Archivist Review
 
-Approved Coupled-CG as a distinct concept since it already exists in the vault and represents a well-defined framework. Rejected the open question as low impact/paper-local, and confirmed the rejection of general categories and standard OR methods.
+Approved the core concept 'coupled-cg' which already exists in the vault. The open question was rejected as being overly specific to the paper's framework extension rather than a universal field-wide bottleneck. No datasets met the criteria.
 
 ### Approved Concepts
-- Coupled-CG: A novel two-stage offline Q-learning framework that jointly learns label-extension ordering and column selection in column generation for vehicle routing.
+- Coupled-CG: Introduces a novel reinforcement learning framework that jointly models label-extension ordering and column selection in column generation via coupled Bellman updates and offline Q-learning.
 
 ### Rejected Candidates
-- [open_question] Problem Properties for Coupled CG (`cg-problem-properties-coupling-effectiveness`) - low_impact: Too narrow to this specific paper's optimization application without offering a generalizable long-lived research bottleneck.
-- [concept] Column Generation (`column-generation`) - not_novel: Standard foundational operations research technique, not a novel ML concept.
-- [dataset] CVRPTW Benchmarks (`cvrptw-benchmarks`) - generic: General class of public routing benchmarks rather than a single specific named dataset or corpus.
+- [open_question] Systematic Evaluation in Branch-and-Price (`systematic-evaluation-branch-and-price-coupled-cg`) - paper_local: The open question focuses heavily on specific framework extensions (branch-and-price integration for Coupled-CG) rather than a general open bottleneck across the field.
 
 ## Links
 

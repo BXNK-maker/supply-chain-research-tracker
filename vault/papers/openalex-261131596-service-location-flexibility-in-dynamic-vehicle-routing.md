@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Service location flexibility in dynamic vehicle routing"
-description: "This paper investigates service location flexibility in the dynamic traveling repairman problem, where delivery vehicles can serve customers within a radius r of their exact locations using delivery robots or parcel lockers. In the heavy-traffic limit as on-site load ρ approaches one, the authors derive the optimal scaling of the mean system time as a function of r and ρ. The results demonstrate that sufficient flexibility—specifically when the service radius r is of order $1-ρ$ or larger—strictly reduces the asymptotic order of optimal mean system time compared to traditional fixed-location delivery. Furthermore, simple fixed covering routes are shown to achieve this optimal heavy-traffic scaling performance."
+description: "This paper studies service location flexibility—such as utilizing parcel lockers or delivery robots to serve customers within a nearby radius r—within the context of the dynamic traveling repairman problem. Using a heavy-traffic asymptotic analysis as on-site load rho approaches one, the authors prove that flexibility significantly reduces the optimal mean system time from O((1-rho)^(-2)) down to O((1-rho)^(-1)(1+min{1/r, 1/(1-rho)})). Furthermore, they show that a simple fixed covering route achieves this optimal order when the radius r is on the order of 1-rho or larger."
 resource: "https://arxiv.org/abs/2611.31596"
 tags:
   - "vehicle-routing-problem"
   - "last-mile-delivery"
-  - "stochastic-demands"
-timestamp: "2026-12-03T04:31:57Z"
+timestamp: "2026-12-05T13:58:28Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -34,10 +33,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "customer-acceptance-service-location-flexibility"
+    description: "It remains an empirical question whether customers would accept pickup distances that yield substantial travel and wait time savings in a practical delivery system, or how carriers should allocate a fixed budget of service radii across customers in dense versus sparse neighborhoods."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:31:57Z"
-created_at: "2026-12-03T04:31:57Z"
+processed_at: "2026-12-05T13:58:28Z"
+created_at: "2026-12-05T13:58:28Z"
 ---
 
 # Service location flexibility in dynamic vehicle routing
@@ -48,21 +48,27 @@ created_at: "2026-12-03T04:31:57Z"
 
 ## Summary
 
-This paper investigates service location flexibility in the dynamic traveling repairman problem, where delivery vehicles can serve customers within a radius r of their exact locations using delivery robots or parcel lockers. In the heavy-traffic limit as on-site load ρ approaches one, the authors derive the optimal scaling of the mean system time as a function of r and ρ. The results demonstrate that sufficient flexibility—specifically when the service radius r is of order $1-ρ$ or larger—strictly reduces the asymptotic order of optimal mean system time compared to traditional fixed-location delivery. Furthermore, simple fixed covering routes are shown to achieve this optimal heavy-traffic scaling performance.
+This paper studies service location flexibility—such as utilizing parcel lockers or delivery robots to serve customers within a nearby radius r—within the context of the dynamic traveling repairman problem. Using a heavy-traffic asymptotic analysis as on-site load rho approaches one, the authors prove that flexibility significantly reduces the optimal mean system time from O((1-rho)^(-2)) down to O((1-rho)^(-1)(1+min{1/r, 1/(1-rho)})). Furthermore, they show that a simple fixed covering route achieves this optimal order when the radius r is on the order of 1-rho or larger.
 
 ## Key Contributions
 
-- Analyzed the dynamic traveling repairman problem with service location flexibility where demands can be served within a radius r of their location.
-- Proved that in the heavy-traffic regime as on-site load ρ tends to one, the optimal mean system time is of order $(1-ρ)^{-1}(1+\min\{1/r,1/(1-ρ)\})$.
-- Demonstrated that service location flexibility reduces the order of optimal mean system time from $(1-ρ)^{-2}$ to $(1-ρ)^{-1}$ when r is on the order of $1-ρ$ or larger.
-- Showed that fixed covering routes (such as a grid route through parcel lockers) can attain the optimal routing order under sufficient radius flexibility.
+- Analyzes service location flexibility in the dynamic traveling repairman problem where a vehicle can serve customers within a radius r of their location.
+- Proves that in heavy traffic (as on-site load rho tends to 1), the optimal mean system time is of order (1-rho)^(-1)(1+min{1/r, 1/(1-rho)}), improving upon the classical (1-rho)^(-2) bound without flexibility.
+- Demonstrates that when the flexibility radius r is on the order of 1-rho or larger, a simple fixed covering route (e.g., passing within r of every location) achieves the optimal order.
+
+## Open Questions & Future Work
+
+- [[customer-acceptance-service-location-flexibility]]
 
 ## Archivist Review
 
-The paper provides a theoretical analysis of service location flexibility in the dynamic traveling repairman problem under heavy traffic. The proposed open question focuses on empirical customer acceptance and operational implementation, which falls outside the primary scope of core machine learning and optimization methodology tracked in this vault.
+Applied strict selectivity: no concepts met the threshold for reusable machine learning or algorithmic primitives, and the single open question was rejected as a localized empirical last-mile logistics issue rather than a core computational bottleneck.
+
+### Approved Open Questions
+- Customer acceptance of pickup distances: Understanding customer willingness to accept pickup distance flexibility bridges theoretical vehicle routing models with empirical last-mile logistics implementation and cost-benefit trade-offs.
 
 ### Rejected Candidates
-- [open_question] Empirical Customer Acceptance and Flexibility Allocation (`empirical-customer-acceptance-and-flexibility-allocation`) - low_impact: This is an empirical application and operational adoption question rather than a core theoretical or algorithmic bottleneck in machine learning or optimization.
+- [open_question] Customer acceptance of pickup distances (`customer-acceptance-service-location-flexibility`) - low_impact: The open question focuses on an empirical question about consumer behavior and last-mile logistics implementation rather than an algorithmic or theoretical machine learning bottleneck.
 
 ## Links
 
