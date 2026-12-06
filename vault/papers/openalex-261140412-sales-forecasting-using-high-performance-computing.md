@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Sales Forecasting Using High-Performance Computing"
-description: "This paper addresses inventory management and assortment planning for a national retailer by scaling up sales forecasting using high-performance computing frameworks such as the Bell cluster and Dask. The authors perform extensive feature engineering, including second-degree interaction terms and principal component analysis (PCA), on SKU-store level sales data across three product categories. By comparing models such as linear regression, lasso regression, and ordinary least squares (OLS), the best-performing model is selected using adjusted R-square and root mean square error metrics."
+description: "This paper presents a scalable sales forecasting framework for a national retailer to improve inventory management and assortment planning at the SKU-store level. By utilizing high-performance computing resources including the Bell cluster and Dask, the authors process large-scale multi-category retail data through rigorous feature engineering, PCA, and interaction terms. Various regression models such as OLS, linear regression, and lasso regression are trained and compared using adjusted R-square and root mean square error metrics."
 resource: "https://arxiv.org/abs/2611.40412"
 tags:
   - "demand-forecasting"
-  - "time-series"
   - "machine-learning"
-timestamp: "2026-12-05T13:58:16Z"
+  - "time-series"
+timestamp: "2026-12-06T14:09:52Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -37,8 +37,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:58:16Z"
-created_at: "2026-12-05T13:58:16Z"
+processed_at: "2026-12-06T14:09:52Z"
+created_at: "2026-12-06T14:09:52Z"
 ---
 
 # Sales Forecasting Using High-Performance Computing
@@ -49,24 +49,24 @@ created_at: "2026-12-05T13:58:16Z"
 
 ## Summary
 
-This paper addresses inventory management and assortment planning for a national retailer by scaling up sales forecasting using high-performance computing frameworks such as the Bell cluster and Dask. The authors perform extensive feature engineering, including second-degree interaction terms and principal component analysis (PCA), on SKU-store level sales data across three product categories. By comparing models such as linear regression, lasso regression, and ordinary least squares (OLS), the best-performing model is selected using adjusted R-square and root mean square error metrics.
+This paper presents a scalable sales forecasting framework for a national retailer to improve inventory management and assortment planning at the SKU-store level. By utilizing high-performance computing resources including the Bell cluster and Dask, the authors process large-scale multi-category retail data through rigorous feature engineering, PCA, and interaction terms. Various regression models such as OLS, linear regression, and lasso regression are trained and compared using adjusted R-square and root mean square error metrics.
 
 ## Key Contributions
 
-- Improved inventory management and assortment planning for a national retailer via robust regression-based sales forecasting using high-performance computing (Bell cluster and Dask).
-- Evaluated feature engineering techniques including second-degree interaction terms and PCA across multiple data categories (batteries, brakes, and filters) at a unique SKU-store level.
-- Compared linear regression, lasso regression, and ordinary least squares (OLS) models, selecting the optimal configuration based on adjusted R-square and root mean square error (RMSE).
+- Improved inventory management and assortment planning for a national retailer using a robust regression-based sales forecasting model at a unique SKU-store combination level.
+- Leveraged high-performance computing via the Bell cluster and Dask machine learning libraries to scale feature engineering, hyper-parameter tuning, and exploratory data analysis across multiple product categories (batteries, brakes, and filters).
+- Evaluated multiple regression techniques (linear regression, lasso regression, and OLS) using second-degree interaction terms and PCA analysis, selecting the model with the highest adjusted R-square and lowest root mean square error.
 
 ## Limitations
 
-Limitations and future work are not detailed in the provided abstract excerpt.
+The abstract is cut off, and specific quantitative performance improvements or dataset scales are not detailed.
 
 ## Archivist Review
 
-The paper presents an application of high-performance computing and standard regression models to retail sales forecasting. Because the methods and open question are primarily routine engineering applications rather than distinct, reusable methodological breakthroughs or fundamental bottlenecks, all candidates were rejected to maintain high vault standards.
+Applied rigorous review standards to ensure high selectivity. The paper presents a standard application of high-performance computing and regression models to retail sales forecasting, which does not introduce broadly reusable conceptual primitives or foundational open questions suitable for a permanent research vault.
 
 ### Rejected Candidates
-- [open_question] Scaling Feature Interactions via HPC (`scaling-feature-interactions-hpc`) - low_impact: This open question focuses on scaling polynomial feature interactions using high-performance computing, which is a routine computational scaling problem rather than a fundamental methodological bottleneck.
+- [open_question] Expanding Feature Interactions via HPC (`expanding-feature-interactions-hpc`) - low_impact: The proposed open question is a routine request for scaling experiments and higher-order polynomial features without a deep algorithmic or theoretical bottleneck.
 
 ## Links
 

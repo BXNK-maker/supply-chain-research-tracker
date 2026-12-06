@@ -4,14 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Revisiting Learning to Delegate: LLM Discovered Heuristics for Large-Scale Vehicle Routing"
-description: "This paper introduces an automatic heuristic design framework where large language models autonomously discover and refine heuristics for subproblem selection in large-scale capacitated vehicle routing problems. By directly generating generalizable and interpretable heuristics rather than training task-specific neural networks, the proposed approach achieves robust out-of-distribution performance on large-scale instances."
+description: "This paper proposes an automatic heuristic design framework where large language models autonomously discover and refine heuristics for selecting subproblems in large-scale capacitated vehicle routing problems. Rather than training task-specific neural networks to select among pre-constructed subproblems, the approach discovers generalizable and interpretable heuristics that directly construct subproblems for downstream solvers. Experiments demonstrate that the proposed method maintains strong in-distribution performance while outperforming traditional neural network-based policies on out-of-distribution large-scale instances."
 resource: "https://arxiv.org/abs/2611.31090"
 tags:
-  - "vehicle-routing-problem"
   - "combinatorial-optimization"
+  - "vehicle-routing-problem"
   - "interpretable-machine-learning"
-  - "machine-learning"
-timestamp: "2026-12-05T13:57:26Z"
+timestamp: "2026-12-06T14:07:22Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,16 +28,14 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "autoseco"
-    description: "An iterative optimization framework where large language models autonomously discover and refine interpretable heuristics for subproblem selection in combinatorial optimization."
+  []
 datasets:
   []
 open_questions:
-  - name: "validation-panel-design-for-ahd"
-    description: "Future work needs to investigate how validation panel composition affects the selection of generated heuristic programs, exploring whether multi-domain or cross-distribution validation panels can better predict out-of-distribution performance and transferability across varying instance sizes, instance layouts, and repair solvers."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:57:26Z"
-created_at: "2026-12-05T13:57:26Z"
+processed_at: "2026-12-06T14:07:22Z"
+created_at: "2026-12-06T14:07:22Z"
 ---
 
 # Revisiting Learning to Delegate: LLM Discovered Heuristics for Large-Scale Vehicle Routing
@@ -49,31 +46,20 @@ created_at: "2026-12-05T13:57:26Z"
 
 ## Summary
 
-This paper introduces an automatic heuristic design framework where large language models autonomously discover and refine heuristics for subproblem selection in large-scale capacitated vehicle routing problems. By directly generating generalizable and interpretable heuristics rather than training task-specific neural networks, the proposed approach achieves robust out-of-distribution performance on large-scale instances.
+This paper proposes an automatic heuristic design framework where large language models autonomously discover and refine heuristics for selecting subproblems in large-scale capacitated vehicle routing problems. Rather than training task-specific neural networks to select among pre-constructed subproblems, the approach discovers generalizable and interpretable heuristics that directly construct subproblems for downstream solvers. Experiments demonstrate that the proposed method maintains strong in-distribution performance while outperforming traditional neural network-based policies on out-of-distribution large-scale instances.
 
 ## Key Contributions
 
-- Proposes an automatic heuristic design (AHD) framework using large language models to autonomously refine subproblem selection heuristics for large-scale capacitated vehicle routing problems.
-- Replaces task-specific neural network selection policies with generalizable, interpretable LLM-generated heuristics that directly construct subproblems.
-- Demonstrates comparable in-distribution performance and superior out-of-distribution performance on large-scale vehicle routing instances compared to prior neural network-based policies.
-
-## Open Questions & Future Work
-
-- [[validation-panel-design-for-ahd]]
-
-## Key Concepts
-
-- [[autoseco]]: An iterative optimization framework where large language models autonomously discover and refine interpretable heuristics for subproblem selection in combinatorial optimization.
+- Proposed automatic heuristic design (AHD) framework using large language models to autonomously discover subproblem selection heuristics for large-scale vehicle routing problems.
+- Discovered generalizable, interpretable LLM-generated heuristics that directly construct subproblems for routing optimization.
+- Demonstrated comparable in-distribution performance and superior out-of-distribution generalization on large-scale vehicle routing instances compared to neural network-based delegation policies.
 
 ## Archivist Review
 
-Approved the overarching concept 'Automatic Heuristic Design' using its canonical vault slug (autoseco) and the specific open question regarding validation panel design for heuristic search. No dataset candidates were provided or warranted.
+The paper proposes an automatic heuristic design framework using LLMs for vehicle routing, but the candidate open question regarding cross-distribution validation is standard empirical evaluation rather than a fundamental conceptual bottleneck. Therefore, no standalone vault notes are approved.
 
-### Approved Concepts
-- Automatic Heuristic Design: Central framework introduced in the paper to leverage LLMs for discovering generalizable combinatorial optimization heuristics.
-
-### Approved Open Questions
-- Validation Panel Design for Automated Heuristic Design: Understanding validation panel design is critical for automated algorithm discovery frameworks (AHD) to ensure that selected heuristic programs generalize robustly to unseen problem distributions without overfitting to specific validation instances.
+### Rejected Candidates
+- [open_question] Cross-Distribution Validation for AHD (`cross-distribution-validation-ahd`) - low_impact: This is a routine call for broader testing across validation panels, which falls under standard empirical evaluation rather than a fundamental open theoretical or technical bottleneck.
 
 ## Links
 

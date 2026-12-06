@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A hybrid quantum-classical neural network for learning to route"
-description: "This paper investigates hybrid quantum-classical neural networks for learning routing heuristics on the capacitated vehicle routing problem and its time-window variant. By replacing attention-based routing model modules (such as encoder feed-forward layers) with small four-qubit quantum neural networks, the authors achieve a 56.6% parameter reduction while preserving solution quality within approximately 0.5% of classical baselines. However, the study finds no systematic quantum-specific advantage over width-matched classical bottlenecks, identifying the approach primarily as a viable hybrid compression strategy."
+description: "This paper investigates hybrid quantum-classical neural networks by replacing parameter-heavy modules in attention-based neural routing models with small four-qubit quantum neural networks (QNNs). Evaluated on the capacitated vehicle routing problem (CVRP) and its time window variant (CVRPTW) with 10 to 100 customers, replacing encoder feed-forward layers reduces parameters by 56.6% while keeping solution quality within 0.5% of classical counterparts. However, the study finds no systematic quantum advantage over width-matched classical bottlenecks, framing QNNs as a viable module compression strategy."
 resource: "https://arxiv.org/abs/2609.00489"
 tags:
   - "machine-learning"
   - "combinatorial-optimization"
   - "vehicle-routing-problem"
-timestamp: "2026-12-05T14:01:08Z"
+  - "nisq-systems"
+timestamp: "2026-12-06T14:12:51Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -33,11 +34,10 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "quantum-specific-advantages-routing"
-    description: "Investigate whether quantum-specific properties, such as specialized inductive biases, enhanced sample efficiency, or hardware execution advantages, can provide tangible benefits over equally compact classical components in neural combinatorial optimization tasks."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T14:01:08Z"
-created_at: "2026-12-05T14:01:08Z"
+processed_at: "2026-12-06T14:12:51Z"
+created_at: "2026-12-06T14:12:51Z"
 ---
 
 # A hybrid quantum-classical neural network for learning to route
@@ -48,32 +48,26 @@ created_at: "2026-12-05T14:01:08Z"
 
 ## Summary
 
-This paper investigates hybrid quantum-classical neural networks for learning routing heuristics on the capacitated vehicle routing problem and its time-window variant. By replacing attention-based routing model modules (such as encoder feed-forward layers) with small four-qubit quantum neural networks, the authors achieve a 56.6% parameter reduction while preserving solution quality within approximately 0.5% of classical baselines. However, the study finds no systematic quantum-specific advantage over width-matched classical bottlenecks, identifying the approach primarily as a viable hybrid compression strategy.
+This paper investigates hybrid quantum-classical neural networks by replacing parameter-heavy modules in attention-based neural routing models with small four-qubit quantum neural networks (QNNs). Evaluated on the capacitated vehicle routing problem (CVRP) and its time window variant (CVRPTW) with 10 to 100 customers, replacing encoder feed-forward layers reduces parameters by 56.6% while keeping solution quality within 0.5% of classical counterparts. However, the study finds no systematic quantum advantage over width-matched classical bottlenecks, framing QNNs as a viable module compression strategy.
 
 ## Key Contributions
 
-- Investigated four-qubit quantum neural networks as parameter-heavy module replacements in attention-based routing models for the capacitated vehicle routing problem (CVRP) and CVRPTW.
-- Demonstrated that replacing encoder feed-forward modules with QNNs reduces model parameters by 56.6% while maintaining solution quality within 0.5% mean route length differences.
-- Showed that replacing both encoder feed-forward and attention output projections increases parameter reduction to 63.2% but incurs larger performance gaps on larger instances.
-- Concluded that QNN bottlenecks act as a viable hybrid-module compression strategy without showing a quantum-specific advantage over width-matched classical controls.
+- Investigated four-qubit quantum neural networks (QNNs) as module replacements within attention-based routing models for the capacitated vehicle routing problem (CVRP) and CVRPTW.
+- Demonstrated that replacing encoder feed-forward modules with QNNs reduces model parameters by 56.6% while maintaining mean route length differences within 0.5% of classical controls.
+- Showed that replacing both encoder feed-forward modules and attention output projections increases parameter reduction to 63.2% but widens performance gaps on larger instances.
+- Found no systematic quantum advantage over width-matched classical bottlenecks, identifying quantum modules primarily as viable compression strategies.
 
 ## Limitations
 
-The study does not demonstrate a systematic quantum-specific performance advantage over classical bottlenecks, and dual-module replacement leads to larger performance gaps on larger routing instances.
-
-## Open Questions & Future Work
-
-- [[quantum-specific-advantages-routing]]
+Quantum neural networks do not systematically outperform width-matched classical bottlenecks and exhibit larger performance degradation on larger routing instances when multiple modules are replaced.
 
 ## Archivist Review
 
-Applied strict scarcity and deduplication criteria. The open question candidate regarding quantum-specific benefits in routing is a duplicate of the existing vault entry 'quantum-specific-advantages-routing', so it was rejected in favor of the existing canonical note. No concepts or datasets met the threshold for permanent archival.
-
-### Approved Open Questions
-- Quantum-Specific Benefits in Routing: Determines whether hybrid quantum-classical architectures can genuinely outperform classical compressed models or if performance parity persists across quantum advantages.
+We reviewed the candidate concept and open question. The concept is too paper-local to routing model module replacement, and the open question is a duplicate of quantum-specific-advantages-routing already present in the vault. Therefore, no new notes are approved.
 
 ### Rejected Candidates
-- [open_question] Quantum-Specific Benefits in Routing (`quantum-specific-benefits-in-routing`) - duplicate_existing: A nearly identical open question already exists in the vault under the slug 'quantum-specific-advantages-routing'.
+- [concept] Hybrid Quantum-Classical Neural Network for Routing (`hybrid-quantum-classical-neural-network-for-routing`) - paper_local: Too paper-local and specific to routing model compression with QNNs; does not represent a broadly recurring foundational ML paradigm.
+- [open_question] Quantum-Specific Benefits in Routing (`quantum-specific-benefits-routing`) - duplicate_existing: Overlaps with existing vault question quantum-specific-advantages-routing.
 
 ## Links
 

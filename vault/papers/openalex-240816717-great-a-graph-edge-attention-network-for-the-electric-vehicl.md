@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "GREAT: A graph edge attention network for the electric vehicle routing problem with asymmetric costs"
-description: "The paper introduces the Graph Edge Attention Network (GREAT), a neural architecture operating purely in edge space to effectively handle asymmetric, non-Euclidean energy costs in the Electric Vehicle Routing Problem (EVRP). Integrated into an end-to-end reinforcement learning framework, GREAT jointly optimizes routing and charging decisions using real-world topological road data. Experiments across San Francisco, Vienna, and Gothenburg demonstrate that GREAT outperforms traditional heuristics and achieves substantial energy reductions with orders-of-magnitude faster runtimes."
+description: "The paper introduces the Graph Edge Attention Network (GREAT), a novel neural architecture operating purely in edge space to handle asymmetric, non-Euclidean energy costs in the Electric Vehicle Routing Problem (EVRP). Integrated into an end-to-end reinforcement learning framework, GREAT jointly optimizes routing and charging decisions using topological road network features. Evaluated on real-world data from San Francisco, Vienna, and Gothenburg, GREAT outperforms strong heuristic baselines in energy efficiency while offering substantial speedups. Furthermore, it achieves state-of-the-art performance among neural methods on standard non-Euclidean routing problems."
 resource: "https://arxiv.org/abs/2408.16717"
 tags:
-  - "vehicle-routing-problem"
+  - "machine-learning"
   - "reinforcement-learning"
-  - "demand-forecasting"
-timestamp: "2026-12-05T13:59:15Z"
+  - "vehicle-routing-problem"
+  - "time-series"
+timestamp: "2026-12-06T14:11:02Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,14 +31,15 @@ architectures:
   []
 concepts:
   - name: "graph-edge-attention-network"
-    description: "A graph neural network architecture that operates purely in edge space rather than on node coordinates to naturally handle asymmetric routing costs."
+    description: "A graph neural network architecture operating purely in edge space to naturally handle asymmetric edge costs in routing problems."
 datasets:
   []
 open_questions:
-  []
+  - name: "scalable-edge-based-routing-cvrp-op"
+    description: "Extend scalable architectures, divide-and-conquer frameworks, and curriculum learning pipelines to large-scale routing formulations such as the Capacitated Vehicle Routing Problem (CVRP) and the Orienteering Problem (OP) beyond the Traveling Salesman Problem (TSP)."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:59:15Z"
-created_at: "2026-12-05T13:59:15Z"
+processed_at: "2026-12-06T14:11:02Z"
+created_at: "2026-12-06T14:11:02Z"
 ---
 
 # GREAT: A graph edge attention network for the electric vehicle routing problem with asymmetric costs
@@ -48,28 +50,35 @@ created_at: "2026-12-05T13:59:15Z"
 
 ## Summary
 
-The paper introduces the Graph Edge Attention Network (GREAT), a neural architecture operating purely in edge space to effectively handle asymmetric, non-Euclidean energy costs in the Electric Vehicle Routing Problem (EVRP). Integrated into an end-to-end reinforcement learning framework, GREAT jointly optimizes routing and charging decisions using real-world topological road data. Experiments across San Francisco, Vienna, and Gothenburg demonstrate that GREAT outperforms traditional heuristics and achieves substantial energy reductions with orders-of-magnitude faster runtimes.
+The paper introduces the Graph Edge Attention Network (GREAT), a novel neural architecture operating purely in edge space to handle asymmetric, non-Euclidean energy costs in the Electric Vehicle Routing Problem (EVRP). Integrated into an end-to-end reinforcement learning framework, GREAT jointly optimizes routing and charging decisions using topological road network features. Evaluated on real-world data from San Francisco, Vienna, and Gothenburg, GREAT outperforms strong heuristic baselines in energy efficiency while offering substantial speedups. Furthermore, it achieves state-of-the-art performance among neural methods on standard non-Euclidean routing problems.
 
 ## Key Contributions
 
-- Proposes Graph Edge Attention Network (GREAT), an architecture operating purely in edge space to handle asymmetric, non-Euclidean energy costs in routing problems.
-- Integrates GREAT into an end-to-end reinforcement learning framework that jointly optimizes routing and charging decisions for the Electric Vehicle Routing Problem (EVRP).
-- Achieves energy reductions of up to 8.78% while reducing runtime by a factor of 60 compared to a strong HGS-based EVRP heuristic.
-- Demonstrates state-of-the-art performance among neural methods on standard asymmetric routing problems including TSP, CVRP, and Orienteering Problem.
+- Proposes the Graph Edge Attention Network (GREAT), an architecture operating purely in edge space to naturally handle asymmetric routing costs.
+- Integrates GREAT into an end-to-end reinforcement learning framework that jointly optimizes routing and charging decisions for the Electric Vehicle Routing Problem.
+- Achieves energy reductions of up to 8.78% while reducing runtime by a factor of 60 compared to strong heuristic baselines across San Francisco, Vienna, and Gothenburg road networks.
+- Demonstrates state-of-the-art performance among neural methods for non-Euclidean routing problems such as TSP, CVRP, and Orienteering Problem.
+
+## Open Questions & Future Work
+
+- [[scalable-edge-based-routing-cvrp-op]]
 
 ## Key Concepts
 
-- [[graph-edge-attention-network]]: A graph neural network architecture that operates purely in edge space rather than on node coordinates to naturally handle asymmetric routing costs.
+- [[graph-edge-attention-network]]: A graph neural network architecture operating purely in edge space to naturally handle asymmetric edge costs in routing problems.
 
 ## Archivist Review
 
-Approved the core architectural concept 'Graph Edge Attention Network (GREAT)' which already exists in the vault under graph-edge-attention-network. The open question was rejected as routine future work requesting scaling, stochasticity, and additional constraints. No datasets met the strict novelty and standalone criteria.
+Approved the core edge-based neural architecture (reused standard slug format) and the open question regarding scaling edge-based routing to larger variants. Rejected the geographic datasets as they are not standardized machine learning benchmarks.
 
 ### Approved Concepts
-- Graph Edge Attention Network (GREAT): Introduces a novel architecture operating purely in edge space to handle asymmetric non-Euclidean edge metrics for routing problems.
+- Graph Edge Attention Network (GREAT): Introduces a novel architecture operating purely in edge space rather than node space to handle asymmetric routing costs effectively.
+
+### Approved Open Questions
+- Scaling Edge-Based Models to CVRP and OP: As real-world routing instances span thousands of nodes, overcoming the quadratic memory complexity of edge-centric models across diverse problem variants is critical for practical deployment.
 
 ### Rejected Candidates
-- [open_question] Fleet-Scale and Stochastic EVRP (`fleet-scale-stochastic-evrp`) - not_novel: Standard future work involving scaling, stochasticity, and multi-vehicle extensions without a sharply defined core bottleneck mechanism.
+- [dataset] San Francisco-Vienna-Gothenburg road networks (`san-francisco-vienna-gothenburg-road-networks`) - not_novel: Geographic city road networks are not standardized, shared ML benchmarks with public canonical URLs suitable as vault-level datasets.
 
 ## Links
 

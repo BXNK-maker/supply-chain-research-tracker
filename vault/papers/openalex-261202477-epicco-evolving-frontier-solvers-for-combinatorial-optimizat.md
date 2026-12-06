@@ -4,13 +4,15 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents"
-description: "The paper introduces EpicCO, a multi-agent evolutionary search framework that leverages large language models to improve complete, expert-refined state-of-the-art combinatorial optimization solvers. EpicCO employs a lead and scout island architecture with source-code modifications, migration mechanisms, and paired statistical tests to reliably select improvements. Evaluated across eight diverse classical and industrial combinatorial optimization problems, EpicCO consistently outperforms existing solvers and establishes new state-of-the-art results under comparable or reduced computational budgets."
+description: "This paper introduces EpicCO, a multi-agent evolutionary framework that leverages large language models to improve complete, expert-refined combinatorial optimization solvers through source-code modifications. By organizing agents into lead and scout islands with migration mechanisms and paired statistical tests, EpicCO effectively explores diverse algorithmic variants. Evaluated across eight state-of-the-art solvers for classical and real-world problems, EpicCO consistently improves performance, reducing solution gaps and surpassing previous competition winners and published baselines."
 resource: "https://arxiv.org/abs/2612.02477"
 tags:
   - "combinatorial-optimization"
-  - "machine-learning"
   - "evolutionary-algorithms"
-timestamp: "2026-12-05T13:59:31Z"
+  - "machine-learning"
+  - "vehicle-routing-problem"
+  - "last-mile-delivery"
+timestamp: "2026-12-06T14:12:26Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,15 +30,15 @@ architectures:
   []
 concepts:
   - name: "epicco"
-    description: "A multi-agent evolutionary search framework for improving complete combinatorial optimization solver implementations using large language models."
+    description: "A multi-agent evolutionary framework using lead and scout islands to evolve and improve complete combinatorial optimization solver implementations."
 datasets:
   []
 open_questions:
   - name: "llm-agents-mature-solvers"
-    description: "Explore whether large language model agents can be extended beyond localized heuristic tuning to discover foundational architectural modifications, complex data structures, and novel control strategies across extremely large, mature codebases of state-of-the-art optimization software without human intervention."
+    description: "Investigate whether and how large language model agents can effectively extend beyond optimizing isolated heuristic components or templates to further improve and discover innovations across large-scale, mature state-of-the-art combinatorial optimization solvers comprising thousands of lines of highly optimized code."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:59:31Z"
-created_at: "2026-12-05T13:59:31Z"
+processed_at: "2026-12-06T14:12:26Z"
+created_at: "2026-12-06T14:12:26Z"
 ---
 
 # EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents
@@ -47,14 +49,14 @@ created_at: "2026-12-05T13:59:31Z"
 
 ## Summary
 
-The paper introduces EpicCO, a multi-agent evolutionary search framework that leverages large language models to improve complete, expert-refined state-of-the-art combinatorial optimization solvers. EpicCO employs a lead and scout island architecture with source-code modifications, migration mechanisms, and paired statistical tests to reliably select improvements. Evaluated across eight diverse classical and industrial combinatorial optimization problems, EpicCO consistently outperforms existing solvers and establishes new state-of-the-art results under comparable or reduced computational budgets.
+This paper introduces EpicCO, a multi-agent evolutionary framework that leverages large language models to improve complete, expert-refined combinatorial optimization solvers through source-code modifications. By organizing agents into lead and scout islands with migration mechanisms and paired statistical tests, EpicCO effectively explores diverse algorithmic variants. Evaluated across eight state-of-the-art solvers for classical and real-world problems, EpicCO consistently improves performance, reducing solution gaps and surpassing previous competition winners and published baselines.
 
 ## Key Contributions
 
-- Formulated solver improvement as an evolutionary search over complete solver implementations using LLM agents.
-- Proposed EpicCO, a multi-agent framework featuring lead and scout islands with migration and paired statistical tests for reliable selection.
-- Evaluated on eight state-of-the-art solvers covering four classical and four real-world/industrial combinatorial optimization problems, consistently improving all of them under comparable or smaller computational budgets.
-- Achieved new state-of-the-art results including surpassing challenge winners in last-mile routing and significantly reducing gaps to best-known solutions across vehicle routing, weighted vertex coloring, and glass cutting.
+- Formulates solver improvement as an evolutionary search over complete solver implementations using a multi-agent framework (EpicCO) with lead and scout islands.
+- Employs migration mechanisms and paired statistical tests to reliably integrate source-code modifications and select superior solver variants.
+- Evaluated across eight state-of-the-art solvers spanning classical and real-world combinatorial optimization problems, consistently improving performance and establishing new state-of-the-art results.
+- Surpasses challenge winners and best published results on benchmarks such as last-mile routing and critical node detection.
 
 ## Open Questions & Future Work
 
@@ -62,17 +64,17 @@ The paper introduces EpicCO, a multi-agent evolutionary search framework that le
 
 ## Key Concepts
 
-- [[epicco]]: A multi-agent evolutionary search framework for improving complete combinatorial optimization solver implementations using large language models.
+- [[epicco]]: A multi-agent evolutionary framework using lead and scout islands to evolve and improve complete combinatorial optimization solver implementations.
 
 ## Archivist Review
 
-Approved the core concept EpicCO as a significant multi-agent evolutionary search framework for combinatorial optimization solver codebases, along with the open question regarding LLM agent scaling on mature expert-refined software. No standalone datasets were approved since the benchmarks evaluated were standard problem suites rather than specific named datasets meeting vault criteria.
+Approved EpicCO as a distinct multi-agent source-code level evolutionary framework and reused the existing vault open question for LLM-driven mature solver optimization. No novel named standalone datasets were present.
 
 ### Approved Concepts
-- EpicCO: Introduces a novel multi-agent evolutionary search framework over complete solver implementations to improve state-of-the-art combinatorial optimization solvers.
+- EpicCO: Introduces a novel multi-agent evolutionary framework for improving state-of-the-art combinatorial optimization solvers via source-code modifications.
 
 ### Approved Open Questions
-- LLM Agents for Mature Solvers: Determining the scaling limits of LLM-based software optimization on massive codebases is vital for understanding whether AI agents can autonomously push past decades of human expert engineering in complex engineering domains.
+- LLM Agents for Mature Solvers: Understanding the limits of LLM-driven software engineering and program-level search for highly optimized scientific code is crucial for advancing automated algorithm design beyond toy heuristics.
 
 ## Links
 

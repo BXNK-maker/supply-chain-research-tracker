@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "The Stigmergic Index: A Biomimetic Edge Centrality for Spatial Network Analysis"
-description: "This paper introduces the Stigmergic Index, a novel topological and behavioural edge centrality metric for spatial network analysis inspired by Ant Colony Optimization and stigmergic dynamics. Rather than focusing on traditional network optimization tasks like vehicle routing, the authors leverage decentralized swarm exploration to gather structural diagnostics about underlying networks. The proposed index accounts for path polarization effects, showing divergences from traditional shortest-path-based assumptions such as betweenness centrality."
+description: "This paper introduces the Stigmergic Index, a novel topological and behavioural edge centrality metric for spatial network analysis inspired by the decentralized pheromone dynamics of Ant Colony Optimization. Rather than using swarm intelligence solely for optimization tasks like vehicle routing, the authors leverage stigmergic exploration to gather diagnostic information about network structure. The proposed index aligns with traditional betweenness centrality on simple grids while capturing path polarization effects that diverge from standard shortest-path assumptions."
 resource: "https://arxiv.org/abs/2611.30301"
 tags:
   - "machine-learning"
-  - "vehicle-routing-problem"
-timestamp: "2026-12-05T13:59:35Z"
+  - "time-series"
+timestamp: "2026-12-06T14:12:30Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +29,14 @@ architectures:
   []
 concepts:
   - name: "stigmergic-index"
-    description: "A topological and behavioural edge centrality metric based on stigmergic dynamics and swarm intelligence for spatial network analysis."
+    description: "A novel topological and behavioural edge centrality metric based on decentralized stigmergic dynamics from Ant Colony Optimization."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:59:35Z"
-created_at: "2026-12-05T13:59:35Z"
+processed_at: "2026-12-06T14:12:30Z"
+created_at: "2026-12-06T14:12:30Z"
 ---
 
 # The Stigmergic Index: A Biomimetic Edge Centrality for Spatial Network Analysis
@@ -47,24 +47,31 @@ created_at: "2026-12-05T13:59:35Z"
 
 ## Summary
 
-This paper introduces the Stigmergic Index, a novel topological and behavioural edge centrality metric for spatial network analysis inspired by Ant Colony Optimization and stigmergic dynamics. Rather than focusing on traditional network optimization tasks like vehicle routing, the authors leverage decentralized swarm exploration to gather structural diagnostics about underlying networks. The proposed index accounts for path polarization effects, showing divergences from traditional shortest-path-based assumptions such as betweenness centrality.
+This paper introduces the Stigmergic Index, a novel topological and behavioural edge centrality metric for spatial network analysis inspired by the decentralized pheromone dynamics of Ant Colony Optimization. Rather than using swarm intelligence solely for optimization tasks like vehicle routing, the authors leverage stigmergic exploration to gather diagnostic information about network structure. The proposed index aligns with traditional betweenness centrality on simple grids while capturing path polarization effects that diverge from standard shortest-path assumptions.
 
 ## Key Contributions
 
-- Introduces the Stigmergic Index, a biomimetic edge centrality metric derived from stigmergic dynamics and swarm intelligence for spatial network analysis.
-- Demonstrates that the stigmergic index captures path polarization effects that diverge from traditional shortest-path-based centrality measures like betweenness centrality.
-- Shifts the application of Ant Colony Optimization from traditional network optimization tasks (such as vehicle routing) to network structural diagnostics.
+- Introduced the Stigmergic Index, a novel biomimetic edge centrality metric derived from decentralized stigmergic dynamics in Ant Colony Optimization for spatial network analysis.
+- Demonstrated that the Stigmergic Index shares baseline structural properties with traditional betweenness centrality on simple grids while accounting for path polarization effects that diverge from strict shortest-path assumptions.
+- Shifted the perspective of swarm intelligence in network analysis from optimization tasks (e.g., vehicle routing) to gathering diagnostic structural information about underlying networks.
+
+## Limitations
+
+The abstract does not specify empirical limitations, scale constraints, or computational complexity bounds of the proposed index.
 
 ## Key Concepts
 
-- [[stigmergic-index]]: A topological and behavioural edge centrality metric based on stigmergic dynamics and swarm intelligence for spatial network analysis.
+- [[stigmergic-index]]: A novel topological and behavioural edge centrality metric based on decentralized stigmergic dynamics from Ant Colony Optimization.
 
 ## Archivist Review
 
-The Stigmergic Index is already present in the vault as an existing concept (stigmergic-index), and its definition matches the paper's core contribution cleanly. Therefore, we preserve the existing concept note without duplication, adhering strictly to scarcity and deduplication guidelines.
+Approved the Stigmergic Index as a novel topological and behavioral edge centrality metric that expands spatial network analysis. Ant Colony Optimization was correctly rejected as a pre-existing metaheuristic.
 
 ### Approved Concepts
-- Stigmergic Index: It introduces a novel biomimetic edge centrality metric based on swarm intelligence and stigmergic dynamics for spatial network analysis.
+- Stigmergic Index: It is the core methodological contribution of the paper, providing a biomimetic edge centrality metric based on ant colony optimization and stigmergic dynamics.
+
+### Rejected Candidates
+- [concept] Ant Colony Optimization (`ant-colony-optimization`) - not_novel: Ant Colony Optimization is a well-established foundational metaheuristic rather than a novel concept introduced by this paper.
 
 ## Links
 

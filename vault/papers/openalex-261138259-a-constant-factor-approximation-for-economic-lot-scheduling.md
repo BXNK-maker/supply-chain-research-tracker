@@ -4,14 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A Constant-Factor Approximation for Economic Lot Scheduling"
-description: "This paper establishes the first constant-factor approximation algorithm for the economic lot scheduling problem against unrestricted dynamic policies, operating without parametric assumptions. The approach relies on a novel convex relaxation that models machine time competition and a priority-based scheduling rule with a polynomial-size policy description. This overcomes longstanding theoretical gaps in production scheduling and inventory management dating back to the 1950s."
+description: "This paper studies the economic lot scheduling problem, presenting the first constant-factor approximation algorithm relative to unrestricted dynamic policies without relying on restrictive parametric assumptions. The approach relies on a novel convex relaxation capturing inventory consequences of machine time competition combined with a priority-based scheduling rule. Furthermore, the resulting policy admits a polynomial-size description allowing efficient recovery of production decisions despite potential exponential size in cyclic schedules."
 resource: "https://arxiv.org/abs/2611.38259"
 tags:
+  - "combinatorial-optimization"
   - "approximation-algorithms"
-  - "demand-forecasting"
-  - "stochastic-demands"
-  - "time-series"
-timestamp: "2026-12-05T13:58:22Z"
+timestamp: "2026-12-06T14:09:56Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -26,16 +24,14 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "economic-lot-scheduling-problem"
-    description: "A fundamental problem in production scheduling and inventory management concerning the optimal production of multiple commodities sharing a common machine to minimize setup and holding costs."
+  []
 datasets:
   []
 open_questions:
-  - name: "improved-approximation-guarantees-elsp"
-    description: "Future work should focus on establishing cleaner and tighter approximation guarantees that improve upon the current constant-factor bounds for the economic lot scheduling problem, ideally closing the gap toward more optimal performance ratios."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:58:22Z"
-created_at: "2026-12-05T13:58:22Z"
+processed_at: "2026-12-06T14:09:56Z"
+created_at: "2026-12-06T14:09:56Z"
 ---
 
 # A Constant-Factor Approximation for Economic Lot Scheduling
@@ -46,38 +42,24 @@ created_at: "2026-12-05T13:58:22Z"
 
 ## Summary
 
-This paper establishes the first constant-factor approximation algorithm for the economic lot scheduling problem against unrestricted dynamic policies, operating without parametric assumptions. The approach relies on a novel convex relaxation that models machine time competition and a priority-based scheduling rule with a polynomial-size policy description. This overcomes longstanding theoretical gaps in production scheduling and inventory management dating back to the 1950s.
+This paper studies the economic lot scheduling problem, presenting the first constant-factor approximation algorithm relative to unrestricted dynamic policies without relying on restrictive parametric assumptions. The approach relies on a novel convex relaxation capturing inventory consequences of machine time competition combined with a priority-based scheduling rule. Furthermore, the resulting policy admits a polynomial-size description allowing efficient recovery of production decisions despite potential exponential size in cyclic schedules.
 
 ## Key Contributions
 
-- Proposes the first constant-factor approximation algorithm for the general economic lot scheduling problem against unrestricted dynamic policies.
-- Introduces a novel convex relaxation capturing the inventory consequences of machine time competition without parametric restrictions.
-- Combines a priority-based scheduling rule with polynomial-size policy descriptions to efficiently recover individual production decisions.
+- Proposes the first constant-factor approximation algorithm for the general economic lot scheduling problem with respect to unrestricted dynamic policies.
+- Develops a novel convex relaxation capturing the inventory consequences of machine time competition without parametric assumptions.
+- Introduces a priority-based scheduling rule whose analysis links machine occupation to inventory requirements, admitting a polynomial-size description.
 
 ## Limitations
 
-The abstract does not report empirical evaluation on specific industrial datasets, focusing instead on theoretical approximation guarantees.
-
-## Open Questions & Future Work
-
-- [[improved-approximation-guarantees-elsp]]
-
-## Key Concepts
-
-- [[economic-lot-scheduling-problem]]: A fundamental problem in production scheduling and inventory management concerning the optimal production of multiple commodities sharing a common machine to minimize setup and holding costs.
+Limitations are not explicitly discussed in the abstract.
 
 ## Archivist Review
 
-Approved the classic economic lot scheduling problem concept and its corresponding approximation bound open question, maintaining high selectivity by rejecting paper-local subcomponents.
-
-### Approved Concepts
-- Economic Lot Scheduling Problem: It provides the first constant-factor approximation guarantee for a foundational, decades-old problem in production scheduling against unrestricted dynamic policies.
-
-### Approved Open Questions
-- Improved Approximation Guarantees: Improving approximation factors is fundamentally important for advancing the theoretical limits and practical applicability of scheduling and inventory algorithms.
+Checked the submitted concept against the vault and found that economic-lot-scheduling-problem is already present. No new concepts, datasets, or open questions meet the strict novelty and reusability standards for addition.
 
 ### Rejected Candidates
-- [concept] Convex Relaxation for Economic Lot Scheduling (`convex-relaxation-for-elsp`) - subcomponent_of_broader_mechanism: Subcomponent of the broader economic lot scheduling problem and technique.
+- [concept] Economic Lot Scheduling Problem (`economic-lot-scheduling-problem`) - duplicate_existing: Already exists in the vault as a canonical concept note.
 
 ## Links
 

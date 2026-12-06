@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "An Exact Branch-Price-and-Cut Algorithm for the Vehicle Routing Problem with Floating Targets"
-description: "The paper proposes an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), a generalization of the capacitated vehicle routing problem where targets can actively move toward vehicles at a bounded speed. The core methodology features a novel dominance criterion for the pricing labeling algorithm based on closed-form upper and lower bounds on trajectory costs. Experiments show that the exact algorithm improves computation time over prior dynamic programming approaches, while a relaxed heuristic version matches all certified benchmark optima more efficiently."
+description: "This paper introduces an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), where targets can actively move toward vehicles at bounded speeds. The core methodological contribution is a novel dominance criterion for the pricing labeling algorithm based on closed-form lower and upper bounds on vehicle trajectory costs. The proposed exact algorithm outperforms prior exact dynamic programming methods, while a relaxed heuristic variant achieves faster computation times without sacrificing optimality on the evaluated benchmark."
 resource: "https://arxiv.org/abs/2611.34490"
 tags:
   - "vehicle-routing-problem"
   - "combinatorial-optimization"
-  - "robotics"
-timestamp: "2026-12-05T13:58:39Z"
+timestamp: "2026-12-06T14:10:47Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,15 +28,15 @@ architectures:
   []
 concepts:
   - name: "vehicle-routing-problem-with-floating-targets"
-    description: "A variant of the vehicle routing problem where targets can move at a bounded speed to meet vehicles at space-time meeting points."
+    description: "A generalization of the capacitated vehicle routing problem where targets can actively move toward vehicles at bounded speeds to optimize meeting points in space-time."
 datasets:
   []
 open_questions:
   - name: "target-specific-dominance-tests-vrpft"
-    description: "Future work includes applying the dominance test separately to each possible next target so that individual extensions of a label can be pruned even when the label itself is not dominated, and extending the criterion to targets with time windows or release times."
+    description: "Future work involves refining the labeling algorithm's dominance test to evaluate each potential next target individually, allowing label extensions to be pruned even when the parent label itself is not dominated, and extending the framework to handle targets with time windows or release times."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:58:39Z"
-created_at: "2026-12-05T13:58:39Z"
+processed_at: "2026-12-06T14:10:47Z"
+created_at: "2026-12-06T14:10:47Z"
 ---
 
 # An Exact Branch-Price-and-Cut Algorithm for the Vehicle Routing Problem with Floating Targets
@@ -48,14 +47,14 @@ created_at: "2026-12-05T13:58:39Z"
 
 ## Summary
 
-The paper proposes an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), a generalization of the capacitated vehicle routing problem where targets can actively move toward vehicles at a bounded speed. The core methodology features a novel dominance criterion for the pricing labeling algorithm based on closed-form upper and lower bounds on trajectory costs. Experiments show that the exact algorithm improves computation time over prior dynamic programming approaches, while a relaxed heuristic version matches all certified benchmark optima more efficiently.
+This paper introduces an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT), where targets can actively move toward vehicles at bounded speeds. The core methodological contribution is a novel dominance criterion for the pricing labeling algorithm based on closed-form lower and upper bounds on vehicle trajectory costs. The proposed exact algorithm outperforms prior exact dynamic programming methods, while a relaxed heuristic variant achieves faster computation times without sacrificing optimality on the evaluated benchmark.
 
 ## Key Contributions
 
-- Developed an exact branch-price-and-cut algorithm to solve the Vehicle Routing Problem with Floating Targets (VRPFT).
-- Introduced a dominance criterion for the pricing labeling algorithm using closed-form lower and upper bounds on vehicle trajectory costs.
-- Demonstrated that the exact algorithm outperforms prior exact dynamic programming approaches in computation time on identical hardware.
-- Provided a relaxed pruning criterion yielding a fast heuristic that matches all certified optima on the benchmark.
+- Developed an exact branch-price-and-cut algorithm for the Vehicle Routing Problem with Floating Targets (VRPFT).
+- Proposed a dominance criterion for the pricing labeling algorithm utilizing closed-form lower and upper bounds on vehicle trajectory costs.
+- Demonstrated that the exact branch-price-and-cut algorithm outperforms prior exact dynamic programming approaches in computation time on identical hardware.
+- Introduced a relaxed aggressive pruning heuristic that is faster than the exact algorithm while matching every certified optimum on the benchmark.
 
 ## Open Questions & Future Work
 
@@ -63,17 +62,17 @@ The paper proposes an exact branch-price-and-cut algorithm for the Vehicle Routi
 
 ## Key Concepts
 
-- [[vehicle-routing-problem-with-floating-targets]]: A variant of the vehicle routing problem where targets can move at a bounded speed to meet vehicles at space-time meeting points.
+- [[vehicle-routing-problem-with-floating-targets]]: A generalization of the capacitated vehicle routing problem where targets can actively move toward vehicles at bounded speeds to optimize meeting points in space-time.
 
 ## Archivist Review
 
-Approved the core problem formulation concept (Vehicle Routing Problem with Floating Targets) and its specific open research question regarding dominance test refinement for label extensions. No routine datasets or subcomponents were approved.
+Approved the VRPFT concept and the target-specific dominance test open question as they represent novel problem formulations and technical bottlenecks in exact vehicle routing algorithms. Both fit well into the existing taxonomy and maintain the strict selectivity standards of the vault.
 
 ### Approved Concepts
-- Vehicle Routing Problem with Floating Targets: Introduces a novel generalization of the capacitated vehicle routing problem where targets can actively move toward vehicles.
+- Vehicle Routing Problem with Floating Targets: Introduces a novel variant of the vehicle routing problem where targets can move towards vehicles at bounded speeds, requiring joint routing and space-time meeting point optimization.
 
 ### Approved Open Questions
-- Refining Dominance Tests for Floating Targets: Developing target-specific dominance tests and incorporating temporal constraints like time windows are crucial for scaling exact branch-price-and-cut algorithms to larger and more complex mobile-target routing instances.
+- Target-Specific Dominance Tests VRPFT: Refining dominance criteria at the individual extension level and incorporating complex temporal constraints like time windows are critical for scaling exact algorithms to larger and more complex mobile routing instances.
 
 ## Links
 

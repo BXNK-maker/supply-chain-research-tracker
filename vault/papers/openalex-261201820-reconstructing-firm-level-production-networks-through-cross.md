@@ -4,12 +4,11 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Reconstructing firm-level production networks through cross-country transfer learning"
-description: "This paper investigates cross-country transfer learning for reconstructing firm-level production networks (FPNs) in data-scarce economies. By relying solely on firms' sectors, sales, and locations without target country supply links, a machine-learning model trained on one country's FPN successfully infers the network of a completely different economy. Validated on large empirical datasets from Ecuador and Japan, the approach accurately captures degree distributions, geographical supply patterns, and systemic risk while scaling to massive national economies."
+description: "This paper introduces a cross-country transfer learning approach to reconstruct firm-level production networks (FPNs) for countries lacking such data. By leveraging a machine-learning model trained on one country's FPN using only firm sectors, sales, and locations, the method accurately infers supply chains in entirely different economies, as validated across Ecuador and Japan. The approach successfully captures degree distributions, geographic supply link patterns, and systemic risk, scaling up to reconstruct large national networks with hundreds of millions of links."
 resource: "https://arxiv.org/abs/2612.01820"
 tags:
   - "machine-learning"
-  - "time-series"
-timestamp: "2026-12-05T13:57:41Z"
+timestamp: "2026-12-06T14:09:47Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -35,8 +34,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-05T13:57:41Z"
-created_at: "2026-12-05T13:57:41Z"
+processed_at: "2026-12-06T14:09:47Z"
+created_at: "2026-12-06T14:09:47Z"
 ---
 
 # Reconstructing firm-level production networks through cross-country transfer learning
@@ -47,18 +46,21 @@ created_at: "2026-12-05T13:57:41Z"
 
 ## Summary
 
-This paper investigates cross-country transfer learning for reconstructing firm-level production networks (FPNs) in data-scarce economies. By relying solely on firms' sectors, sales, and locations without target country supply links, a machine-learning model trained on one country's FPN successfully infers the network of a completely different economy. Validated on large empirical datasets from Ecuador and Japan, the approach accurately captures degree distributions, geographical supply patterns, and systemic risk while scaling to massive national economies.
+This paper introduces a cross-country transfer learning approach to reconstruct firm-level production networks (FPNs) for countries lacking such data. By leveraging a machine-learning model trained on one country's FPN using only firm sectors, sales, and locations, the method accurately infers supply chains in entirely different economies, as validated across Ecuador and Japan. The approach successfully captures degree distributions, geographic supply link patterns, and systemic risk, scaling up to reconstruct large national networks with hundreds of millions of links.
 
 ## Key Contributions
 
-- Demonstrates that machine-learning models trained on one country's firm-level production network (FPN) can infer the FPN of another entirely different economy using only firms' sectors, sales, and location.
-- Validates the cross-country transfer learning approach using large-scale empirical data from Ecuador (VAT network) and Japan (survey-based network).
-- Shows that reconstructions successfully reproduce degree distributions, sector-to-sector links, spatial geography of supply links, and sector-level systemic risk.
-- Scales to large national economies by generating a complete, VAT-like FPN for Japan from Ecuador's network with approximately 150 million links.
+- Demonstrates that machine-learning models trained on firm-level production network (FPN) data from one country can infer the FPN of a completely different economy using only firm sectors, sales, and location.
+- Validates cross-country transfer learning using extensive empirical data from Ecuador (3.4 million links) and Japan (4.8 million links), showing successful recovery of degree distributions, sector-to-sector links, geography of supply links, and sector-level systemic risk.
+- Scales to large national economies, reconstructing a complete VAT-like FPN for Japan from Ecuador's FPN with approximately 150 million links.
 
 ## Archivist Review
 
-The paper proposes an interesting cross-country transfer learning method for firm-level production networks, but does not introduce a standalone reusable algorithmic concept or open question that fits our strict long-term vault inclusion criteria.
+Applied strict standards for novelty and reusability. The candidate open questions are domain-specific applications of network reconstruction rather than general ML/optimization research bottlenecks, so they were rejected. No candidate concepts or datasets met the threshold for vault inclusion.
+
+### Rejected Candidates
+- [open_question] Reconstructing Global Firm-Level Production Networks (`global-firm-level-production-networks`) - low_impact: This question focuses on scaling the specific domain application rather than a reusable algorithmic or optimization bottleneck.
+- [open_question] Reconstructing Weighted Production Networks (`weighted-firm-level-production-networks`) - low_impact: This is primarily an application-specific extension for firm-level networks rather than a general methodological bottleneck.
 
 ## Links
 
