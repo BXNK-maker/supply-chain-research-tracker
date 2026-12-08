@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Retail Merchandise Planning using Reinforcement Learning"
-description: "Retail planning typically treats demand forecasting, inventory, and pricing in silos, which ignores their interdependencies. This paper introduces an integrated framework where a reinforcement learning agent leverages a probabilistic world model—built from neural network demand models and operations research simulations—to coordinate these functions under a shared objective. Evaluated on a live retail deployment, the framework outperforms traditional siloed approaches across fill rate, availability, and profit margins."
+description: "This paper presents an integrated retail planning framework that connects demand forecasting, inventory management, and pricing using reinforcement learning to optimize across interconnected functions. By combining neural network demand models and Operations Research simulations into a probabilistic world model, a reinforcement learning agent evaluates joint decisions over time against a shared business objective. Evaluated on a live retail deployment, the proposed framework outperforms siloed planning methods across fill rate, in-stock availability, and margin objectives, while demonstrating robustness to world model misspecification."
 resource: "https://arxiv.org/abs/2612.00913"
 tags:
   - "retail-automation"
   - "reinforcement-learning"
   - "demand-forecasting"
   - "dynamic-pricing"
-timestamp: "2026-12-06T14:07:10Z"
+timestamp: "2026-12-08T16:08:58Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -39,8 +39,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-06T14:07:10Z"
-created_at: "2026-12-06T14:07:10Z"
+processed_at: "2026-12-08T16:08:58Z"
+created_at: "2026-12-08T16:08:58Z"
 ---
 
 # Retail Merchandise Planning using Reinforcement Learning
@@ -51,13 +51,13 @@ created_at: "2026-12-06T14:07:10Z"
 
 ## Summary
 
-Retail planning typically treats demand forecasting, inventory, and pricing in silos, which ignores their interdependencies. This paper introduces an integrated framework where a reinforcement learning agent leverages a probabilistic world model—built from neural network demand models and operations research simulations—to coordinate these functions under a shared objective. Evaluated on a live retail deployment, the framework outperforms traditional siloed approaches across fill rate, availability, and profit margins.
+This paper presents an integrated retail planning framework that connects demand forecasting, inventory management, and pricing using reinforcement learning to optimize across interconnected functions. By combining neural network demand models and Operations Research simulations into a probabilistic world model, a reinforcement learning agent evaluates joint decisions over time against a shared business objective. Evaluated on a live retail deployment, the proposed framework outperforms siloed planning methods across fill rate, in-stock availability, and margin objectives, while demonstrating robustness to world model misspecification.
 
 ## Key Contributions
 
-- Proposes an integrated retail merchandise planning framework that unifies demand forecasting, inventory management, and pricing using a shared reinforcement learning agent.
-- Combines neural network demand models and operations research simulations into a probabilistic world model to evaluate interconnected decisions over time.
-- Demonstrates on a live retail deployment that the proposed RL agent outperforms siloed planning across all tested objectives, including fill rate, in-stock availability, and margin.
+- Presents an integrated retail planning framework that connects demand forecasting, inventory, and pricing in a single decision system using reinforcement learning.
+- Combines neural network demand models and Operations Research simulations to form a probabilistic world model capturing cross-functional effects and uncertainty.
+- Demonstrates on a live retail deployment that the RL agent outperforms siloed planning across fill rate, in-stock availability, and margin, maintaining robustness even under world model misspecification.
 
 ## Links
 
