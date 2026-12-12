@@ -3,7 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_3 notes. Highlights: Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation; Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin_
+_4 notes. Highlights: The latest batch of research reveals a powerful overarching theme: **the hybridization of classical operations research ; Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation_
+
+### Week 2026-W50
+_1 notes. Highlights: The latest batch of research reveals a powerful overarching theme: **the hybridization of classical operations research _
+
+- [2026-12-12](/discussions/daily/2026-12-12) — The latest batch of research reveals a powerful overarching theme: **the hybridization of classical operations research 
 
 ### Week 2026-W49
 _3 notes. Highlights: Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation; Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin_
