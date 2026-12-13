@@ -4,12 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Scheduling long-haul battery-electric trucks: conditions for efficient operation"
-description: "This paper investigates the conditions under which battery-electric trucks can complete multi-day long-distance routes with durations comparable to diesel trucks by jointly optimizing charging, mandatory breaks, and daily rests. Formulated as a resource-constrained shortest path problem and solved via an exact labeling algorithm, the approach models battery dynamics and driver regulations simultaneously. Evaluation on benchmark instances informed by freight operators reveals that under current technology and planned infrastructure, mean route duration increases by only 1.46% relative to diesel, whereas disabling charging during daily rests increases this penalty to 5.56%."
+description: "This paper investigates the operational viability and efficiency of battery-electric trucks on multi-day long-distance freight routes by jointly optimizing charging, mandatory driver breaks, and daily rests. The problem is formulated as a resource-constrained shortest path problem and solved using an exact labeling algorithm that integrates battery dynamics and driver regulations. Evaluated on realistic benchmark instances informed by freight operators, the results show that under current vehicle technology and planned charging infrastructure, electric truck route durations are on average only 1.46% longer than diesel trucks. However, limitations in charging infrastructure, overnight charging availability, or vehicle efficiency can significantly increase these time penalties."
 resource: "https://arxiv.org/abs/2612.15824"
 tags:
   - "fleet-scheduling"
+  - "decarbonization"
   - "stochastic-demands"
-timestamp: "2026-12-12T20:22:40Z"
+  - "vehicle-routing-problem"
+timestamp: "2026-12-13T19:48:05Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,10 +34,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "stochasticity-in-electric-truck-scheduling"
+    description: "Examine how uncertainty in travel times, energy consumption, and charger availability affects schedule performance and reliability in electric truck operations."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-12T20:22:40Z"
-created_at: "2026-12-12T20:22:40Z"
+processed_at: "2026-12-13T19:48:05Z"
+created_at: "2026-12-13T19:48:05Z"
 ---
 
 # Scheduling long-haul battery-electric trucks: conditions for efficient operation
@@ -46,22 +49,32 @@ created_at: "2026-12-12T20:22:40Z"
 
 ## Summary
 
-This paper investigates the conditions under which battery-electric trucks can complete multi-day long-distance routes with durations comparable to diesel trucks by jointly optimizing charging, mandatory breaks, and daily rests. Formulated as a resource-constrained shortest path problem and solved via an exact labeling algorithm, the approach models battery dynamics and driver regulations simultaneously. Evaluation on benchmark instances informed by freight operators reveals that under current technology and planned infrastructure, mean route duration increases by only 1.46% relative to diesel, whereas disabling charging during daily rests increases this penalty to 5.56%.
+This paper investigates the operational viability and efficiency of battery-electric trucks on multi-day long-distance freight routes by jointly optimizing charging, mandatory driver breaks, and daily rests. The problem is formulated as a resource-constrained shortest path problem and solved using an exact labeling algorithm that integrates battery dynamics and driver regulations. Evaluated on realistic benchmark instances informed by freight operators, the results show that under current vehicle technology and planned charging infrastructure, electric truck route durations are on average only 1.46% longer than diesel trucks. However, limitations in charging infrastructure, overnight charging availability, or vehicle efficiency can significantly increase these time penalties.
 
 ## Key Contributions
 
-- Formulates the long-haul battery-electric truck scheduling problem as a resource-constrained shortest path problem combining battery dynamics and driver regulations.
-- Develops an exact labeling algorithm that jointly optimizes charging, mandatory breaks, and daily rests along prescribed routes.
-- Demonstrates via benchmark instances that under current vehicle technology and planned charging infrastructure, mean route duration increases by only 1.46% relative to diesel trucks.
-- Shows through sensitivity analysis that higher energy consumption, lower charging power, and wider station spacing substantially increase time penalties.
+- Formulated the long-haul battery-electric truck scheduling problem as a resource-constrained shortest path problem, jointly modeling battery dynamics and driver regulations.
+- Developed an exact labeling algorithm to jointly optimize charging, mandatory breaks, and daily rests along prescribed routes.
+- Demonstrated through benchmark instances that current vehicle technology and planned charging infrastructure achieve a mean increase in route duration of only 1.46% relative to diesel trucks.
+- Evaluated sensitivity to vehicle characteristics, charging power, station spacing, and charging availability during daily rests, showing time penalties increase substantially under constrained conditions.
 
 ## Limitations
 
-Results depend on benchmark route structures and assumed charging infrastructure scenarios; assumes prescribed routes without dynamic traffic or routing adjustments.
+Evaluated on prescribed routes rather than network-wide freight routing; relies on specific assumptions regarding charging infrastructure deployment and battery dynamics.
+
+## Open Questions & Future Work
+
+- [[stochasticity-in-electric-truck-scheduling]]
 
 ## Archivist Review
 
-No concepts or datasets met the strict criteria for standalone archival notes; the domain and tags capture the paper's focus accurately.
+The paper provides valuable operations research insights into battery-electric truck scheduling, but does not introduce a standalone reusable ML concept or dataset. The open question regarding stochasticity is a standard extension in routing literature and does not warrant a permanent vault entry.
+
+### Approved Open Questions
+- Stochasticity in Electric Truck Scheduling: Accounting for stochasticity in real-world freight operations is crucial for closing the gap between theoretical routing models and deployable commercial logistics solutions.
+
+### Rejected Candidates
+- [open_question] Stochasticity in Electric Truck Scheduling (`stochasticity-in-electric-truck-scheduling`) - low_impact: The open question is essentially a routine request for stochastic extensions to a deterministic routing model.
 
 ## Links
 

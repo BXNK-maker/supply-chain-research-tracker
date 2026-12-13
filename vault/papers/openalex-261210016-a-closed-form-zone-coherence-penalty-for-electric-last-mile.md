@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging"
-description: "This paper proposes a closed-form zone coherence penalty for electric last-mile vehicle routing with nonlinear partial recharging, designed to penalize zone transitions and reward boundary cuts. Embedded within an E-VRPTW and solved via a memetic algorithm with a joint Split decoder, the method balances battery constraints and zone adherence. Evaluation on Amazon Last Mile Routing Research Challenge (ALMRRC) and Schneider benchmarks demonstrates effective reduction of zone transitions while maintaining competitive route costs."
+description: "This paper proposes a closed-form zone coherence penalty for electric last-mile routing that models driver behavior within operator-defined zones alongside battery range constraints and nonlinear partial recharging. Embedded within an E-VRPTW framework solved via a memetic algorithm with a joint Split decoder, the penalty effectively trades off travel distance and zone transitions. Evaluations on Amazon Last Mile Routing Research Challenge routes, small synthetic instances, and Schneider benchmark instances demonstrate that the approach aligns closely with driver tour characteristics while remaining computationally tractable."
 resource: "https://arxiv.org/abs/2612.10016"
 tags:
   - "vehicle-routing-problem"
   - "last-mile-delivery"
-  - "time-series"
-timestamp: "2026-12-12T20:22:16Z"
+  - "routing-solver"
+timestamp: "2026-12-13T19:43:05Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-12T20:22:16Z"
-created_at: "2026-12-12T20:22:16Z"
+processed_at: "2026-12-13T19:43:05Z"
+created_at: "2026-12-13T19:43:05Z"
 ---
 
 # A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging
@@ -43,21 +43,22 @@ created_at: "2026-12-12T20:22:16Z"
 
 ## Summary
 
-This paper proposes a closed-form zone coherence penalty for electric last-mile vehicle routing with nonlinear partial recharging, designed to penalize zone transitions and reward boundary cuts. Embedded within an E-VRPTW and solved via a memetic algorithm with a joint Split decoder, the method balances battery constraints and zone adherence. Evaluation on Amazon Last Mile Routing Research Challenge (ALMRRC) and Schneider benchmarks demonstrates effective reduction of zone transitions while maintaining competitive route costs.
+This paper proposes a closed-form zone coherence penalty for electric last-mile routing that models driver behavior within operator-defined zones alongside battery range constraints and nonlinear partial recharging. Embedded within an E-VRPTW framework solved via a memetic algorithm with a joint Split decoder, the penalty effectively trades off travel distance and zone transitions. Evaluations on Amazon Last Mile Routing Research Challenge routes, small synthetic instances, and Schneider benchmark instances demonstrate that the approach aligns closely with driver tour characteristics while remaining computationally tractable.
 
 ## Key Contributions
 
-- Proposed a closed-form zone coherence penalty with a single weight that prices zone transitions and rewards boundary cuts in electric vehicle routing.
-- Integrated the zone coherence penalty into an E-VRPTW with nonlinear partial recharging, solved using a memetic algorithm with a joint Split decoder.
-- Demonstrated on ALMRRC routes that moderate penalty weights reorder stops and close 61% of the gap to the single-route lower bound at under 4% extra travel.
-- Achieved feasible solutions on 76 of 92 Schneider benchmark instances and matched MILP optima and incumbents on small synthetic instances within 0.41% of cost.
+- Proposes a closed-form zone coherence penalty with a single weight that counts zone transitions and re-entries, pricing transitions within routes and rewarding cuts at zone boundaries across routes.
+- Embeds the zone coherence penalty in an electric vehicle routing problem with soft time windows (E-VRPTW) and nonlinear partial recharging, solved using a memetic algorithm featuring a Split decoder that jointly evaluates penalties, battery dynamics, and charging.
+- Demonstrates on Amazon Last Mile Routing Research Challenge routes that moderate penalty weights reorder stops and close 61% of the gap to the single-route lower bound at under 4% extra travel.
+- Achieves competitive performance against MILP optima and incumbents on small synthetic instances within 0.41% of cost, and solves 76 of 92 Schneider benchmark instances feasibly.
+
+## Limitations
+
+Evaluated with time windows inactive on Amazon Last Mile Routing Research Challenge routes; relies on synthetic charging stations and energy parameters.
 
 ## Archivist Review
 
-The proposed open question is highly specific to the internal heuristics of this paper's memetic algorithm and split decoder rather than a broad, reusable research direction. No concepts or datasets met the strict bar for permanent vault inclusion either.
-
-### Rejected Candidates
-- [open_question] Penalty-Aware Local Search and Joint Repair (`penalty-aware-local-search-and-joint-recharging-split-repair`) - paper_local: This open question is tailored closely to the specific heuristic architecture of the paper rather than a broadly recurring bottleneck in ML routing.
+No concepts, datasets, or open questions from this paper met the strict threshold for permanent vault notes, as the zone coherence penalty and electric vehicle routing problem variants are highly specialized routing domain contributions rather than broadly reusable machine learning concepts or foundational open questions.
 
 ## Links
 
