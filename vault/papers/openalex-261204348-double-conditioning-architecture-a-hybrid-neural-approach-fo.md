@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts"
-description: "This study introduces the Double Conditioning Architecture (DCA), a hybrid neural framework designed to refine multi-horizon demand forecasts by incorporating external predictive signals through double conditioning, volumetric adjustment, and deviation control. Evaluated across nine heterogeneous datasets using three distinct neural configurations (DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA), DCA achieved significant aggregate error reductions in WAPE and sMAPE alongside improved Global Relative Accuracy (GRA). The findings highlight DCA as a modular and extensible approach for enhancing cumulative volume estimation and temporal accuracy in demand forecasting."
+description: "This paper introduces Double Conditioning Architecture (DCA), a hybrid neural approach for refining pre-existing multi-horizon demand forecasts using double conditioning, volumetric adjustments, and deviation control relative to an external predictive signal. Evaluated across nine heterogeneous datasets with three distinct neural configurations (DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA), DCA improves temporal accuracy and cumulative volume estimation, yielding significant reductions in WAPE and sMAPE as well as improvements in Global Relative Accuracy (GRA)."
 resource: "https://arxiv.org/abs/2612.04348"
 tags:
-  - "demand-forecasting"
   - "time-series"
-timestamp: "2026-12-13T19:45:41Z"
+  - "demand-forecasting"
+timestamp: "2026-12-16T16:04:01Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -26,14 +26,14 @@ architectures:
   []
 concepts:
   - name: "double-conditioning-architecture"
-    description: "A hybrid modular neural architecture designed to refine multi-horizon demand forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal."
+    description: "A hybrid and modular neural architecture designed to refine multi-horizon demand forecasts through double conditioning and volumetric adjustment."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-13T19:45:41Z"
-created_at: "2026-12-13T19:45:41Z"
+processed_at: "2026-12-16T16:04:01Z"
+created_at: "2026-12-16T16:04:01Z"
 ---
 
 # Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
@@ -44,28 +44,24 @@ created_at: "2026-12-13T19:45:41Z"
 
 ## Summary
 
-This study introduces the Double Conditioning Architecture (DCA), a hybrid neural framework designed to refine multi-horizon demand forecasts by incorporating external predictive signals through double conditioning, volumetric adjustment, and deviation control. Evaluated across nine heterogeneous datasets using three distinct neural configurations (DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA), DCA achieved significant aggregate error reductions in WAPE and sMAPE alongside improved Global Relative Accuracy (GRA). The findings highlight DCA as a modular and extensible approach for enhancing cumulative volume estimation and temporal accuracy in demand forecasting.
+This paper introduces Double Conditioning Architecture (DCA), a hybrid neural approach for refining pre-existing multi-horizon demand forecasts using double conditioning, volumetric adjustments, and deviation control relative to an external predictive signal. Evaluated across nine heterogeneous datasets with three distinct neural configurations (DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA), DCA improves temporal accuracy and cumulative volume estimation, yielding significant reductions in WAPE and sMAPE as well as improvements in Global Relative Accuracy (GRA).
 
 ## Key Contributions
 
-- Proposed Double Conditioning Architecture (DCA), a hybrid modular neural framework for refining multi-horizon demand forecasts via double conditioning, volumetric adjustment, and deviation control.
-- Demonstrated consolidated descriptive improvements in Global Relative Accuracy (GRA) and statistically significant reductions in WAPE and sMAPE across nine heterogeneous datasets over a twelve-period horizon.
-- Evaluated three neural configurations (DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA) utilizing Overall Weighted Average (OWA) initial predictive signals.
-
-## Limitations
-
-Performance varied across different demand characteristics, indicating that demand patterns influence the effectiveness of the refinement mechanism.
+- Proposed Double Conditioning Architecture (DCA), a hybrid modular neural approach to refine multi-horizon demand forecasts through double conditioning, volumetric adjustment, and deviation control.
+- Evaluated across nine heterogeneous datasets, three temporal partitions, and a twelve-period horizon using three neural configurations: DNN-LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA.
+- Demonstrated consolidated descriptive improvements in Global Relative Accuracy (GRA) and statistically significant reductions in WAPE and sMAPE compared to initial Overall Weighted Average (OWA) selection signals.
 
 ## Key Concepts
 
-- [[double-conditioning-architecture]]: A hybrid modular neural architecture designed to refine multi-horizon demand forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal.
+- [[double-conditioning-architecture]]: A hybrid and modular neural architecture designed to refine multi-horizon demand forecasts through double conditioning and volumetric adjustment.
 
 ## Archivist Review
 
-Approved the core concept 'Double Conditioning Architecture' which is already present in the vault as an existing concept, ensuring consistency and preventing duplication. No open questions or datasets qualified under high standards.
+Approved the core architectural concept 'double-conditioning-architecture' which already exists in the vault. No new concepts, open questions, or datasets met the strict novelty and reusability standards for standalone vault inclusion.
 
 ### Approved Concepts
-- Double Conditioning Architecture: It is the primary methodological contribution of the paper, serving as a modular hybrid neural approach for refining multi-horizon demand forecasts.
+- Double Conditioning Architecture: It is the core architectural contribution of the paper, introducing a modular neural framework for refining multi-horizon demand forecasts via double conditioning and volumetric adjustment.
 
 ## Links
 

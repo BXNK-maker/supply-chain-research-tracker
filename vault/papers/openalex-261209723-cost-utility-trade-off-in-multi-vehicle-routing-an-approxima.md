@@ -4,18 +4,19 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP"
-description: "This paper studies the route scheduling problem for a fleet of autonomous vehicles serving Points of Interest and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which models the trade-off between travel cost and unserved penalties under minimum service requirements. For multiple depots, the authors design a 2-approximation algorithm using a parameterized primal-dual framework and cut-based LP relaxation. Experiments on benchmarks and campus patrol simulations demonstrate that the proposed approximation algorithm significantly reduces total cost on highly penalized scenarios compared to greedy baselines, albeit with higher computational time."
+description: "This paper studies route scheduling for a fleet of mobile vehicles serving Points of Interest (PoIs) and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance travel cost and unserved PoI penalties. The authors propose a 2-approximation algorithm based on a parameterized primal-dual framework and a cut-based LP relaxation for multiple depots. Experiments across standard benchmarks and a campus patrol simulation demonstrate that the approximation algorithm achieves lower total costs under high penalty settings compared to greedy heuristics, albeit with increased running times."
 resource: "https://arxiv.org/abs/2612.09723"
 tags:
-  - "combinatorial-optimization"
-  - "vehicle-routing-problem"
+  - "routing-solver"
   - "approximation-algorithms"
-timestamp: "2026-12-13T19:47:53Z"
+  - "vehicle-routing-problem"
+  - "combinatorial-optimization"
+timestamp: "2026-12-16T16:04:20Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
   - literal: "Wei Liang"
-  - literal: "Yuhang Weng"
+  - literal: "Yuhang_Weng"
   - literal: "Qile He"
   - literal: "Riheng Jia"
   - literal: "Feilong Lin"
@@ -30,58 +31,46 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "k-penalized-multi-depot-multiple-traveling-salesman-problem"
-    description: "A vehicle routing problem variant balancing total travel cost and penalties for unserved points of interest under minimum service requirements."
+  []
 datasets:
   []
 open_questions:
   - name: "extensions-k-penmdmtsp-energy-capacity-fleet-sizing"
-    description: "Controlled comparisons on the same graph under different penalty distributions, as well as extensions incorporating vehicle energy and capacity constraints or jointly optimizing fleet size."
+    description: "The authors note that future work should extend the current k-PenMDMTSP approximation framework by incorporating vehicle energy limitations, capacity constraints, and jointly optimizing the fleet size alongside routing and service decisions."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-13T19:47:53Z"
-created_at: "2026-12-13T19:47:53Z"
+processed_at: "2026-12-16T16:04:20Z"
+created_at: "2026-12-16T16:04:20Z"
 ---
 
 # Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP
 
-**Authors**: Wei Liang, Yuhang Weng, Qile He, Riheng Jia, Feilong Lin, Zhao Zhang
+**Authors**: Wei Liang, Yuhang_Weng, Qile He, Riheng Jia, Feilong Lin, Zhao Zhang
 **Date**: 2026-12-06
 **Paper ID**: [openalex:2612.09723](https://arxiv.org/abs/2612.09723)
 
 ## Summary
 
-This paper studies the route scheduling problem for a fleet of autonomous vehicles serving Points of Interest and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which models the trade-off between travel cost and unserved penalties under minimum service requirements. For multiple depots, the authors design a 2-approximation algorithm using a parameterized primal-dual framework and cut-based LP relaxation. Experiments on benchmarks and campus patrol simulations demonstrate that the proposed approximation algorithm significantly reduces total cost on highly penalized scenarios compared to greedy baselines, albeit with higher computational time.
+This paper studies route scheduling for a fleet of mobile vehicles serving Points of Interest (PoIs) and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance travel cost and unserved PoI penalties. The authors propose a 2-approximation algorithm based on a parameterized primal-dual framework and a cut-based LP relaxation for multiple depots. Experiments across standard benchmarks and a campus patrol simulation demonstrate that the approximation algorithm achieves lower total costs under high penalty settings compared to greedy heuristics, albeit with increased running times.
 
 ## Key Contributions
 
-- Introduced the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance routing cost and unserved PoI penalties under minimum service requirements.
-- Developed a 2-approximation algorithm based on a parameterized primal-dual framework and a cut-based LP relaxation for instances with |R| >= 2 depots.
-- Demonstrated through benchmarks and campus patrol simulations that the approximation algorithm reduces mean total cost by 9.8%--19.6% compared to greedy methods under high penalties for critical PoIs.
-
-## Limitations
-
-The approximation algorithm incurs longer running times compared to greedy heuristics.
+- Introduced the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to model cost-utility trade-offs in multi-vehicle routing with minimum service requirements and heterogeneous penalties.
+- Developed a 2-approximation algorithm for the k-PenMDMTSP with |R| >= 2 depots using a parameterized primal-dual framework and a cut-based LP relaxation.
+- Demonstrated through benchmark instances and a campus patrol simulation that the approximation algorithm reduces total cost by 9.8% to 19.6% relative to greedy heuristics when critical points of interest are heavily penalized.
 
 ## Open Questions & Future Work
 
 - [[extensions-k-penmdmtsp-energy-capacity-fleet-sizing]]
 
-## Key Concepts
-
-- [[k-penalized-multi-depot-multiple-traveling-salesman-problem]]: A vehicle routing problem variant balancing total travel cost and penalties for unserved points of interest under minimum service requirements.
-
 ## Archivist Review
 
-Approved the core problem concept as it is distinct and important for combinatorial optimization routing literature. The open question candidate was rejected as a duplicate of an existing vault entry (extensions-k-penmdmtsp-energy-capacity-fleet-sizing).
-
-### Approved Concepts
-- k-Penalized Multi-Depot Multiple Traveling Salesman Problem: Central problem formulation combining minimum service requirements with heterogeneous penalties and multi-depot routing.
+The concept 'k-penalized-multi-depot-multiple-traveling-salesman-problem' is already present in the vault. The open question was mapped to the existing canonical vault entry 'extensions-k-penmdmtsp-energy-capacity-fleet-sizing' to maintain exact duplication control and reference integrity.
 
 ### Approved Open Questions
-- Extensions in Multi-Vehicle Routing: Extending multi-vehicle routing approximation algorithms to account for physical constraints like energy, capacity, and variable fleet sizes is crucial for bridging theoretical models with real-world autonomous agent applications.
+- Vehicle Energy, Capacity, and Fleet Optimization: Extending multi-vehicle routing approximation algorithms to account for physical constraints like battery/energy limits, vehicle capacities, and variable fleet sizing is critical for bridging theoretical approximation algorithms with real-world autonomous robot and UAV deployment scenarios.
 
 ### Rejected Candidates
-- [open_question] Extensions in Multi-Vehicle Routing (`future-work-multi-vehicle-routing-constraints`) - duplicate_existing: A near-duplicate open question already exists in the vault under extensions-k-penmdmtsp-energy-capacity-fleet-sizing.
+- [concept] k-Penalized Multi-Depot Multiple Traveling Salesman Problem (`k-penalized-multi-depot-multiple-traveling-salesman-problem`) - duplicate_existing: Already exists in the vault under the exact same canonical slug.
 
 ## Links
 

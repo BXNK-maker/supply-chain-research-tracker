@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A supervised learning filter for column selection in column generation-and-enumeration algorithm"
-description: "The paper introduces XGBEnum, a supervised learning filter using boosted decision trees to select promising columns in large-scale column generation-and-enumeration algorithms. By leveraging column attributes alongside their overlap with linear and integer solutions of the restricted master problem, the method handles severe class imbalance and filters out unproductive columns before final integer linear programming. Tested on the vehicle routing problem with time windows, XGBEnum significantly reduces solver time and optimality gaps compared to traditional reduced-cost ranking while retaining only 15% of the columns."
+description: "In set partitioning formulations with millions of enumerated columns, column generation and enumeration often creates massive candidate sets. The authors propose XGBEnum, a supervised learning filter using boosted decision trees to rank and filter columns based on attributes and overlap with restricted master problem solutions. Evaluated on vehicle routing problems with time windows, XGBEnum retains only 15% of columns while achieving optimal solutions on 93.55% of test instances with a lower optimality gap and faster solver time than traditional reduced cost ranking."
 resource: "https://arxiv.org/abs/2612.11297"
 tags:
-  - "combinatorial-optimization"
   - "machine-learning"
-timestamp: "2026-12-13T19:49:12Z"
+  - "combinatorial-optimization"
+  - "routing-solver"
+timestamp: "2026-12-16T16:04:57Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -18,6 +19,7 @@ author:
   - literal: "Nicolas Jozefowiez"
   - literal: "Pierre Laroche"
   - literal: "Anass Nagih"
+  - literal: "Zsuzsanna R{ó}ka"
 issued:
   date-parts:
     - [2026, 12, 7]
@@ -29,47 +31,47 @@ architectures:
   []
 concepts:
   - name: "xgbenum"
-    description: "A supervised learning filter based on boosted decision trees that ranks and filters enumerated columns in column generation-and-enumeration algorithms."
+    description: "A supervised learning filter based on boosted decision trees for column selection in column generation-and-enumeration algorithms."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-13T19:49:12Z"
-created_at: "2026-12-13T19:49:12Z"
+processed_at: "2026-12-16T16:04:57Z"
+created_at: "2026-12-16T16:04:57Z"
 ---
 
 # A supervised learning filter for column selection in column generation-and-enumeration algorithm
 
-**Authors**: Sabrina Akniou, Zsuzsanna Roka, Nicolas Jozefowiez, Pierre Laroche, Anass Nagih
+**Authors**: Sabrina Akniou, Zsuzsanna Roka, Nicolas Jozefowiez, Pierre Laroche, Anass Nagih, Zsuzsanna R{ó}ka
 **Date**: 2026-12-07
 **Paper ID**: [openalex:2612.11297](https://arxiv.org/abs/2612.11297)
 
 ## Summary
 
-The paper introduces XGBEnum, a supervised learning filter using boosted decision trees to select promising columns in large-scale column generation-and-enumeration algorithms. By leveraging column attributes alongside their overlap with linear and integer solutions of the restricted master problem, the method handles severe class imbalance and filters out unproductive columns before final integer linear programming. Tested on the vehicle routing problem with time windows, XGBEnum significantly reduces solver time and optimality gaps compared to traditional reduced-cost ranking while retaining only 15% of the columns.
+In set partitioning formulations with millions of enumerated columns, column generation and enumeration often creates massive candidate sets. The authors propose XGBEnum, a supervised learning filter using boosted decision trees to rank and filter columns based on attributes and overlap with restricted master problem solutions. Evaluated on vehicle routing problems with time windows, XGBEnum retains only 15% of columns while achieving optimal solutions on 93.55% of test instances with a lower optimality gap and faster solver time than traditional reduced cost ranking.
 
 ## Key Contributions
 
-- Proposes XGBEnum, a supervised filter based on boosted decision trees to rank and filter enumerated columns in column generation-and-enumeration algorithms.
-- Achieves optimal values on 93.55% of vehicle routing problem with time windows test instances while retaining only 15% of columns, compared to 77.63% for reduced-cost ranking.
-- Reduces total solver time by a factor of 1.56 and lowers the maximum optimality gap from 3.31% to 0.84%.
-- Demonstrates that overlap features with restricted master problem solutions and reduced cost account for more than half of the model's predictive gain.
+- XGBEnum, a supervised filter based on boosted decision trees, reduces enumerated columns while maintaining solution quality in set partitioning problems.
+- Achieves the optimal value on 93.55% of test instances (retaining 15% of columns) compared to 77.63% for reduced cost ranking on vehicle routing problems with time windows.
+- Reduces maximum optimality gap to 0.84% (from 3.31%) and lowers total solver time by 1.56x.
+- Identifies through feature importance analysis that reduced cost and restricted master problem overlap features drive more than half of the model's gain.
 
 ## Limitations
 
-Evaluated primarily on the vehicle routing problem with time windows, though generalizability is supported by performance without problem-specific features.
+None explicitly stated in the abstract.
 
 ## Key Concepts
 
-- [[xgbenum]]: A supervised learning filter based on boosted decision trees that ranks and filters enumerated columns in column generation-and-enumeration algorithms.
+- [[xgbenum]]: A supervised learning filter based on boosted decision trees for column selection in column generation-and-enumeration algorithms.
 
 ## Archivist Review
 
-Approved XGBEnum as a standalone concept since it already exists in the vault and represents a specific, reusable supervised learning filter for column generation and enumeration in combinatorial optimization. No datasets or open questions met the rigorous scarcity and novelty standards.
+Approved XGBEnum as a distinct concept since it is already present in the vault and represents a specific reusable algorithmic technique for column filtering in operations research. No open questions or datasets met the strict novelty and standalone standards.
 
 ### Approved Concepts
-- XGBEnum: Introduces a novel supervised learning filter based on boosted decision trees for column selection in column generation-and-enumeration algorithms.
+- XGBEnum: Introduces a supervised learning filter for column selection in column generation-and-enumeration algorithms to reduce massive candidate sets.
 
 ## Links
 
