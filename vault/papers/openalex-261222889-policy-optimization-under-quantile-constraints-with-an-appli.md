@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people"
-description: "This paper proposes a causal framework and policy optimization methodology for medical supply procurement in camps for forcibly displaced people, where orders must be placed months in advance under severe demand uncertainty and coarse data. The approach models displacement and morbidity drivers within a Markov setting, identifying forecasted quantiles of untreated cases and minimizing ordered supplies subject to quantile constraints under shift interventions. A gradient-based optimization method is developed and evaluated across 100 morbidities and four conflict-displacement scenarios, showing significant improvements over current UNHCR protocols in uncertainty control."
+description: "This paper presents a causal framework and gradient-based policy optimization methodology for managing medical supply procurement in camps for forcibly displaced people under severe stochastic uncertainty and long lead times. The approach integrates displacement and morbidity models with camp operations, identifying forecasted quantiles of untreated cases within a Markov setting. By formulating the problem as minimizing ordered supplies subject to strict quantile constraints under delayed shift interventions, the method scales to numerous morbidities and outperforms current UNHCR protocols."
 resource: "https://arxiv.org/abs/2612.22889"
 tags:
   - "demand-forecasting"
   - "stochastic-demands"
   - "time-series"
-timestamp: "2026-12-16T16:04:46Z"
+timestamp: "2026-12-17T11:43:10Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +32,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-16T16:04:46Z"
-created_at: "2026-12-16T16:04:46Z"
+processed_at: "2026-12-17T11:43:10Z"
+created_at: "2026-12-17T11:43:10Z"
 ---
 
 # Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people
@@ -44,25 +44,21 @@ created_at: "2026-12-16T16:04:46Z"
 
 ## Summary
 
-This paper proposes a causal framework and policy optimization methodology for medical supply procurement in camps for forcibly displaced people, where orders must be placed months in advance under severe demand uncertainty and coarse data. The approach models displacement and morbidity drivers within a Markov setting, identifying forecasted quantiles of untreated cases and minimizing ordered supplies subject to quantile constraints under shift interventions. A gradient-based optimization method is developed and evaluated across 100 morbidities and four conflict-displacement scenarios, showing significant improvements over current UNHCR protocols in uncertainty control.
+This paper presents a causal framework and gradient-based policy optimization methodology for managing medical supply procurement in camps for forcibly displaced people under severe stochastic uncertainty and long lead times. The approach integrates displacement and morbidity models with camp operations, identifying forecasted quantiles of untreated cases within a Markov setting. By formulating the problem as minimizing ordered supplies subject to strict quantile constraints under delayed shift interventions, the method scales to numerous morbidities and outperforms current UNHCR protocols.
 
 ## Key Contributions
 
-- Introduces a causal framework combining displacement, morbidity, and camp medical operation models to address medical-demand forecasting and supply optimization for camps for forcibly displaced people.
-- Formulates policy optimization as minimizing ordered medical supplies subject to a quantile constraint on potential untreated cases under a shift intervention.
-- Develops a gradient-based methodology to scale medical supply optimization to handle large numbers of potential morbidities.
-- Demonstrates through simulation across four conflict-displacement scenarios that quantile-based constraints outperform current UNHCR protocols by providing robust uncertainty control.
-
-## Limitations
-
-Evaluated via simulation under four conflict-displacement scenarios rather than real-time field deployment.
+- Proposed a causal framework combining displacement and morbidity drivers with camp medical operations to forecast and optimize medical supplies under stochastic uncertainty.
+- Derived identification of forecasted quantiles of potential untreated cases within a Markov setting to enforce uncertainty control.
+- Formulated medical supply optimization as minimizing order quantities subject to zero-quantile constraints on untreated cases under delayed-delivery shift interventions.
+- Developed a gradient-based methodology capable of scaling supply optimization to 100 potential morbidities across different conflict-displacement scenarios, outperforming UNHCR protocols.
 
 ## Archivist Review
 
-Applied strict filtering standards to ensure scarcity. No concepts or open questions met the bar for permanent inclusion, as the paper's contributions are domain-specific applications of policy optimization to humanitarian logistics rather than broad foundational machine learning methodology.
+Applied strict screening standards to maintain vault quality. The candidate open question was rejected as application-local domain extensions rather than a reusable core machine learning or optimization research bottleneck. No concepts or datasets were proposed or approved.
 
 ### Rejected Candidates
-- [open_question] Operational Constraints in Humanitarian Medical Procurement (`operational-constraints-medical-procurement`) - low_impact: The open question is too specific to humanitarian supply chain logistics and medication expiration, making it a domain-local extension rather than a broad methodology question for the ML vault.
+- [open_question] Operational Constraints in Humanitarian Supply Optimization (`operational-constraints-humanitarian-supply-optimization`) - paper_local: The open question focuses on domain-specific humanitarian supply chain details (cold storage, drug expiration, budget limits) that are too application-local and do not represent a reusable machine learning research bottleneck.
 
 ## Links
 

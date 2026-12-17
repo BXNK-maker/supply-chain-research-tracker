@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "What Should a Column Remember? An Anatomy of the ng-Route Relaxation"
-description: "This paper presents a theoretical analysis of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model for sequencing elements to characterize when cycles weaken linear programming bounds. Guided by this theory, the author constructs novel ng-sets using resource feasibility and minimum spanning trees, and proposes counting-based relaxations that reduce memory states from exponential to linear for interchangeable elements. Experiments on vehicle routing and machine scheduling validate the effectiveness of these theoretical designs."
+description: "This paper analyzes the ng-route relaxation used in branch-price-and-cut algorithms for vehicle routing by introducing a hereditary model for sequencing elements and a theory characterizing cycle weakness. The authors construct resource- and MST-based ng-sets with bound guarantees and propose a counting-based relaxation that replaces subset tracking with visit counts for interchangeable elements, reducing memory states from exponential to linear. Experiments across vehicle routing and machine scheduling validate the theoretical framework."
 resource: "https://arxiv.org/abs/2612.19839"
 tags:
-  - "combinatorial-optimization"
   - "vehicle-routing-problem"
-  - "approximation-algorithms"
-timestamp: "2026-12-16T15:49:44Z"
+  - "combinatorial-optimization"
+  - "routing-solver"
+timestamp: "2026-12-17T11:26:15Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-16T15:49:44Z"
-created_at: "2026-12-16T15:49:44Z"
+processed_at: "2026-12-17T11:26:15Z"
+created_at: "2026-12-17T11:26:15Z"
 ---
 
 # What Should a Column Remember? An Anatomy of the ng-Route Relaxation
@@ -43,14 +43,20 @@ created_at: "2026-12-16T15:49:44Z"
 
 ## Summary
 
-This paper presents a theoretical analysis of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model for sequencing elements to characterize when cycles weaken linear programming bounds. Guided by this theory, the author constructs novel ng-sets using resource feasibility and minimum spanning trees, and proposes counting-based relaxations that reduce memory states from exponential to linear for interchangeable elements. Experiments on vehicle routing and machine scheduling validate the effectiveness of these theoretical designs.
+This paper analyzes the ng-route relaxation used in branch-price-and-cut algorithms for vehicle routing by introducing a hereditary model for sequencing elements and a theory characterizing cycle weakness. The authors construct resource- and MST-based ng-sets with bound guarantees and propose a counting-based relaxation that replaces subset tracking with visit counts for interchangeable elements, reducing memory states from exponential to linear. Experiments across vehicle routing and machine scheduling validate the theoretical framework.
 
 ## Key Contributions
 
-- Introduced a hereditary model for sequencing elements and developed a theory characterizing when cycles weaken the ng-route relaxation bound in vehicle routing.
-- Constructed ng-sets using resource feasibility and minimum spanning trees with proven bound guarantees and optimized fixed-size hub selection for laminar groups.
-- Proposed a counting-based relaxation that counts visits instead of tracking subsets for interchangeable elements, reducing memory states from exponential to linear in group size.
-- Validated the proposed theory and designs across vehicle routing and machine scheduling benchmarks.
+- Introduces a hereditary model for sequencing elements to characterize when cycles weaken the linear programming bound in ng-route relaxations.
+- Constructs new ng-sets using resource feasibility and minimum spanning trees with proved bound guarantees.
+- Proposes a counting-based relaxation that recovers the elementary bound while reducing memory states from exponential to linear for interchangeable elements.
+
+## Archivist Review
+
+Applied strict filtering: the sole candidate concept, ng-route relaxation, is a classical operations research technique from 2011 rather than a novel machine learning contribution suitable for a machine learning knowledge vault.
+
+### Rejected Candidates
+- [concept] ng-Route Relaxation (`ng-route-relaxation`) - not_novel: The ng-route relaxation is an established operations research technique dating back to 2011 rather than a newly introduced machine learning mechanism.
 
 ## Links
 

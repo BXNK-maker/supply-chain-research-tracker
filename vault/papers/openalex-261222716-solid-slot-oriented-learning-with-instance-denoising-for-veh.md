@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems"
-description: "SOLID is a neural combinatorial optimization framework designed to tackle vehicle routing problems across diverse constraint combinations. By employing Slot Attention and a dual-pointer decoder with capped score-level gating, SOLID decouples local feasibility signals from global structural signals. An auxiliary denoising objective further regularizes the learned slots during training without introducing inference overhead. Extensive evaluation across 16 VRP variants shows that SOLID achieves superior out-of-distribution generalization compared to existing baselines."
+description: "This paper introduces SOLID, a neural combinatorial optimization approach for Vehicle Routing Problems designed to improve out-of-distribution generalization across unseen constraint combinations. SOLID separates local feasibility signals from global structural signals using a dual-pointer decoder and Slot Attention for routing-region compression, paired with an auxiliary denoising objective used solely during training. Evaluations across 16 VRP variants show that SOLID consistently outperforms strong baselines, particularly on out-of-distribution instances."
 resource: "https://arxiv.org/abs/2612.22716"
 tags:
   - "neural-routing-solver"
   - "vehicle-routing-problem"
   - "combinatorial-optimization"
-timestamp: "2026-12-16T15:49:40Z"
+  - "routing-solver"
+timestamp: "2026-12-17T11:26:06Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,14 +32,15 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "solid-slot-oriented-learning-with-instance-denoising"
+    description: "A neural combinatorial optimization framework for vehicle routing problems that separates local feasibility and global structural signals via a dual-pointer decoder and slot attention."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-16T15:49:40Z"
-created_at: "2026-12-16T15:49:40Z"
+processed_at: "2026-12-17T11:26:06Z"
+created_at: "2026-12-17T11:26:06Z"
 ---
 
 # SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems
@@ -49,22 +51,29 @@ created_at: "2026-12-16T15:49:40Z"
 
 ## Summary
 
-SOLID is a neural combinatorial optimization framework designed to tackle vehicle routing problems across diverse constraint combinations. By employing Slot Attention and a dual-pointer decoder with capped score-level gating, SOLID decouples local feasibility signals from global structural signals. An auxiliary denoising objective further regularizes the learned slots during training without introducing inference overhead. Extensive evaluation across 16 VRP variants shows that SOLID achieves superior out-of-distribution generalization compared to existing baselines.
+This paper introduces SOLID, a neural combinatorial optimization approach for Vehicle Routing Problems designed to improve out-of-distribution generalization across unseen constraint combinations. SOLID separates local feasibility signals from global structural signals using a dual-pointer decoder and Slot Attention for routing-region compression, paired with an auxiliary denoising objective used solely during training. Evaluations across 16 VRP variants show that SOLID consistently outperforms strong baselines, particularly on out-of-distribution instances.
 
 ## Key Contributions
 
-- Introduces SOLID, a slot-oriented learning approach with instance denoising for vehicle routing problems to improve generalization across unseen constraint combinations.
-- Deploys a dual-pointer decoder with capped score-level gating to decouple local feasibility signals from global structural signals.
-- Employs Slot Attention to compress node embeddings into routing-region representations for capturing global instance structure.
-- Demonstrates consistent performance improvements over strong baselines across 16 VRP variants, particularly in out-of-distribution settings.
+- Introduces SOLID, a slot-oriented learning framework with instance denoising that separates local feasibility signals from global structural signals for Vehicle Routing Problems.
+- Employs a dual-pointer decoder with capped score-level gating and Slot Attention to compress node embeddings into routing-region representations.
+- Utilizes an auxiliary denoising objective that regularizes slots during training and is discarded at inference with zero additional inference cost.
+- Demonstrates consistent outperformance over strong baselines across 16 VRP variants, especially on out-of-distribution constraint combinations.
+
+## Limitations
+
+The paper evaluates across 16 VRP variants but does not explicitly discuss scaling limits to extremely large instances or highly dynamic routing scenarios.
+
+## Key Concepts
+
+- [[solid-slot-oriented-learning-with-instance-denoising]]: A neural combinatorial optimization framework for vehicle routing problems that separates local feasibility and global structural signals via a dual-pointer decoder and slot attention.
 
 ## Archivist Review
 
-The proposed concept (SOLID) is tightly coupled to vehicle routing decoder architectures and does not represent a standalone transferable primitive. The proposed open question on VRP scalability is a standard performance scaling inquiry rather than a distinct conceptual bottleneck. Both are rejected to maintain strict vault standards.
+Approved the core framework concept SOLID as it presents a distinct architectural pattern for separating local and global routing signals. No datasets or open questions met the rigorous standard for vault inclusion.
 
-### Rejected Candidates
-- [concept] SOLID (`solid`) - paper_local: Too paper-specific to VRP decoders and instance denoising; lacks widespread general utility as a standalone permanent ML concept note.
-- [open_question] Large-Scale VRP Scalability and Memory Limits (`large-scale-vrp-scalability`) - low_impact: Standard scaling bottleneck question that applies broadly to all combinatorial optimization methods rather than defining a unique conceptual research gap.
+### Approved Concepts
+- Slot-Oriented Learning with Instance Denoising (SOLID): Central method proposed in the paper to disentangle local feasibility signals from global structural signals for vehicle routing problems.
 
 ## Links
 
