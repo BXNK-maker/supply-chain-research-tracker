@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "What Should a Column Remember? An Anatomy of the ng-Route Relaxation"
-description: "This paper analyzes the ng-route relaxation used in branch-price-and-cut algorithms for vehicle routing by introducing a hereditary model for sequencing elements and a theory characterizing cycle weakness. The authors construct resource- and MST-based ng-sets with bound guarantees and propose a counting-based relaxation that replaces subset tracking with visit counts for interchangeable elements, reducing memory states from exponential to linear. Experiments across vehicle routing and machine scheduling validate the theoretical framework."
+description: "This paper investigates the theoretical properties of the ng-route relaxation in branch-price-and-cut algorithms, explaining why distance-based ng-sets succeed or fail. The author introduces a hereditary model for sequencing elements, constructs resource- and MST-based ng-sets with bound guarantees, and proposes a counting-based relaxation to reduce memory complexity from exponential to linear for interchangeable elements. Experiments across vehicle routing and machine scheduling validate the proposed theory and designs."
 resource: "https://arxiv.org/abs/2612.19839"
 tags:
-  - "vehicle-routing-problem"
   - "combinatorial-optimization"
-  - "routing-solver"
-timestamp: "2026-12-17T11:26:15Z"
+  - "vehicle-routing-problem"
+  - "approximation-algorithms"
+timestamp: "2026-12-18T11:00:01Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -25,14 +25,16 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "ng-route-relaxation"
+    description: "A relaxation technique for vehicle routing and sequencing problems that allows restricted cycles to maintain tractability."
 datasets:
   []
 open_questions:
-  []
+  - name: "extending-ng-relaxation-to-nonhereditary-models"
+    description: "Investigate the extension of the structural and dual analysis of ng-relaxations to nonhereditary problem constraints (such as pickup-and-delivery pairing or complex precedence relations) and automate the principled integration of visit-counting relaxations alongside subset-memory frameworks."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-17T11:26:15Z"
-created_at: "2026-12-17T11:26:15Z"
+processed_at: "2026-12-18T11:00:01Z"
+created_at: "2026-12-18T11:00:01Z"
 ---
 
 # What Should a Column Remember? An Anatomy of the ng-Route Relaxation
@@ -43,20 +45,32 @@ created_at: "2026-12-17T11:26:15Z"
 
 ## Summary
 
-This paper analyzes the ng-route relaxation used in branch-price-and-cut algorithms for vehicle routing by introducing a hereditary model for sequencing elements and a theory characterizing cycle weakness. The authors construct resource- and MST-based ng-sets with bound guarantees and propose a counting-based relaxation that replaces subset tracking with visit counts for interchangeable elements, reducing memory states from exponential to linear. Experiments across vehicle routing and machine scheduling validate the theoretical framework.
+This paper investigates the theoretical properties of the ng-route relaxation in branch-price-and-cut algorithms, explaining why distance-based ng-sets succeed or fail. The author introduces a hereditary model for sequencing elements, constructs resource- and MST-based ng-sets with bound guarantees, and proposes a counting-based relaxation to reduce memory complexity from exponential to linear for interchangeable elements. Experiments across vehicle routing and machine scheduling validate the proposed theory and designs.
 
 ## Key Contributions
 
-- Introduces a hereditary model for sequencing elements to characterize when cycles weaken the linear programming bound in ng-route relaxations.
-- Constructs new ng-sets using resource feasibility and minimum spanning trees with proved bound guarantees.
-- Proposes a counting-based relaxation that recovers the elementary bound while reducing memory states from exponential to linear for interchangeable elements.
+- Introduces a hereditary model for sequencing elements to characterize when cycles weaken the linear programming bound of ng-route relaxations.
+- Constructs ng-sets using resource feasibility and minimum spanning trees with proven bound guarantees and optimized fixed-size hub selection for laminar groups.
+- Develops counting-based relaxations that recover the elementary bound while reducing memory states from exponential to linear for interchangeable elements.
+- Validates the theoretical findings and design improvements through experiments on vehicle routing and machine scheduling problems.
+
+## Open Questions & Future Work
+
+- [[extending-ng-relaxation-to-nonhereditary-models]]
+
+## Key Concepts
+
+- [[ng-route-relaxation]]: A relaxation technique for vehicle routing and sequencing problems that allows restricted cycles to maintain tractability.
 
 ## Archivist Review
 
-Applied strict filtering: the sole candidate concept, ng-route relaxation, is a classical operations research technique from 2011 rather than a novel machine learning contribution suitable for a machine learning knowledge vault.
+Approved the core theoretical concept of ng-route relaxation and the fundamental open question regarding its extension to nonhereditary models, as both are central and reusable in combinatorial optimization. No specific datasets were provided.
 
-### Rejected Candidates
-- [concept] ng-Route Relaxation (`ng-route-relaxation`) - not_novel: The ng-route relaxation is an established operations research technique dating back to 2011 rather than a newly introduced machine learning mechanism.
+### Approved Concepts
+- ng-Route Relaxation: Central mechanism under analysis for improving branch-price-and-cut bounds in routing and scheduling.
+
+### Approved Open Questions
+- Extending ng-Relaxations to Nonhereditary Models: Extending the theory beyond hereditary models is crucial for generalizing state-space relaxations to broader classes of vehicle routing and scheduling problems with complex side constraints.
 
 ## Links
 

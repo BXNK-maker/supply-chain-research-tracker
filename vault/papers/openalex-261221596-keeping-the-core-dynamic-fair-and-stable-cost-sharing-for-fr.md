@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding"
-description: "This paper introduces the Dynamic Stable and Fair Allocation Problem (DSFAP) for logistics platforms where independent providers pool shipments over shared tradelanes. The authors propose a two-stage computational rule using linear and quadratic programming, backed by tradelane factor graph inference, to achieve fair, stable, and consistent cost-sharing dynamically as providers join. Experiments on synthetic freight platforms with up to 1,280 providers show that the method runs efficiently, requires minimal subsidies (1-7%), and outperforms existing baseline rules."
+description: "The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent logistics providers pool shipments over shared tradelanes. They propose a two-stage optimization rule utilizing linear and quadratic programming to compute minimal subsidies that ensure individual rationality, coalitional stability, and consistency as providers arrive sequentially. By exploiting factor graph inference over the tradelane structure, the method scales to large platforms with over a thousand providers while maintaining strong fairness and stability guarantees compared to baseline methods."
 resource: "https://arxiv.org/abs/2612.21596"
 tags:
-  - "combinatorial-optimization"
-  - "game-theory"
   - "cost-sharing"
-  - "dynamic-pricing"
-timestamp: "2026-12-17T11:23:29Z"
+  - "game-theory"
+  - "routing-solver"
+  - "combinatorial-optimization"
+timestamp: "2026-12-18T10:56:50Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,14 +28,14 @@ architectures:
   []
 concepts:
   - name: "dynamic-stable-and-fair-allocation-problem"
-    description: "A dynamic cost-sharing framework where providers pay their Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency."
+    description: "A dynamic cost-sharing formulation that computes the Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency over time."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-17T11:23:29Z"
-created_at: "2026-12-17T11:23:29Z"
+processed_at: "2026-12-18T10:56:50Z"
+created_at: "2026-12-18T10:56:50Z"
 ---
 
 # Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding
@@ -46,29 +46,29 @@ created_at: "2026-12-17T11:23:29Z"
 
 ## Summary
 
-This paper introduces the Dynamic Stable and Fair Allocation Problem (DSFAP) for logistics platforms where independent providers pool shipments over shared tradelanes. The authors propose a two-stage computational rule using linear and quadratic programming, backed by tradelane factor graph inference, to achieve fair, stable, and consistent cost-sharing dynamically as providers join. Experiments on synthetic freight platforms with up to 1,280 providers show that the method runs efficiently, requires minimal subsidies (1-7%), and outperforms existing baseline rules.
+The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent logistics providers pool shipments over shared tradelanes. They propose a two-stage optimization rule utilizing linear and quadratic programming to compute minimal subsidies that ensure individual rationality, coalitional stability, and consistency as providers arrive sequentially. By exploiting factor graph inference over the tradelane structure, the method scales to large platforms with over a thousand providers while maintaining strong fairness and stability guarantees compared to baseline methods.
 
 ## Key Contributions
 
-- Formulated the Dynamic Stable and Fair Allocation Problem (DSFAP) to ensure fairness, stability, and consistency in dynamic graphical cost-sharing games.
-- Developed a two-stage rule combining a linear program for subsidy minimization and a quadratic program for Shapley value tie-breaking.
-- Leveraged tradelane factor graphs to verify stability without enumerating coalitions, enabling scalable computation in seconds to minutes for up to 1,280 providers.
-- Demonstrated via synthetic freight platforms that the proposed method requires small average subsidies (1-7% of total cost) while outperforming sequential-Shapley, fairest-core, cost-of-stability, and online marginal-cost baselines.
+- Formulated the Dynamic Stable and Fair Allocation Problem (DSFAP) for graphical cooperative games with dynamic provider arrivals.
+- Developed a two-stage optimization rule combining linear and quadratic programming to minimize subsidy while preserving Shapley proximity, stability, and consistency.
+- Leveraged tradelane factor graph inference to certify stability without enumerating coalitions, enabling scaling to platforms with up to 1,280 providers.
+- Demonstrated via synthetic experiments that the approach runs efficiently, requires minimal subsidies (1-7% of total cost), and outperforms sequential-Shapley and fairest-core baselines.
 
 ## Limitations
 
-Computation time scales with graph width and can take up to 20 to 33 minutes for larger or densely connected tradelane configurations.
+Future work could explore relaxed structural assumptions or extend the approach to handle more complex stochastic demand patterns and varying service levels in large-scale logistics networks.
 
 ## Key Concepts
 
-- [[dynamic-stable-and-fair-allocation-problem]]: A dynamic cost-sharing framework where providers pay their Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency.
+- [[dynamic-stable-and-fair-allocation-problem]]: A dynamic cost-sharing formulation that computes the Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency over time.
 
 ## Archivist Review
 
-Approved the central problem formulation (DSFAP) as it defines a novel and reusable multi-agent game-theoretic cost-sharing framework. No other concepts or open questions met the rigorous standard for standalone vault notes.
+Approved the single core methodological concept 'dynamic-stable-and-fair-allocation-problem' which is already present in the existing vault, and preserved its established canonical entry.
 
 ### Approved Concepts
-- Dynamic Stable and Fair Allocation Problem (DSFAP): Core problem formulation central to achieving dynamic fairness, stability, and consistency in graphical freight-forwarding cost games.
+- Dynamic Stable and Fair Allocation Problem: Introduces a new formulation and optimization approach for dynamic cost sharing in graphical cooperative games with coalitional stability guarantees.
 
 ## Links
 

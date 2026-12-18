@@ -4,14 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A Hyper-Metaheuristic for Vehicle Routing Problem with Drones"
-description: "This paper proposes a hyper-metaheuristic that augments Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning to efficiently solve the Vehicle Routing Problem with Drones (VRP-D). By formulating hyper-parameter selection as a reinforcement learning process using a Double Branching Dueling DQN and truck-drone awareness features, the agent dynamically controls multi-discrete actions to improve search convergence. Computational experiments and a case study on the London road network demonstrate that the proposed RL-enhanced ALNS significantly outperforms vanilla ALNS and traditional baselines under strict time budgets."
+description: "This paper proposes a hyper-metaheuristic that integrates Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning to solve the Vehicle Routing Problem with Drones (VRP-D). By formulating hyper-parameter selection as an RL process controlled by a Double Branching Dueling DQN agent with truck-drone awareness features, the method achieves superior cost reduction and convergence compared to vanilla ALNS and baseline algorithms. Computational experiments and a London road network case study demonstrate the effectiveness of the approach across varying instance scales and drone operational parameters."
 resource: "https://arxiv.org/abs/2612.19939"
 tags:
-  - "machine-learning"
-  - "reinforcement-learning"
   - "routing-solver"
-  - "vehicle-routing-problem"
-timestamp: "2026-12-17T11:33:42Z"
+  - "reinforcement-learning"
+  - "last-mile-delivery"
+timestamp: "2026-12-18T11:06:39Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,14 +27,15 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "rl-enhanced-alns"
+    description: "A hyper-metaheuristic that augments Adaptive Large Neighborhood Search with deep reinforcement learning to adaptively control the routing search process for vehicle routing problems with drones."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-17T11:33:42Z"
-created_at: "2026-12-17T11:33:42Z"
+processed_at: "2026-12-18T11:06:39Z"
+created_at: "2026-12-18T11:06:39Z"
 ---
 
 # A Hyper-Metaheuristic for Vehicle Routing Problem with Drones
@@ -46,26 +46,32 @@ created_at: "2026-12-17T11:33:42Z"
 
 ## Summary
 
-This paper proposes a hyper-metaheuristic that augments Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning to efficiently solve the Vehicle Routing Problem with Drones (VRP-D). By formulating hyper-parameter selection as a reinforcement learning process using a Double Branching Dueling DQN and truck-drone awareness features, the agent dynamically controls multi-discrete actions to improve search convergence. Computational experiments and a case study on the London road network demonstrate that the proposed RL-enhanced ALNS significantly outperforms vanilla ALNS and traditional baselines under strict time budgets.
+This paper proposes a hyper-metaheuristic that integrates Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning to solve the Vehicle Routing Problem with Drones (VRP-D). By formulating hyper-parameter selection as an RL process controlled by a Double Branching Dueling DQN agent with truck-drone awareness features, the method achieves superior cost reduction and convergence compared to vanilla ALNS and baseline algorithms. Computational experiments and a London road network case study demonstrate the effectiveness of the approach across varying instance scales and drone operational parameters.
 
 ## Key Contributions
 
-- Proposes a hyper-metaheuristic combining Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning to adaptively control the search process for the Vehicle Routing Problem with Drones (VRP-D).
-- Employs a Double Branching Dueling Deep Q-Network (DQN) with learnable branch weights to handle multi-discrete action selection based on search progress, solution quality, and truck-drone awareness features.
-- Utilizes a stage-aware exponential reward function to shape cost reduction feedback and improve convergence rates under strict time budgets.
-- Demonstrates through computational analysis and a London road network case study that RL-enhanced ALNS outperforms vanilla ALNS and baseline algorithms, with truck-drone awareness features providing substantial cost reductions.
+- Proposes a hyper-metaheuristic combining Adaptive Large Neighborhood Search (ALNS) with deep reinforcement learning (DRL) for the Vehicle Routing Problem with Drones (VRP-D).
+- Employs a Double Branching Dueling DQN agent with learnable branch weights to select multi-discrete actions based on search progress, solution quality, and truck-drone awareness features.
+- Introduces a stage-aware exponential reward function to shape cost reduction feedback and improve convergence.
+- Demonstrates superior performance over vanilla ALNS and baseline algorithms on benchmark instances and a London road network case study.
 
 ## Limitations
 
-Evaluated specifically on VRP-D instances and London road network; potential sensitivity to hyperparameter scaling and DRL training overhead under extremely tight real-time constraints requires further study.
+Evaluated under strict time budgets and specific drone parameters (speed and endurance) for VRP-D, with future applicability depending on scalability to larger real-world delivery networks.
+
+## Key Concepts
+
+- [[rl-enhanced-alns]]: A hyper-metaheuristic that augments Adaptive Large Neighborhood Search with deep reinforcement learning to adaptively control the routing search process for vehicle routing problems with drones.
 
 ## Archivist Review
 
-Both candidate items were rejected because they are highly paper-local instantiations of reinforcement learning applied to a specific vehicle routing variant (VRP-D) rather than broadly reusable vault-grade concepts or fundamental open research questions.
+Applied strict novelty and reusability standards, approving the core RL-enhanced metaheuristic integration while rejecting standard problem domains.
+
+### Approved Concepts
+- RL-Enhanced ALNS: Central novelty of the paper combining adaptive large neighborhood search with a double branching dueling DQN for vehicle routing problems with drones.
 
 ### Rejected Candidates
-- [concept] Hyper-Metaheuristic for VRP-D (`hyper-metaheuristic-vrp-d`) - not_reusable: The proposed hyper-metaheuristic combining ALNS with DRL for vehicle routing is a domain-specific combination of existing techniques rather than a broadly reusable standalone concept.
-- [open_question] Operator Portfolios and Physics-Informed VRP-D (`vrp-d-hyper-metaheuristic-future-work`) - weak_evidence: The open question largely restates standard future work directions such as expanding operator portfolios and incorporating physics-informed models without defining a distinct, universal research bottleneck.
+- [concept] Vehicle Routing Problem with Drones (`vehicle-routing-problem-with-drones`) - not_novel: Standard problem formulation rather than a novel method or reusable technique.
 
 ## Links
 
