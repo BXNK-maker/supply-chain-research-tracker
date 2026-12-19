@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people"
-description: "This paper proposes a causal framework for medical supply forecasting and optimization in camps for forcibly displaced people, where orders have long lead times and high demand uncertainty. The methodology combines displacement and morbidity models with camp operations, identifying forecasted quantiles of untreated cases in a Markov setting. The optimization minimizes ordered supplies under strict quantile constraints using a gradient-based approach for scaling across numerous morbidities. Simulations across four conflict-displacement scenarios demonstrate the superiority of quantile-based constraints over UNHCR protocols."
+description: "Optimizing medical supply procurement for camps for forcibly displaced people is challenging due to long lead times, stochastic drivers of displacement, and coarse population-level data. This paper develops a causal framework and gradient-based policy optimization methodology under quantile constraints to minimize ordered medical supplies while bounding untreated cases. Evaluated across simulation scenarios with 100 morbidities, the approach demonstrates significant improvements over current UNHCR protocols in uncertainty control and resource efficiency."
 resource: "https://arxiv.org/abs/2612.22889"
 tags:
   - "demand-forecasting"
   - "stochastic-demands"
   - "control-theory"
-timestamp: "2026-12-18T11:09:39Z"
+timestamp: "2026-12-19T10:35:52Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +32,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-18T11:09:39Z"
-created_at: "2026-12-18T11:09:39Z"
+processed_at: "2026-12-19T10:35:52Z"
+created_at: "2026-12-19T10:35:52Z"
 ---
 
 # Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people
@@ -44,22 +44,18 @@ created_at: "2026-12-18T11:09:39Z"
 
 ## Summary
 
-This paper proposes a causal framework for medical supply forecasting and optimization in camps for forcibly displaced people, where orders have long lead times and high demand uncertainty. The methodology combines displacement and morbidity models with camp operations, identifying forecasted quantiles of untreated cases in a Markov setting. The optimization minimizes ordered supplies under strict quantile constraints using a gradient-based approach for scaling across numerous morbidities. Simulations across four conflict-displacement scenarios demonstrate the superiority of quantile-based constraints over UNHCR protocols.
+Optimizing medical supply procurement for camps for forcibly displaced people is challenging due to long lead times, stochastic drivers of displacement, and coarse population-level data. This paper develops a causal framework and gradient-based policy optimization methodology under quantile constraints to minimize ordered medical supplies while bounding untreated cases. Evaluated across simulation scenarios with 100 morbidities, the approach demonstrates significant improvements over current UNHCR protocols in uncertainty control and resource efficiency.
 
 ## Key Contributions
 
-- Developed a causal framework combining displacement, morbidity, and camp medical operation models for demand forecasting and optimization under long lead times.
-- Derived identification of forecasted quantiles of potential untreated cases within a Markov setting.
-- Formulated an optimization problem to minimize ordered medical supplies subject to zero-quantile constraints on untreated cases under delayed-delivery shift interventions.
-- Designed a gradient-based methodology to scale medical supply optimization to handle large numbers of potential morbidities.
+- Proposes a causal framework for combining displacement and morbidity models to address medical-demand forecasting and supply optimization under long lead times.
+- Provides identification of forecasted quantiles of potential untreated cases within a Markov setting.
+- Formulates the medical supply optimization problem as minimizing ordered supplies subject to a zero-quantile constraint on potential untreated cases under delayed interventions.
+- Develops a gradient-based methodology to scale optimization to large numbers of potential morbidities and demonstrates its efficacy on 100 morbidities across four conflict-displacement scenarios.
 
 ## Archivist Review
 
-The paper presents an important humanitarian application of policy optimization under quantile constraints and causal inference. However, the candidate open questions are domain-specific to humanitarian logistics and supply chain management rather than foundational machine learning research questions. No concepts or datasets met the rigorous criteria for permanent vault inclusion.
-
-### Rejected Candidates
-- [open_question] Individual-Level Data Collection for Displaced Populations (`individual-level-data-collection-displaced-populations`) - low_impact: This question is specific to humanitarian operations and data collection ethics rather than a broadly reusable machine learning or algorithmic bottleneck.
-- [open_question] Operational Constraints in Medical Supply Optimization (`operational-constraints-medical-supply-optimization`) - low_impact: This focuses on domain-specific inventory management details (like medication expiration dates and storage) rather than a general algorithmic or modeling research question.
+No major novel standalone architectural concepts or critical named benchmark datasets warranting vault notes were identified in this policy optimization paper.
 
 ## Links
 

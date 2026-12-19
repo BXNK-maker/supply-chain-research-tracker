@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design"
-description: "Large language model-driven automated heuristic design (LLM-AHD) typically relies on scalar fitness scores, which obscure which local decisions cause optimality gaps. This paper proposes CF-AHD, a counterfactual-feedback evolutionary framework that leverages small-scale offline reference solutions and lightweight counterfactual interventions to measure the impact of local decision overrides. By ranking high-gain divergences to guide the LLM, CF-AHD achieves over 2.5x higher sample efficiency and outperforms existing baselines across Job Shop Scheduling, Capacitated Vehicle Routing, and Bin Packing."
+description: "Large language model-driven automated heuristic design often suffers from coarse-grained scalar feedback that obscures local decision optimality gaps. To address this, the authors propose CF-AHD, an evolutionary framework that uses lightweight counterfactual interventions on offline reference solutions to provide granular feedback. By measuring objective improvements from local overrides, CF-AHD guides the LLM to formulate scale-invariant hypotheses. Evaluations across Job Shop Scheduling, Capacitated Vehicle Routing, and Online Bin Packing show that CF-AHD achieves significantly higher sample efficiency and outperforms existing baselines."
 resource: "https://arxiv.org/abs/2612.11831"
 tags:
   - "combinatorial-optimization"
   - "reinforcement-learning"
-  - "evolutionary-algorithms"
-timestamp: "2026-12-18T11:09:47Z"
+  - "routing-solver"
+timestamp: "2026-12-19T10:35:57Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -27,15 +27,15 @@ architectures:
   []
 concepts:
   - name: "cf-ahd"
-    description: "A counterfactual-feedback evolutionary framework that provides fine-grained, high-gain divergence feedback for LLM-driven automated heuristic design."
+    description: "A counterfactual-feedback evolutionary framework that leverages lightweight counterfactual interventions to guide LLM-driven automated heuristic design."
 datasets:
   []
 open_questions:
-  - name: "black-box-counterfactual-bootstrapping"
-    description: "Bootstrapping counterfactual proposals for purely black-box simulation problems lacking small-scale solvers remains an open challenge for automated heuristic design frameworks relying on offline demonstrations."
+  - name: "counterfactual-feedback-black-box-simulation"
+    description: "Investigate how to bootstrap counterfactual intervention proposals and decision-level feedback mechanisms for purely black-box simulation problems or domains that lack small-scale exact solvers or high-precision reference solutions."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-18T11:09:47Z"
-created_at: "2026-12-18T11:09:47Z"
+processed_at: "2026-12-19T10:35:57Z"
+created_at: "2026-12-19T10:35:57Z"
 ---
 
 # Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design
@@ -46,40 +46,31 @@ created_at: "2026-12-18T11:09:47Z"
 
 ## Summary
 
-Large language model-driven automated heuristic design (LLM-AHD) typically relies on scalar fitness scores, which obscure which local decisions cause optimality gaps. This paper proposes CF-AHD, a counterfactual-feedback evolutionary framework that leverages small-scale offline reference solutions and lightweight counterfactual interventions to measure the impact of local decision overrides. By ranking high-gain divergences to guide the LLM, CF-AHD achieves over 2.5x higher sample efficiency and outperforms existing baselines across Job Shop Scheduling, Capacitated Vehicle Routing, and Bin Packing.
+Large language model-driven automated heuristic design often suffers from coarse-grained scalar feedback that obscures local decision optimality gaps. To address this, the authors propose CF-AHD, an evolutionary framework that uses lightweight counterfactual interventions on offline reference solutions to provide granular feedback. By measuring objective improvements from local overrides, CF-AHD guides the LLM to formulate scale-invariant hypotheses. Evaluations across Job Shop Scheduling, Capacitated Vehicle Routing, and Online Bin Packing show that CF-AHD achieves significantly higher sample efficiency and outperforms existing baselines.
 
 ## Key Contributions
 
-- Proposes CF-AHD, a counterfactual-feedback evolutionary framework that uses lightweight counterfactual interventions to locate local decision optimality gaps for LLM-driven heuristic design.
-- Introduces scale-invariant hypothesis ranking using high-gain divergences to guide LLM code generation under few-shot, low-cost offline demonstrations.
-- Achieves over 2.5x higher sample efficiency and outperforms EoH, ReEvo, and LACE across JSSP, Capacitated Vehicle Routing, and 1D Online Bin Packing.
-
-## Limitations
-
-Evaluated primarily in few-shot, low-cost offline settings; scalability to extremely large-scale continuous or multi-objective program spaces remains to be explored.
+- Proposes CF-AHD, a counterfactual-feedback evolutionary framework for LLM-driven automated heuristic design in combinatorial optimization.
+- Applies lightweight counterfactual interventions on offline reference solutions to measure true objective improvements and filter high-gain divergences.
+- Achieves over 2.5x higher sample efficiency and outperforms EoH, ReEvo, and LACE across JSSP, CVRPLib, and Online Bin Packing in fewer rounds.
 
 ## Open Questions & Future Work
 
-- [[black-box-counterfactual-bootstrapping]]
+- [[counterfactual-feedback-black-box-simulation]]
 
 ## Key Concepts
 
-- [[cf-ahd]]: A counterfactual-feedback evolutionary framework that provides fine-grained, high-gain divergence feedback for LLM-driven automated heuristic design.
+- [[cf-ahd]]: A counterfactual-feedback evolutionary framework that leverages lightweight counterfactual interventions to guide LLM-driven automated heuristic design.
 
 ## Archivist Review
 
-Approved the central CF-AHD concept note and the key open question on black-box counterfactual bootstrapping, adhering to strict scarcity limits. Rejected secondary variants and subcomponents like CVRPLib X and multi-stage counterfactual extensions to maintain high signal-to-noise ratio in the vault.
+Approved the core concept `cf-ahd` as it establishes a distinct counterfactual-feedback paradigm for automated heuristic design. Approved the open question regarding counterfactual feedback in black-box simulation domains lacking reference solvers. Rejected CVRPLib X as it is a standard routing benchmark dataset rather than a novel or primary standalone contribution unique to the paper.
 
 ### Approved Concepts
-- CF-AHD: Core methodology of the paper, introducing counterfactual feedback for LLM-driven automated heuristic design.
+- CF-AHD: Introduces counterfactual feedback to LLM-driven automated heuristic design for combinatorial optimization.
 
 ### Approved Open Questions
-- Counterfactual Bootstrapping for Black-Box Domains: Understanding how to apply counterfactual feedback to black-box domains without solvers is critical for broadening the applicability of LLM-driven heuristic design to real-world simulation settings.
-
-### Rejected Candidates
-- [concept] Counterfactual Feedback (`counterfactual-feedback`) - subcomponent_of_broader_mechanism: Subcomponent of broader mechanism CF-AHD; captured under the CF-AHD concept note.
-- [dataset] CVRPLib X (`cvrplib-x`) - not_reusable: Variant of CVRPLib benchmark suite rather than a primary distinct dataset entry requiring its own vault note.
-- [open_question] Multi-Stage Counterfactual Tree Search Integration (`multi-stage-counterfactual-tree-search`) - duplicate_existing: Overlaps with existing structural directions in combinatorial optimization and is less central than the primary black-box bootstrapping question.
+- Counterfactual Feedback for Black-Box Simulation: This question addresses a key limitation regarding the applicability of counterfactual feedback frameworks to problem domains where reference solutions or exact solvers are entirely unavailable, broadening the scope of automated heuristic design.
 
 ## Links
 

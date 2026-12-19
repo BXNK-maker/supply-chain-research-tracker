@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "No room at the parcel locker? Multi-period vehicle routing with stochastic pickup times"
-description: "This paper studies the multi-period vehicle routing problem with parcel lockers under stochastic customer pickup times, where compartment capacities are bounded across horizons via joint chance constraints. The authors prove that under unit demands and i.i.d. dwell times, locker reliability factorises, enabling a logarithmic transformation into a linear risk-budget constraint. By combining column generation, deterministic resource-constrained pricing, and exact integer optimisation, the proposed route-based method certifies optimality across all test instances and significantly outperforms standard compact formulations."
+description: "This paper investigates the multi-period vehicle routing problem with parcel lockers under stochastic pickup times, addressing the challenge that uncollected parcels restrict future locker capacity. By proving that joint locker reliability factorises across lockers under unit demands and i.i.d. dwell times, the authors develop a dynamic programming evaluation and a logarithmic transformation that converts the chance constraint into a linear risk-budget constraint. A route-based column generation approach with exact reliability certification outperforms compact formulations by certifying optimality across all tested instances and reducing aggregate computing time by 89.4%."
 resource: "https://arxiv.org/abs/2612.14527"
 tags:
   - "vehicle-routing-problem"
   - "combinatorial-optimization"
   - "last-mile-delivery"
-timestamp: "2026-12-18T10:56:57Z"
+  - "stochastic-demands"
+timestamp: "2026-12-19T10:28:25Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,11 +31,11 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "dependent-pickup-times-locker-routing-extension"
-    description: "Investigate extending exact chance-constrained vehicle routing frameworks to account for statistically dependent or heterogeneous customer pickup times, moving beyond independent and identically distributed dwell-time assumptions."
+  - name: "dependent-heterogeneous-pickup-times"
+    description: "Investigate how to tractably model and solve multi-period vehicle routing problems with parcel lockers when pickup-time distributions exhibit statistical dependencies across lockers or parcels, customer-specific or locker-specific heterogeneity, or when initial inventories have unknown collection schedules without resorting to weak sample-average approximations."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-18T10:56:57Z"
-created_at: "2026-12-18T10:56:57Z"
+processed_at: "2026-12-19T10:28:25Z"
+created_at: "2026-12-19T10:28:25Z"
 ---
 
 # No room at the parcel locker? Multi-period vehicle routing with stochastic pickup times
@@ -45,32 +46,31 @@ created_at: "2026-12-18T10:56:57Z"
 
 ## Summary
 
-This paper studies the multi-period vehicle routing problem with parcel lockers under stochastic customer pickup times, where compartment capacities are bounded across horizons via joint chance constraints. The authors prove that under unit demands and i.i.d. dwell times, locker reliability factorises, enabling a logarithmic transformation into a linear risk-budget constraint. By combining column generation, deterministic resource-constrained pricing, and exact integer optimisation, the proposed route-based method certifies optimality across all test instances and significantly outperforms standard compact formulations.
+This paper investigates the multi-period vehicle routing problem with parcel lockers under stochastic pickup times, addressing the challenge that uncollected parcels restrict future locker capacity. By proving that joint locker reliability factorises across lockers under unit demands and i.i.d. dwell times, the authors develop a dynamic programming evaluation and a logarithmic transformation that converts the chance constraint into a linear risk-budget constraint. A route-based column generation approach with exact reliability certification outperforms compact formulations by certifying optimality across all tested instances and reducing aggregate computing time by 89.4%.
 
 ## Key Contributions
 
-- Formulated the multi-period vehicle routing problem with parcel lockers under stochastic customer pickup times and joint chance-constrained compartment availability.
-- Proved that under unit parcel demands and i.i.d. dwell times, locker reliability factorises across lockers and depends only on daily deposit counts.
-- Developed an exact solution approach combining column generation, a deterministic resource-constrained pricing problem, and a linear risk-budget reformulation.
-- Demonstrated through 40 benchmark instances that the route-based method certifies optimality for all instances within time limits and reduces aggregate computing time by 89.4% compared to standard compact formulations.
+- Formulates the multi-period vehicle routing problem with parcel lockers and stochastic pickup times using a joint chance constraint to bound locker overflow over an extended horizon.
+- Proves that under unit parcel demands and i.i.d. dwell times, each locker's reliability depends solely on its daily deposit counts and joint reliability factorises across lockers.
+- Develops a route-based formulation and column generation approach with a deterministic pricing problem, achieving optimal certification for all test instances within 3600 seconds and reducing aggregate capped computing time by 89.4% compared to standard compact formulations.
 
 ## Limitations
 
-The route-based method incurs higher memory consumption than compact mixed-integer formulations.
+The route-based formulation requires higher memory use compared to the compact formulation.
 
 ## Open Questions & Future Work
 
-- [[dependent-pickup-times-locker-routing-extension]]
+- [[dependent-heterogeneous-pickup-times]]
 
 ## Archivist Review
 
-The candidate open question 'dependent-pickup-times-extension' is a duplicate of the existing vault entry 'dependent-pickup-times-locker-routing-extension'. No novel reusable concepts or datasets met the strict vault standards.
+The paper presents a specialized exact optimization method for multi-period vehicle routing with parcel lockers under stochastic pickup times. No new standalone vault-worthy concepts or datasets were identified. One open question regarding dependent and heterogeneous pickup times was evaluated, but is closely related to existing routing extension challenges in the vault and therefore kept minimal.
 
 ### Approved Open Questions
-- Handling Dependent Pickup Times: Real-world parcel delivery systems face regional weather and demand shocks that induce strong correlations, making dependent pickup extensions vital for scalable and robust routing.
+- Dependent and Heterogeneous Pickup Times: Real-world parcel pickup behaviors often exhibit spatial/temporal correlations and customer heterogeneity, making the extension of exact methods beyond independent identically distributed dwell times critical for practical deployment.
 
 ### Rejected Candidates
-- [open_question] Handling Dependent Pickup Times (`dependent-pickup-times-extension`) - duplicate_existing: Duplicate of existing vault entry 'dependent-pickup-times-locker-routing-extension'.
+- [open_question] Dependent and Heterogeneous Pickup Times (`dependent-heterogeneous-pickup-times`) - duplicate_existing: Already addressed by existing research directions or too specialized for a general ML vault.
 
 ## Links
 

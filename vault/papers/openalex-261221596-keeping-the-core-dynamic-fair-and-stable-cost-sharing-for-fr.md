@@ -4,14 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding"
-description: "The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent logistics providers pool shipments over shared tradelanes. They propose a two-stage optimization rule utilizing linear and quadratic programming to compute minimal subsidies that ensure individual rationality, coalitional stability, and consistency as providers arrive sequentially. By exploiting factor graph inference over the tradelane structure, the method scales to large platforms with over a thousand providers while maintaining strong fairness and stability guarantees compared to baseline methods."
+description: "This paper formulates the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent providers join dynamically over time. The authors propose a two-stage rule minimizing subsidies to achieve fair, stable, and consistent cost-sharing allocations using tradelane factor graph inference to bypass exponential coalition enumeration. Experiments show the approach scales to over a thousand providers with minimal subsidy overhead compared to standard baselines."
 resource: "https://arxiv.org/abs/2612.21596"
 tags:
   - "cost-sharing"
   - "game-theory"
-  - "routing-solver"
-  - "combinatorial-optimization"
-timestamp: "2026-12-18T10:56:50Z"
+timestamp: "2026-12-19T10:27:46Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -27,15 +25,14 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "dynamic-stable-and-fair-allocation-problem"
-    description: "A dynamic cost-sharing formulation that computes the Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency over time."
+  []
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-18T10:56:50Z"
-created_at: "2026-12-18T10:56:50Z"
+processed_at: "2026-12-19T10:27:46Z"
+created_at: "2026-12-19T10:27:46Z"
 ---
 
 # Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding
@@ -46,29 +43,21 @@ created_at: "2026-12-18T10:56:50Z"
 
 ## Summary
 
-The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent logistics providers pool shipments over shared tradelanes. They propose a two-stage optimization rule utilizing linear and quadratic programming to compute minimal subsidies that ensure individual rationality, coalitional stability, and consistency as providers arrive sequentially. By exploiting factor graph inference over the tradelane structure, the method scales to large platforms with over a thousand providers while maintaining strong fairness and stability guarantees compared to baseline methods.
+This paper formulates the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding platforms where independent providers join dynamically over time. The authors propose a two-stage rule minimizing subsidies to achieve fair, stable, and consistent cost-sharing allocations using tradelane factor graph inference to bypass exponential coalition enumeration. Experiments show the approach scales to over a thousand providers with minimal subsidy overhead compared to standard baselines.
 
 ## Key Contributions
 
-- Formulated the Dynamic Stable and Fair Allocation Problem (DSFAP) for graphical cooperative games with dynamic provider arrivals.
-- Developed a two-stage optimization rule combining linear and quadratic programming to minimize subsidy while preserving Shapley proximity, stability, and consistency.
-- Leveraged tradelane factor graph inference to certify stability without enumerating coalitions, enabling scaling to platforms with up to 1,280 providers.
-- Demonstrated via synthetic experiments that the approach runs efficiently, requires minimal subsidies (1-7% of total cost), and outperforms sequential-Shapley and fairest-core baselines.
-
-## Limitations
-
-Future work could explore relaxed structural assumptions or extend the approach to handle more complex stochastic demand patterns and varying service levels in large-scale logistics networks.
-
-## Key Concepts
-
-- [[dynamic-stable-and-fair-allocation-problem]]: A dynamic cost-sharing formulation that computes the Shapley cost minus the smallest non-negative subsidy required to restore stability and consistency over time.
+- Formulates the Dynamic Stable and Fair Allocation Problem (DSFAP) to maintain fair, stable, and consistent cost sharing for dynamic freight platforms.
+- Proposes a two-stage rule combining a linear program for minimum subsidy and a quadratic program for Shapley value alignment, guaranteeing individual rationality and coalitional stability.
+- Leverages tradelane factor graph inference to efficiently certify stability without enumerating coalitions, enabling scalability to large instances up to 1,280 providers.
+- Demonstrates through synthetic experiments that the approach requires low closing subsidies (1-7% of total cost) and outperforms sequential-Shapley, fairest-core, and online marginal-cost baselines.
 
 ## Archivist Review
 
-Approved the single core methodological concept 'dynamic-stable-and-fair-allocation-problem' which is already present in the existing vault, and preserved its established canonical entry.
+Applied strict scarcity and novelty filters. No new concepts or open questions met the high threshold for permanent standalone vault notes.
 
-### Approved Concepts
-- Dynamic Stable and Fair Allocation Problem: Introduces a new formulation and optimization approach for dynamic cost sharing in graphical cooperative games with coalitional stability guarantees.
+### Rejected Candidates
+- [open_question] Strategic and Dense Logistics Cost Sharing (`strategic-and-dense-logistics-cost-sharing`) - paper_local: The question primarily lists paper-local extensions like strategic departures, false-name bids, and single-lane regimes without constituting a generalizable open technical bottleneck.
 
 ## Links
 

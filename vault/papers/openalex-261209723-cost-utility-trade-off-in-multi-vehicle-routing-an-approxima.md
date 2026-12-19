@@ -4,19 +4,18 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP"
-description: "This paper studies route scheduling for a fleet of mobile vehicles serving Points of Interest (PoIs) and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance travel cost and unserved PoI penalties. The authors propose a 2-approximation algorithm based on a parameterized primal-dual framework and a cut-based LP relaxation for multiple depots. Experiments across standard benchmarks and a campus patrol simulation demonstrate that the approximation algorithm achieves lower total costs under high penalty settings compared to greedy heuristics, albeit with increased running times."
+description: "This paper studies the route scheduling problem for a fleet of mobile vehicles and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which minimizes total travel cost plus penalties for unserved points of interest while ensuring a minimum service requirement of k. For multiple depots, the authors develop a 2-approximation algorithm using a parameterized primal-dual framework and a cut-based linear programming relaxation. Experiments across benchmark instances and a campus patrol simulation demonstrate that the proposed approximation algorithm outperforms greedy heuristics in reducing total cost under high penalty settings, albeit with increased running time."
 resource: "https://arxiv.org/abs/2612.09723"
 tags:
+  - "combinatorial-optimization"
   - "routing-solver"
   - "approximation-algorithms"
-  - "vehicle-routing-problem"
-  - "combinatorial-optimization"
-timestamp: "2026-12-16T16:04:20Z"
+timestamp: "2026-12-19T10:35:07Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
   - literal: "Wei Liang"
-  - literal: "Yuhang_Weng"
+  - literal: "Yuhang Weng"
   - literal: "Qile He"
   - literal: "Riheng Jia"
   - literal: "Feilong Lin"
@@ -35,42 +34,31 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "extensions-k-penmdmtsp-energy-capacity-fleet-sizing"
-    description: "The authors note that future work should extend the current k-PenMDMTSP approximation framework by incorporating vehicle energy limitations, capacity constraints, and jointly optimizing the fleet size alongside routing and service decisions."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-16T16:04:20Z"
-created_at: "2026-12-16T16:04:20Z"
+processed_at: "2026-12-19T10:35:07Z"
+created_at: "2026-12-19T10:35:07Z"
 ---
 
 # Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP
 
-**Authors**: Wei Liang, Yuhang_Weng, Qile He, Riheng Jia, Feilong Lin, Zhao Zhang
+**Authors**: Wei Liang, Yuhang Weng, Qile He, Riheng Jia, Feilong Lin, Zhao Zhang
 **Date**: 2026-12-06
 **Paper ID**: [openalex:2612.09723](https://arxiv.org/abs/2612.09723)
 
 ## Summary
 
-This paper studies route scheduling for a fleet of mobile vehicles serving Points of Interest (PoIs) and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance travel cost and unserved PoI penalties. The authors propose a 2-approximation algorithm based on a parameterized primal-dual framework and a cut-based LP relaxation for multiple depots. Experiments across standard benchmarks and a campus patrol simulation demonstrate that the approximation algorithm achieves lower total costs under high penalty settings compared to greedy heuristics, albeit with increased running times.
+This paper studies the route scheduling problem for a fleet of mobile vehicles and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which minimizes total travel cost plus penalties for unserved points of interest while ensuring a minimum service requirement of k. For multiple depots, the authors develop a 2-approximation algorithm using a parameterized primal-dual framework and a cut-based linear programming relaxation. Experiments across benchmark instances and a campus patrol simulation demonstrate that the proposed approximation algorithm outperforms greedy heuristics in reducing total cost under high penalty settings, albeit with increased running time.
 
 ## Key Contributions
 
-- Introduced the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to model cost-utility trade-offs in multi-vehicle routing with minimum service requirements and heterogeneous penalties.
-- Developed a 2-approximation algorithm for the k-PenMDMTSP with |R| >= 2 depots using a parameterized primal-dual framework and a cut-based LP relaxation.
-- Demonstrated through benchmark instances and a campus patrol simulation that the approximation algorithm reduces total cost by 9.8% to 19.6% relative to greedy heuristics when critical points of interest are heavily penalized.
+- Introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance routing costs against heterogeneous penalties for unserved points of interest.
+- Proposes a 2-approximation algorithm for the k-PenMDMTSP with multiple depots (|R|>=2) based on a parameterized primal-dual framework and a cut-based LP relaxation.
+- Demonstrates via eight standard benchmark instances and a campus simulation that the approximation algorithm reduces total cost by 9.8% to 19.6% compared to Greedy when critical points of interest have high penalties.
 
-## Open Questions & Future Work
+## Limitations
 
-- [[extensions-k-penmdmtsp-energy-capacity-fleet-sizing]]
-
-## Archivist Review
-
-The concept 'k-penalized-multi-depot-multiple-traveling-salesman-problem' is already present in the vault. The open question was mapped to the existing canonical vault entry 'extensions-k-penmdmtsp-energy-capacity-fleet-sizing' to maintain exact duplication control and reference integrity.
-
-### Approved Open Questions
-- Vehicle Energy, Capacity, and Fleet Optimization: Extending multi-vehicle routing approximation algorithms to account for physical constraints like battery/energy limits, vehicle capacities, and variable fleet sizing is critical for bridging theoretical approximation algorithms with real-world autonomous robot and UAV deployment scenarios.
-
-### Rejected Candidates
-- [concept] k-Penalized Multi-Depot Multiple Traveling Salesman Problem (`k-penalized-multi-depot-multiple-traveling-salesman-problem`) - duplicate_existing: Already exists in the vault under the exact same canonical slug.
+The approximation algorithm requires longer running times compared to heuristic greedy approaches.
 
 ## Links
 

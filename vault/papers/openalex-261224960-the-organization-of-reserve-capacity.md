@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "The Organization of Reserve Capacity"
-description: "This paper studies an economic model where organizations jointly choose reserve capacity and directed access relationships, establishing that strict Nash equilibria naturally form a core-periphery structure. The analysis reveals that higher returns to ordinary activity can increase aggregate reserves even while exposing individual organizations to greater shortage risks. Furthermore, the authors demonstrate that endogenously adjusting access relationships significantly impacts the optimal design of reserve subsidies compared to static network models."
+description: "This paper studies a game-theoretic model of reserve capacity choice and directed access relationships among organizations. The authors prove that strict Nash equilibria universally exhibit a core-periphery structure, where core entities hold more reserves while peripheral entities rely on network access. They further analyze comparative statics in weighted-star equilibria and examine how endogenous link weight adjustments impact optimal reserve subsidies in settings like hospital surge planning and inventory management."
 resource: "https://arxiv.org/abs/2612.24960"
 tags:
   - "game-theory"
   - "cost-sharing"
-timestamp: "2026-12-18T11:09:33Z"
+timestamp: "2026-12-19T10:35:48Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-18T11:09:33Z"
-created_at: "2026-12-18T11:09:33Z"
+processed_at: "2026-12-19T10:35:48Z"
+created_at: "2026-12-19T10:35:48Z"
 ---
 
 # The Organization of Reserve Capacity
@@ -43,21 +43,20 @@ created_at: "2026-12-18T11:09:33Z"
 
 ## Summary
 
-This paper studies an economic model where organizations jointly choose reserve capacity and directed access relationships, establishing that strict Nash equilibria naturally form a core-periphery structure. The analysis reveals that higher returns to ordinary activity can increase aggregate reserves even while exposing individual organizations to greater shortage risks. Furthermore, the authors demonstrate that endogenously adjusting access relationships significantly impacts the optimal design of reserve subsidies compared to static network models.
+This paper studies a game-theoretic model of reserve capacity choice and directed access relationships among organizations. The authors prove that strict Nash equilibria universally exhibit a core-periphery structure, where core entities hold more reserves while peripheral entities rely on network access. They further analyze comparative statics in weighted-star equilibria and examine how endogenous link weight adjustments impact optimal reserve subsidies in settings like hospital surge planning and inventory management.
 
 ## Key Contributions
 
-- Proposes an economic model where organizations jointly choose reserve capacity and directed access relationships.
-- Demonstrates that every strict Nash equilibrium exhibits a core-periphery structure with core organizations holding more reserves.
-- Shows that higher returns to ordinary activity can increase aggregate reserves despite heightened shortage exposure.
+- Proposes a network-formation and reserve-choice model showing that every strict Nash equilibrium exhibits a core-periphery structure.
+- Demonstrates that in a weighted-star equilibrium, higher returns to ordinary activity can increase aggregate reserves despite heightened shortage exposure.
 - Analyzes how endogenous link weight adjustments alter the optimal reserve subsidy compared to fixed link configurations.
 
 ## Archivist Review
 
-The paper is an economic and game-theoretic analysis of reserve capacity and network formation rather than a machine learning paper. Consequently, no concepts or open questions met the strict relevance and reusability standards for the ML vault.
+The paper analyzes a game-theoretic model of reserve capacity and network relationships, yielding core-periphery structures and comparative statics. The candidate open question regarding general shock distributions is discussed within the paper's text extensions and does not represent an independent, enduring research bottleneck across machine learning or operations research systems.
 
 ### Rejected Candidates
-- [open_question] Simultaneous Shocks in Reserve Networks (`simultaneous-shocks-core-periphery-networks`) - low_impact: The paper operates within economics and game theory rather than core machine learning, making this specific network game extension too domain-specific for a general machine learning vault.
+- [open_question] General Shock Distributions and Welfare (`general-shock-distributions-welfare-analysis`) - paper_local: The paper already addresses extensions to common shock distributions with continuous densities, making this a localized incremental follow-up rather than a major unresolved bottleneck.
 
 ## Links
 
