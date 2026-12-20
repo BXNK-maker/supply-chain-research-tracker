@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP"
-description: "This paper studies the route scheduling problem for a fleet of mobile vehicles and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which minimizes total travel cost plus penalties for unserved points of interest while ensuring a minimum service requirement of k. For multiple depots, the authors develop a 2-approximation algorithm using a parameterized primal-dual framework and a cut-based linear programming relaxation. Experiments across benchmark instances and a campus patrol simulation demonstrate that the proposed approximation algorithm outperforms greedy heuristics in reducing total cost under high penalty settings, albeit with increased running time."
+description: "This paper investigates route scheduling for heterogeneous fleets of mobile vehicles serving Points of Interest and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance routing costs against penalties for unserved locations. The authors propose a 2-approximation algorithm leveraging a parameterized primal-dual framework and a cut-based linear programming relaxation. Empirical evaluations on standard benchmark instances and campus-layout patrol simulations demonstrate that the approximation algorithm significantly reduces total cost for highly penalized critical PoIs compared to greedy baselines, albeit at the expense of higher running times."
 resource: "https://arxiv.org/abs/2612.09723"
 tags:
   - "combinatorial-optimization"
-  - "routing-solver"
   - "approximation-algorithms"
-timestamp: "2026-12-19T10:35:07Z"
+  - "vehicle-routing-problem"
+  - "routing-solver"
+timestamp: "2026-12-20T10:34:15Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -36,8 +37,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-19T10:35:07Z"
-created_at: "2026-12-19T10:35:07Z"
+processed_at: "2026-12-20T10:34:15Z"
+created_at: "2026-12-20T10:34:15Z"
 ---
 
 # Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP
@@ -48,17 +49,24 @@ created_at: "2026-12-19T10:35:07Z"
 
 ## Summary
 
-This paper studies the route scheduling problem for a fleet of mobile vehicles and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP), which minimizes total travel cost plus penalties for unserved points of interest while ensuring a minimum service requirement of k. For multiple depots, the authors develop a 2-approximation algorithm using a parameterized primal-dual framework and a cut-based linear programming relaxation. Experiments across benchmark instances and a campus patrol simulation demonstrate that the proposed approximation algorithm outperforms greedy heuristics in reducing total cost under high penalty settings, albeit with increased running time.
+This paper investigates route scheduling for heterogeneous fleets of mobile vehicles serving Points of Interest and introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance routing costs against penalties for unserved locations. The authors propose a 2-approximation algorithm leveraging a parameterized primal-dual framework and a cut-based linear programming relaxation. Empirical evaluations on standard benchmark instances and campus-layout patrol simulations demonstrate that the approximation algorithm significantly reduces total cost for highly penalized critical PoIs compared to greedy baselines, albeit at the expense of higher running times.
 
 ## Key Contributions
 
-- Introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to balance routing costs against heterogeneous penalties for unserved points of interest.
-- Proposes a 2-approximation algorithm for the k-PenMDMTSP with multiple depots (|R|>=2) based on a parameterized primal-dual framework and a cut-based LP relaxation.
-- Demonstrates via eight standard benchmark instances and a campus simulation that the approximation algorithm reduces total cost by 9.8% to 19.6% compared to Greedy when critical points of interest have high penalties.
+- Introduces the k-Penalized Multi-Depot Multiple Traveling Salesman Problem (k-PenMDMTSP) to model cost-utility trade-offs with minimum service requirements and heterogeneous penalties for unserved Points of Interest.
+- Develops a 2-approximation algorithm for the k-PenMDMTSP with multiple depots based on a parameterized primal-dual framework and a cut-based LP relaxation.
+- Demonstrates through campus-layout patrol simulations that the proposed approximation algorithm reduces mean total cost by 9.8% to 19.6% compared to Greedy under highly penalized critical PoIs.
 
 ## Limitations
 
-The approximation algorithm requires longer running times compared to heuristic greedy approaches.
+The proposed approximation algorithm incurs longer running times compared to greedy heuristics, as shown in benchmark and simulation evaluations.
+
+## Archivist Review
+
+The submitted paper proposes a specialized approximation algorithm for a variant of the multi-depot multiple traveling salesman problem. No reusable concepts or distinct open questions meeting the vault's high standards for standalone notes were provided in this analysis.
+
+### Rejected Candidates
+- [open_question] Multi-Vehicle Routing Fleet and Capacity Extensions (`multi-vehicle-routing-fleet-capacity-extensions`) - not_novel: This open question proposes standard future extensions such as vehicle energy, capacity constraints, and fleet size optimization, which are routine extensions rather than a distinct conceptual bottleneck.
 
 ## Links
 

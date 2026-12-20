@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_8 notes. Highlights: Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac; Today’s collection of papers presents a fascinating intersection between **classical operations research (OR)**, **machi_
+_9 notes. Highlights: Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t; Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac_
 
 ### Week 2026-W51
-_3 notes. Highlights: Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac; Today’s collection of papers presents a fascinating intersection between **classical operations research (OR)**, **machi_
+_4 notes. Highlights: Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t; Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac_
 
+- [2026-12-20](/discussions/daily/2026-12-20) — Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t
 - [2026-12-19](/discussions/daily/2026-12-19) — Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac
 - [2026-12-18](/discussions/daily/2026-12-18) — Today’s collection of papers presents a fascinating intersection between **classical operations research (OR)**, **machi
 - [2026-12-16](/discussions/daily/2026-12-16) — Today’s batch of papers highlights a fascinating intersection between **classical exact operations research (OR)**, **ma
@@ -26,7 +27,7 @@ _3 notes. Highlights: Today’s collection of papers presents a fascinating conv
 - [2026-12-01](/discussions/daily/2026-12-01) — The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large
 
 ## 2026-11
-_3 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-; Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
+_2 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-; Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
 
 ### Week 2026-W49
 _1 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-_
@@ -34,7 +35,6 @@ _1 notes. Highlights: Today’s research papers showcase a striking convergence 
 - [2026-11-30](/discussions/daily/2026-11-30) — Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-
 
 ### Week 2026-W47
-_2 notes. Highlights: Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, ; The latest batch of research reveals a strong convergence around **scalability, algorithmic guarantees, and system resil_
+_1 notes. Highlights: Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
 
 - [2026-11-20](/discussions/daily/2026-11-20) — Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, 
-- [2026-11-19](/discussions/daily/2026-11-19) — The latest batch of research reveals a strong convergence around **scalability, algorithmic guarantees, and system resil

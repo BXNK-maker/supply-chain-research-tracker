@@ -4,14 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging"
-description: "This paper proposes a closed-form zone coherence penalty to model driver preferences for staying within operator-defined zones while routing electric delivery vehicles with nonlinear partial recharging. Embedded in an electric vehicle routing framework and solved via a memetic algorithm with a joint Split decoder, the approach successfully balances travel length, battery constraints, and zone boundaries. Experiments on Amazon Last Mile Routing Research Challenge routes and standard Schneider benchmarks demonstrate that the penalty effectively reduces zone transitions and closely matches MILP optima."
+description: "The paper proposes a closed-form zone coherence penalty for electric last-mile vehicle routing with nonlinear partial recharging, designed to encourage drivers to stay within operator-defined zones while managing battery range. Embedded within an electric vehicle routing problem with soft time windows (E-VRPTW) and solved via a memetic algorithm with a joint Split decoder, the approach balances travel cost and zone transitions. Evaluations on Amazon Last Mile Routing Research Challenge data and Schneider benchmark instances demonstrate that the method successfully controls zone transitions while maintaining competitive solution costs and handling battery constraints."
 resource: "https://arxiv.org/abs/2612.10016"
 tags:
-  - "last-mile-delivery"
   - "vehicle-routing-problem"
-  - "demand-forecasting"
-  - "routing-solver"
-timestamp: "2026-12-17T11:30:45Z"
+  - "last-mile-delivery"
+  - "combinatorial-optimization"
+timestamp: "2026-12-20T10:32:36Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-17T11:30:45Z"
-created_at: "2026-12-17T11:30:45Z"
+processed_at: "2026-12-20T10:32:36Z"
+created_at: "2026-12-20T10:32:36Z"
 ---
 
 # A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging
@@ -44,25 +43,22 @@ created_at: "2026-12-17T11:30:45Z"
 
 ## Summary
 
-This paper proposes a closed-form zone coherence penalty to model driver preferences for staying within operator-defined zones while routing electric delivery vehicles with nonlinear partial recharging. Embedded in an electric vehicle routing framework and solved via a memetic algorithm with a joint Split decoder, the approach successfully balances travel length, battery constraints, and zone boundaries. Experiments on Amazon Last Mile Routing Research Challenge routes and standard Schneider benchmarks demonstrate that the penalty effectively reduces zone transitions and closely matches MILP optima.
+The paper proposes a closed-form zone coherence penalty for electric last-mile vehicle routing with nonlinear partial recharging, designed to encourage drivers to stay within operator-defined zones while managing battery range. Embedded within an electric vehicle routing problem with soft time windows (E-VRPTW) and solved via a memetic algorithm with a joint Split decoder, the approach balances travel cost and zone transitions. Evaluations on Amazon Last Mile Routing Research Challenge data and Schneider benchmark instances demonstrate that the method successfully controls zone transitions while maintaining competitive solution costs and handling battery constraints.
 
 ## Key Contributions
 
-- Proposed a closed-form zone coherence penalty with a single weight to count zone transitions and re-entries, pricing intra-route transitions and rewarding inter-route boundary cuts.
-- Embedded the zone coherence penalty into an electric vehicle routing problem with soft time windows and nonlinear partial recharging, solved using a memetic algorithm with a joint Split decoder.
-- Achieved competitive performance against MILP optima and incumbents on small synthetic instances within 0.41 percent of cost, and solved 76 of 92 Schneider benchmark instances feasibly.
+- Proposes a closed-form zone coherence penalty with a single weight to price zone transitions and reward cuts at zone boundaries in electric vehicle routing.
+- Embeds the penalty in an E-VRPTW with nonlinear partial recharging, solved using a memetic algorithm featuring a Split decoder that jointly evaluates penalty, battery, and charging.
+- Demonstrates on Amazon Last Mile Routing Research Challenge routes that moderate weights close 61 percent of the gap to the penalty's single-route lower bound at under 4 percent extra travel.
+- Solves 76 of 92 Schneider benchmark instances feasibly and matches MILP optima and incumbents on small synthetic instances within 0.41 percent of cost.
 
 ## Limitations
 
-Time windows were inactive in the primary Amazon Last Mile Routing Research Challenge route evaluation.
+Time windows were inactive in the Amazon Last Mile Routing Research Challenge route evaluation, and some vehicle splitting behavior under stress-test weights partly reflects incomplete search.
 
 ## Archivist Review
 
-The candidates are highly application-specific to electric vehicle routing and driver zone coherence, representing paper-local routing formulations rather than general machine learning concepts or foundational open questions. Therefore, all candidates were rejected to keep the vault focused on broader ML and optimization paradigms.
-
-### Rejected Candidates
-- [concept] Closed-form Zone Coherence Penalty (`closed-form-zone-coherence-penalty`) - paper_local: This is a domain-specific penalty formulation for electric vehicle routing and driver zoning, which is too narrow and application-specific for a general machine learning vault.
-- [open_question] Joint Optimization of Zone Coherence and Recharging (`joint-optimization-zone-coherence-recharging`) - paper_local: This question focuses on specific solver mechanics for combining zone penalties and nonlinear partial recharging in routing, which is too specific to vehicle routing operations.
+No concepts or datasets met the rigorous threshold for permanent vault notes.
 
 ## Links
 
