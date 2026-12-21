@@ -27,14 +27,9 @@ _3 notes. Highlights: Today’s collection of papers presents a fascinating conv
 - [2026-12-01](/discussions/daily/2026-12-01) — The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large
 
 ## 2026-11
-_2 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-; Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
+_1 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-_
 
 ### Week 2026-W49
 _1 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-_
 
 - [2026-11-30](/discussions/daily/2026-11-30) — Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-
-
-### Week 2026-W47
-_1 notes. Highlights: Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, _
-
-- [2026-11-20](/discussions/daily/2026-11-20) — Today's collection of research papers highlights a vibrant intersection between **classical combinatorial optimization, 

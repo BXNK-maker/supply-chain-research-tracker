@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding"
-description: "This paper investigates dynamic fair and stable cost sharing for freight forwarding platforms where independent providers pool shipments over shared tradelanes. The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP), proposing a two-stage subsidy allocation rule that guarantees individual rationality, coalitional stability, and consistency upon newcomer arrivals. By exploiting the underlying graphical structure of tradelanes, the proposed approach computes Shapley values and certifies stability without enumerating coalitions, scaling efficiently to platforms with over a thousand providers."
+description: "This paper investigates dynamic cost sharing for independent logistics providers pooling shipments on shared platforms, where induced cost games are graphical and form over time. The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) to address the lack of stability and consistency in standard Shapley-based allocations by introducing a minimal subsidy rule. By exploiting the underlying tradelane factor graph structure, the proposed two-stage optimization approach scales efficiently to thousands of providers while guaranteeing coalitional stability without full coalition enumeration."
 resource: "https://arxiv.org/abs/2612.21596"
 tags:
   - "cost-sharing"
   - "game-theory"
-timestamp: "2026-12-20T10:31:22Z"
+  - "combinatorial-optimization"
+timestamp: "2026-12-21T12:31:07Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,10 +30,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "strategic-misreporting-and-incentive-compatible-early-arrival-in-dynamic-cost-sharing"
+    description: "Develop cost-sharing and allocation mechanisms under strategic misreporting, false-name participation, and dynamic arrival settings that simultaneously satisfy incentives for early arrival (I4EA) alongside core stability and fairness guarantees."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-20T10:31:22Z"
-created_at: "2026-12-20T10:31:22Z"
+processed_at: "2026-12-21T12:31:07Z"
+created_at: "2026-12-21T12:31:07Z"
 ---
 
 # Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding
@@ -43,20 +45,28 @@ created_at: "2026-12-20T10:31:22Z"
 
 ## Summary
 
-This paper investigates dynamic fair and stable cost sharing for freight forwarding platforms where independent providers pool shipments over shared tradelanes. The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP), proposing a two-stage subsidy allocation rule that guarantees individual rationality, coalitional stability, and consistency upon newcomer arrivals. By exploiting the underlying graphical structure of tradelanes, the proposed approach computes Shapley values and certifies stability without enumerating coalitions, scaling efficiently to platforms with over a thousand providers.
+This paper investigates dynamic cost sharing for independent logistics providers pooling shipments on shared platforms, where induced cost games are graphical and form over time. The authors formulate the Dynamic Stable and Fair Allocation Problem (DSFAP) to address the lack of stability and consistency in standard Shapley-based allocations by introducing a minimal subsidy rule. By exploiting the underlying tradelane factor graph structure, the proposed two-stage optimization approach scales efficiently to thousands of providers while guaranteeing coalitional stability without full coalition enumeration.
 
 ## Key Contributions
 
-- Formulated the Dynamic Stable and Fair Allocation Problem (DSFAP) for freight forwarding cost sharing under dynamic arrivals.
-- Designed a two-stage allocation rule (minimizing total subsidy via linear programming, then breaking ties toward the Shapley value via quadratic programming) that guarantees fairness, stability, and consistency at every step.
-- Leveraged tradelane factor graph inference to certify stability without enumerating coalitions, enabling scaling to platforms with up to 1,280 providers.
+- Formulated the Dynamic Stable and Fair Allocation Problem (DSFAP) to compute dynamic, fair, and stable cost-sharing allocations in graphical cost games.
+- Developed a two-stage computational rule combining a linear program for subsidy minimization and a quadratic program for Shapley value alignment.
+- Leveraged tradelane factor graphs to verify stability without enumerating coalitions, enabling scaling to large platforms with up to 1,280 providers.
+- Demonstrated through experiments that the proposed rule requires low closing subsidies (1-7% of total cost) while maintaining fairness, stability, and consistency against baselines.
+
+## Open Questions & Future Work
+
+- [[strategic-misreporting-and-incentive-compatible-early-arrival-in-dynamic-cost-sharing]]
 
 ## Archivist Review
 
-No concepts or open questions met the strict standalone vault threshold. The proposed open question focuses on economic mechanism design and strategic game theory in logistics rather than core machine learning or optimization methodology.
+Evaluated the paper against rigorous vault standards. The single proposed open question on strategic misreporting and incentive compatibility in dynamic cooperative cost sharing represents a meaningful game-theoretic research direction beyond a single paper and was approved. No concepts or datasets met the strict novelty and standalone reusability criteria.
+
+### Approved Open Questions
+- Strategic Misreporting and Early Arrival Incentives: Extending dynamic fair and stable cost-sharing frameworks to handle strategic gaming, capacity/request misreporting, and incentive-compatible early arrival is crucial for real-world deployment in decentralized collaborative logistics platforms where participants may act strategically.
 
 ### Rejected Candidates
-- [open_question] Strategic Behavior and Dynamic Participation (`strategic-behavior-and-dynamic-participation-in-cost-sharing`) - low_impact: Too specific to economic/game-theoretic cost-sharing games in logistics platforms rather than broader machine learning or algorithmic optimization bottlenecks.
+- [open_question] Strategic Misreporting and Early Arrival Incentives (`strategic-misreporting-and-incentive-compatible-early-arrival-in-dynamic-cost-sharing`) - other: Approved.
 
 ## Links
 
