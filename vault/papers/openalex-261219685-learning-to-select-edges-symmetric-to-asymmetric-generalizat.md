@@ -3,15 +3,15 @@
 type: "paper"
 
 # OKF Recommended Core Fields
-title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search"
-description: "The authors propose a Graph Neural Network (GNN) to guide $k$-opt local search in LKH3 by predicting which incumbent edges are likely to appear in high-quality reference solutions for Vehicle Routing Problems (VRPs). By prioritizing the removal of non-preserved edges while incorporating a stochastic release rule, the method improves local search efficiency. Trained solely on the symmetric Capacitated Vehicle Routing Problem (CVRP), the edge selector demonstrates strong symmetric-to-asymmetric generalization across TSP, CVRP, and VRPTW variants, consistently outperforming the LKH3 baseline in primal integral and final solution gap."
+title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search"
+description: "The paper proposes a Graph Neural Network to guide k-opt local search in LKH3 by identifying promising edges in Vehicle Routing Problem solutions. The model is trained on the symmetric CVRP and successfully generalizes to various symmetric and asymmetric routing variants, including CVRP, TSP, and VRPTW. Experiments demonstrate consistent improvements over the baseline in both solution quality and convergence speed across all tested variants."
 resource: "https://arxiv.org/abs/2612.19685"
 tags:
-  - "combinatorial-optimization"
-  - "routing-solver"
   - "vehicle-routing-problem"
+  - "routing-solver"
+  - "combinatorial-optimization"
   - "machine-learning"
-timestamp: "2026-12-20T10:33:15Z"
+timestamp: "2026-12-22T12:28:04Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -33,11 +33,11 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-20T10:33:15Z"
-created_at: "2026-12-20T10:33:15Z"
+processed_at: "2026-12-22T12:28:04Z"
+created_at: "2026-12-22T12:28:04Z"
 ---
 
-# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search
+# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search
 
 **Authors**: Bachtiar Herdianto, Christine Solnon
 **Date**: 2026-12-12
@@ -45,13 +45,20 @@ created_at: "2026-12-20T10:33:15Z"
 
 ## Summary
 
-The authors propose a Graph Neural Network (GNN) to guide $k$-opt local search in LKH3 by predicting which incumbent edges are likely to appear in high-quality reference solutions for Vehicle Routing Problems (VRPs). By prioritizing the removal of non-preserved edges while incorporating a stochastic release rule, the method improves local search efficiency. Trained solely on the symmetric Capacitated Vehicle Routing Problem (CVRP), the edge selector demonstrates strong symmetric-to-asymmetric generalization across TSP, CVRP, and VRPTW variants, consistently outperforming the LKH3 baseline in primal integral and final solution gap.
+The paper proposes a Graph Neural Network to guide k-opt local search in LKH3 by identifying promising edges in Vehicle Routing Problem solutions. The model is trained on the symmetric CVRP and successfully generalizes to various symmetric and asymmetric routing variants, including CVRP, TSP, and VRPTW. Experiments demonstrate consistent improvements over the baseline in both solution quality and convergence speed across all tested variants.
 
 ## Key Contributions
 
-- Proposed a GNN that guides $k$-opt local search in LKH3 by identifying promising edges in an incumbent solution of VRPs
-- Trained the edge selector exclusively on the symmetric CVRP and successfully generalized to asymmetric variants of CVRP, TSP, and VRPTW
-- Improved the LKH3 baseline across six routing variants, achieving lower mean primal integrals and smaller gaps to best-known solutions
+- Proposed a Graph Neural Network edge selector to guide k-opt local search in LKH3 for Vehicle Routing Problems.
+- Demonstrated symmetric-to-asymmetric generalization by training on symmetric CVRP and evaluating across symmetric and asymmetric variants of CVRP, TSP, and VRPTW.
+- Improved LKH3 baseline across six routing variants, achieving lower mean primal integral and smaller mean gap to best-known solutions.
+
+## Archivist Review
+
+No candidates qualified for permanent standalone vault notes under the strict relevance and reusability standards.
+
+### Rejected Candidates
+- [open_question] Real-World Transportation Scenarios Evaluation (`real-world-transportation-generalization`) - low_impact: This is a standard future work request for real-world evaluation which does not specify a concrete unresolved technical mechanism or bottleneck.
 
 ## Links
 

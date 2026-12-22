@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems"
-description: "Vehicle Routing Problems (VRPs) often require generalization across diverse constraint combinations where existing neural decoders falter due to entangling local and global signals. The authors propose SOLID (Slot-Oriented Learning with Instance Denoising), which decouples these representations using Slot Attention for global structure alongside a node pointer for local feasibility. Backed by an auxiliary denoising objective during training, SOLID achieves robust out-of-distribution performance across 16 VRP variants."
+description: "The authors propose SOLID, a neural combinatorial optimization framework for Vehicle Routing Problems that improves out-of-distribution generalization across unseen constraint combinations. SOLID achieves this by separating local feasibility signals from global structural signals using a dual-pointer decoder with capped score-level gating and Slot Attention. Additionally, an auxiliary denoising objective regularizes the slots during training and is dropped at inference, resulting in strong performance across 16 VRP variants."
 resource: "https://arxiv.org/abs/2612.22716"
 tags:
-  - "neural-routing-solver"
   - "combinatorial-optimization"
+  - "neural-routing-solver"
   - "vehicle-routing-problem"
-timestamp: "2026-12-20T10:32:14Z"
+timestamp: "2026-12-22T12:26:50Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,15 +32,15 @@ architectures:
   []
 concepts:
   - name: "solid"
-    description: "Slot-Oriented Learning with Instance Denoising separates local feasibility and global structural signals via a dual-pointer decoder with capped score-level gating and slot attention for vehicle routing problems."
+    description: "A slot-oriented neural routing framework that separates local feasibility and global structural signals to improve out-of-distribution generalization across VRP variants."
 datasets:
   []
 open_questions:
-  - name: "large-scale-asymptotic-scalability-vrp"
-    description: "Investigating how slot-based structural representations and denoising objectives scale asymptotically to substantially larger instance sizes beyond the tested ranges (such as n > 100 or 500+ customer instances) remains an open challenge for neural routing solvers."
+  - name: "large-scale-vrp-scalability"
+    description: "Investigate and establish scalable routing architectures and memory-efficient slot representation mechanisms for vehicle routing instances significantly larger than standard benchmarks (beyond n=100 or n=500 nodes), addressing asymptotic scalability and memory limits of slot-attention and dense backbones."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-20T10:32:14Z"
-created_at: "2026-12-20T10:32:14Z"
+processed_at: "2026-12-22T12:26:50Z"
+created_at: "2026-12-22T12:26:50Z"
 ---
 
 # SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems
@@ -51,38 +51,35 @@ created_at: "2026-12-20T10:32:14Z"
 
 ## Summary
 
-Vehicle Routing Problems (VRPs) often require generalization across diverse constraint combinations where existing neural decoders falter due to entangling local and global signals. The authors propose SOLID (Slot-Oriented Learning with Instance Denoising), which decouples these representations using Slot Attention for global structure alongside a node pointer for local feasibility. Backed by an auxiliary denoising objective during training, SOLID achieves robust out-of-distribution performance across 16 VRP variants.
+The authors propose SOLID, a neural combinatorial optimization framework for Vehicle Routing Problems that improves out-of-distribution generalization across unseen constraint combinations. SOLID achieves this by separating local feasibility signals from global structural signals using a dual-pointer decoder with capped score-level gating and Slot Attention. Additionally, an auxiliary denoising objective regularizes the slots during training and is dropped at inference, resulting in strong performance across 16 VRP variants.
 
 ## Key Contributions
 
-- Introduces SOLID, a slot-oriented learning framework with instance denoising for vehicle routing problems.
-- Implements a dual-pointer decoder with capped score-level gating to separate local feasibility signals from global structural signals.
-- Demonstrates superior out-of-distribution generalization across 16 VRP variants compared to strong baselines.
-
-## Limitations
-
-Evaluated primarily on standard VRP variants and constraint combinations without exploring extreme scale industrial datasets.
+- Introduces SOLID, a slot-oriented learning framework with instance denoising that separates local feasibility and global structural signals for neural routing models.
+- Applies a dual-pointer decoder with capped score-level gating and Slot Attention to compress node embeddings into routing-region representations.
+- Employs an auxiliary denoising objective during training that regularizes slots and is discarded at inference with zero additional cost.
+- Achieves consistent outperformance across 16 Vehicle Routing Problem variants, including unseen constraint combinations, compared to strong baselines.
 
 ## Open Questions & Future Work
 
-- [[large-scale-asymptotic-scalability-vrp]]
+- [[large-scale-vrp-scalability]]
 
 ## Key Concepts
 
-- [[solid]]: Slot-Oriented Learning with Instance Denoising separates local feasibility and global structural signals via a dual-pointer decoder with capped score-level gating and slot attention for vehicle routing problems.
+- [[solid]]: A slot-oriented neural routing framework that separates local feasibility and global structural signals to improve out-of-distribution generalization across VRP variants.
 
 ## Archivist Review
 
-Approved the overarching SOLID concept note as a novel architectural pattern for neural combinatorial optimization and routing. Retained the asymptotic scalability open question as a major bottleneck for neural solvers while rejecting the narrower fleet-limited variant question as too application-specific. No specific named datasets were provided in the analysis.
+Approved the central architecture concept SOLID (reusing the existing canonical slug 'solid') and the open question regarding large-scale VRP scalability. Rejected the fleet-limited VRP question as too narrow and low-impact.
 
 ### Approved Concepts
-- SOLID: Central framework of the paper proposing slot-oriented learning with instance denoising for generalizable vehicle routing.
+- SOLID (Slot-Oriented Learning with Instance Denoising): Proposes a novel dual-pointer decoder and slot attention mechanism with an auxiliary denoising objective to separate local feasibility and global structural signals for out-of-distribution generalization in VRPs.
 
 ### Approved Open Questions
-- Asymptotic Scalability in Routing: Evaluating asymptotic scalability is crucial for deploying neural vehicle routing solvers in large-scale real-world logistics where instances frequently exceed hundred-node benchmarks.
+- Large-Scale VRP Scalability and Memory Limits: Crucial for transitioning neural combinatorial optimization models from academic benchmarks to real-world large-scale logistics and delivery networks.
 
 ### Rejected Candidates
-- [open_question] Fleet-Limited VRP Generalization (`fleet-limited-heterogeneous-vrp-generalization`) - paper_local: Too paper-local and specific to particular routing problem constraints rather than a broad methodology bottleneck.
+- [open_question] Fleet-Limited VRP Generalization (`fleet-limited-vrp-generalization`) - low_impact: Too specific to a narrow subset of VRP constraints (fleet limits) rather than representing a broad, reusable algorithmic bottleneck.
 
 ## Links
 

@@ -3,7 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_9 notes. Highlights: Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t; Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac_
+_10 notes. Highlights: Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural ; Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t_
+
+### Week 2026-W52
+_1 notes. Highlights: Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural _
+
+- [2026-12-22](/discussions/daily/2026-12-22) — Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural 
 
 ### Week 2026-W51
 _4 notes. Highlights: Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t; Today's collection of papers highlights an accelerating trend in optimization and logistics: the deep integration of mac_
