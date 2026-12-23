@@ -4,14 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing"
-description: "This paper investigates neural combinatorial optimization in the fleet-constrained capacitated vehicle routing problem, where hard bounds on vehicle budgets make generalist neural constructors collapse with 50-100% violations. The authors propose a fleet-aware supervised construction approach paired with a GPU-parallel best-of-K sampling decoder that achieves 0% fleet violation at sub-second inference and matches state-of-the-art metaheuristics. A controlled analysis reveals that validation likelihood fails to track the true objective, demonstrating that the constrained regime is where specialized neural combinatorial optimization provides distinct operational value."
+description: "This paper studies neural combinatorial optimization for the fleet-constrained capacitated vehicle routing problem (CVRP), where standard generalist neural constructors fail due to strict vehicle budget constraints. The authors propose a fleet-aware supervised construction method paired with a GPU-parallel best-of-K sampling decoder, achieving zero fleet violations at sub-second inference while matching state-of-the-art metaheuristics on operational cost. A controlled analysis further demonstrates that validation likelihood often fails to track true operational objectives, underscoring the importance of decode- and budget-matched evaluations in constrained regimes."
 resource: "https://arxiv.org/abs/2612.20115"
 tags:
   - "vehicle-routing-problem"
-  - "combinatorial-optimization"
-  - "fleet-scheduling"
   - "machine-learning"
-timestamp: "2026-12-22T12:31:47Z"
+  - "routing-solver"
+timestamp: "2026-12-23T12:07:05Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -35,8 +34,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-22T12:31:47Z"
-created_at: "2026-12-22T12:31:47Z"
+processed_at: "2026-12-23T12:07:05Z"
+created_at: "2026-12-23T12:07:05Z"
 ---
 
 # From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing
@@ -47,20 +46,18 @@ created_at: "2026-12-22T12:31:47Z"
 
 ## Summary
 
-This paper investigates neural combinatorial optimization in the fleet-constrained capacitated vehicle routing problem, where hard bounds on vehicle budgets make generalist neural constructors collapse with 50-100% violations. The authors propose a fleet-aware supervised construction approach paired with a GPU-parallel best-of-K sampling decoder that achieves 0% fleet violation at sub-second inference and matches state-of-the-art metaheuristics. A controlled analysis reveals that validation likelihood fails to track the true objective, demonstrating that the constrained regime is where specialized neural combinatorial optimization provides distinct operational value.
+This paper studies neural combinatorial optimization for the fleet-constrained capacitated vehicle routing problem (CVRP), where standard generalist neural constructors fail due to strict vehicle budget constraints. The authors propose a fleet-aware supervised construction method paired with a GPU-parallel best-of-K sampling decoder, achieving zero fleet violations at sub-second inference while matching state-of-the-art metaheuristics on operational cost. A controlled analysis further demonstrates that validation likelihood often fails to track true operational objectives, underscoring the importance of decode- and budget-matched evaluations in constrained regimes.
 
 ## Key Contributions
 
-- Proposes fleet-aware supervised construction for fleet-constrained vehicle routing, overcoming the 50-100% failure rate of generalist neural constructors on tight-fleet instances.
-- Demonstrates that a GPU-parallel best-of-K sampling decoder paired with fleet-aware supervised construction attains 0% fleet violation at sub-second inference while matching state-of-the-art metaheuristics on operational cost.
-- Establishes through controlled analysis that decoder- and budget-matched evaluation is essential, as validation likelihood fails to track the true operational cost objective.
+- Demonstrates that generalist neural constructors collapse under tight fleet-constrained vehicle routing problems, violating vehicle budgets on 50-100% of tight instances.
+- Proposes a fleet-aware supervised construction approach combined with a GPU-parallel best-of-K sampling decoder that achieves 0% fleet violation at sub-second inference.
+- Shows that fleet-aware supervised construction matches state-of-the-art metaheuristics on operational costs under matched per-instance compute budgets.
+- Conducts a controlled analysis revealing that heatmap architecture choices and validation likelihood do not reliably track operational costs, highlighting the necessity of decode- and budget-matched evaluation.
 
-## Archivist Review
+## Limitations
 
-The paper analyzes fleet-constrained vehicle routing using supervised construction and GPU-parallel best-of-K sampling. No new concepts or well-bounded open questions met the rigorous scarcity and novelty standards of the vault.
-
-### Rejected Candidates
-- [open_question] Scaling and Amortizing Fleet-Constrained NCO (`scaling-and-amortizing-fleet-constrained-nco`) - other: The candidate open question combines multiple disparate future work directions (scaling, joint representation-decoder learning, amortization over vehicle counts, and native heatmap encoding) rather than focusing on a single, well-bounded research bottleneck.
+Limited to the fleet-constrained CVRP regime evaluated under controlled settings.
 
 ## Links
 

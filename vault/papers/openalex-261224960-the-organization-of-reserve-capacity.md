@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "The Organization of Reserve Capacity"
-description: "This paper studies a game-theoretic model of organizational reserve capacity and directed access relationships. The authors prove that strict Nash equilibria universally form a core-periphery structure, wherein core entities hold larger reserves while peripheral entities rely on network access. Furthermore, the analysis reveals counterintuitive comparative statics, such as higher ordinary returns increasing aggregate reserves while exposing individual organizations to greater shortage risks."
+description: "This paper studies a game-theoretic model where organizations jointly choose reserve capacity and directed access relationships. The authors demonstrate that every strict Nash equilibrium forms a core-periphery structure, with core entities holding higher reserves and peripheral entities relying on network access. They also analyze comparative statics, showing that higher activity returns can increase aggregate reserves despite heightened shortage exposure, and examine the implications for optimal reserve subsidies under endogenous link adjustment."
 resource: "https://arxiv.org/abs/2612.24960"
 tags:
   - "game-theory"
-  - "cost-sharing"
-timestamp: "2026-12-22T12:32:32Z"
+  - "network-analysis"
+timestamp: "2026-12-23T12:10:42Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,11 +29,10 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "simultaneous-shocks-dynamic-reserve-networks"
-    description: "Investigate how multiple symmetric or asymmetric organizations dynamically update their reserve capacities and directed access relationships when hit by simultaneous or correlated multi-organization demand shocks rather than isolated, single-organization shocks."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-22T12:32:32Z"
-created_at: "2026-12-22T12:32:32Z"
+processed_at: "2026-12-23T12:10:42Z"
+created_at: "2026-12-23T12:10:42Z"
 ---
 
 # The Organization of Reserve Capacity
@@ -44,29 +43,21 @@ created_at: "2026-12-22T12:32:32Z"
 
 ## Summary
 
-This paper studies a game-theoretic model of organizational reserve capacity and directed access relationships. The authors prove that strict Nash equilibria universally form a core-periphery structure, wherein core entities hold larger reserves while peripheral entities rely on network access. Furthermore, the analysis reveals counterintuitive comparative statics, such as higher ordinary returns increasing aggregate reserves while exposing individual organizations to greater shortage risks.
+This paper studies a game-theoretic model where organizations jointly choose reserve capacity and directed access relationships. The authors demonstrate that every strict Nash equilibrium forms a core-periphery structure, with core entities holding higher reserves and peripheral entities relying on network access. They also analyze comparative statics, showing that higher activity returns can increase aggregate reserves despite heightened shortage exposure, and examine the implications for optimal reserve subsidies under endogenous link adjustment.
 
 ## Key Contributions
 
-- Proposes a theoretical model of joint reserve capacity choice and directed access relationships among organizations.
-- Proves that every strict Nash equilibrium exhibits a core-periphery structure where core organizations hold more reserves and peripheral ones rely on access.
-- Demonstrates that higher returns to ordinary activity can increase aggregate reserves despite heightened shortage exposure in weighted-star equilibria.
-- Shows that optimal reserve subsidy policies differ when access relationships adjust compared to fixed link weights.
-
-## Limitations
-
-Abstract does not specify empirical limitations or computational constraints.
-
-## Open Questions & Future Work
-
-- [[simultaneous-shocks-dynamic-reserve-networks]]
+- Proposes a game-theoretic model of reserve capacity and directed access relationships among organizations.
+- Demonstrates that every strict Nash equilibrium exhibits a core-periphery structure where core organizations hold more reserves and peripheral ones rely on external access.
+- Shows that higher returns to ordinary activity can increase aggregate reserves while simultaneously increasing exposure to shortages in weighted-star equilibria.
+- Identifies how endogenously adjusting access relationships alters optimal reserve subsidy levels compared to fixed-weight benchmarks.
 
 ## Archivist Review
 
-Approved one relevant open question regarding simultaneous shocks in reserve networks, while rejecting all concepts and datasets as the paper is a theoretical game-theoretic study outside the core machine learning methodology scope.
+The paper presents an economic game-theoretic model of reserve capacity and network access. The open question regarding simultaneous shocks in reserve networks is highly specialized for economic/operations research network theory and falls outside core machine learning or generalized optimization bottlenecks. No concepts or datasets were approved as they do not meet the high threshold for permanent vault inclusion.
 
-### Approved Open Questions
-- Simultaneous Shocks in Reserve Networks: Real-world crises such as pandemics, natural disasters, or widespread supply chain failures frequently trigger simultaneous surge demands across multiple connected nodes, fundamentally altering congestion dynamics, optimal reserve allocation, and network resilience.
+### Rejected Candidates
+- [open_question] Simultaneous Demand Shocks in Networks (`simultaneous-shocks-network-reserves`) - low_impact: Too domain-specific to economic network theory and game-theoretic models of reserve capacity rather than core machine learning or optimization research.
 
 ## Links
 

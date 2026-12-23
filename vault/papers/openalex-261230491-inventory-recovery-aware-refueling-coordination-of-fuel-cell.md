@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors"
-description: "This paper investigates early-stage hydrogen corridor operations for fuel-cell heavy goods vehicles under capacity and inventory constraints. The authors formulate the operational problem as an event-driven multi-agent decision framework and propose Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO). Experimental results show that HIRM-HAPPO substantially outperforms standard HAPPO in reducing fleet completion time and queueing delays across various hydrogen-supply conditions."
+description: "This paper investigates refueling coordination for fuel-cell heavy goods vehicles in capacity-constrained hydrogen corridors using an event-driven multi-agent framework. The authors introduce Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO), which couples vehicle routing, driver regulations, finite station inventories, and queueing dynamics. Evaluations show that HIRM-HAPPO significantly reduces fleet completion and queueing times compared to standard multi-agent baselines without increasing refueling stops."
 resource: "https://arxiv.org/abs/2612.30491"
 tags:
   - "multi-agent-reinforcement-learning"
+  - "reinforcement-learning"
   - "routing-solver"
-  - "last-mile-delivery"
   - "decarbonization"
-timestamp: "2026-12-22T12:28:12Z"
+timestamp: "2026-12-23T12:03:47Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -33,14 +33,14 @@ architectures:
   []
 concepts:
   - name: "hirm-happo"
-    description: "A multi-agent reinforcement learning algorithm that coordinates heavy goods vehicle refueling by assigning credit based on projected station pressure changes."
+    description: "A multi-agent reinforcement learning algorithm that coordinates vehicle routing and refueling under finite station inventory and queuing constraints."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-22T12:28:12Z"
-created_at: "2026-12-22T12:28:12Z"
+processed_at: "2026-12-23T12:03:47Z"
+created_at: "2026-12-23T12:03:47Z"
 ---
 
 # Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors
@@ -51,28 +51,24 @@ created_at: "2026-12-22T12:28:12Z"
 
 ## Summary
 
-This paper investigates early-stage hydrogen corridor operations for fuel-cell heavy goods vehicles under capacity and inventory constraints. The authors formulate the operational problem as an event-driven multi-agent decision framework and propose Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO). Experimental results show that HIRM-HAPPO substantially outperforms standard HAPPO in reducing fleet completion time and queueing delays across various hydrogen-supply conditions.
+This paper investigates refueling coordination for fuel-cell heavy goods vehicles in capacity-constrained hydrogen corridors using an event-driven multi-agent framework. The authors introduce Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO), which couples vehicle routing, driver regulations, finite station inventories, and queueing dynamics. Evaluations show that HIRM-HAPPO significantly reduces fleet completion and queueing times compared to standard multi-agent baselines without increasing refueling stops.
 
 ## Key Contributions
 
-- Formulated early hydrogen corridor operation as an event-driven multi-agent decision problem coupling vehicle routing, driver hours, finite station inventory, replenishment, and queueing.
-- Proposed Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO) for inventory-aware multi-agent refueling coordination.
-- Demonstrated a 37.8% reduction in mean fleet completion time and a 69.5% reduction in P95 cumulative queueing time compared to standard HAPPO without increasing refueling stops.
-
-## Limitations
-
-Evaluated on specific simulated hydrogen-supply conditions and corridor capacities.
+- Formulates early hydrogen corridor operation as an event-driven multi-agent decision problem coupling vehicle routing, driver hours, finite station inventory, replenishment, capacity, and queueing.
+- Introduces Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO) to coordinate fleet routing and station pressure management.
+- Reduces mean fleet completion time by 37.8% and P95 cumulative queueing time by 69.5% relative to standard HAPPO without increasing hydrogen refueling stops.
 
 ## Key Concepts
 
-- [[hirm-happo]]: A multi-agent reinforcement learning algorithm that coordinates heavy goods vehicle refueling by assigning credit based on projected station pressure changes.
+- [[hirm-happo]]: A multi-agent reinforcement learning algorithm that coordinates vehicle routing and refueling under finite station inventory and queuing constraints.
 
 ## Archivist Review
 
-Approved the core algorithmic concept HIRM-HAPPO as a specialized multi-agent credit assignment method for resource-constrained refueling and routing. No other concepts or open questions met the rigorous thresholds for permanent vault inclusion.
+The concept HIRM-HAPPO is approved because it represents a specific multi-agent reinforcement learning algorithm designed for capacity-constrained resource allocation and routing with inventory dynamics, aligning with existing entries in the vault. No datasets or open questions were provided or qualified for permanent notes.
 
 ### Approved Concepts
-- Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO): It is the core methodological novelty of the paper, introducing marginal credit assignment based on station pressure changes for multi-agent refueling coordination.
+- Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO): Central multi-agent reinforcement learning algorithm introduced to coordinate refueling in capacity-constrained hydrogen corridors.
 
 ## Links
 

@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_10 notes. Highlights: Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural ; Today's curated collection of research presents a fascinating intersection of classical operations research (OR), game-t_
+_11 notes. Highlights: Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research ; Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural _
 
 ### Week 2026-W52
-_1 notes. Highlights: Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural _
+_2 notes. Highlights: Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research ; Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural _
 
+- [2026-12-23](/discussions/daily/2026-12-23) — Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research 
 - [2026-12-22](/discussions/daily/2026-12-22) — Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural 
 
 ### Week 2026-W51

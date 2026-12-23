@@ -4,16 +4,20 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "DROVER: Diffusion-Based Routing with Verbal Preferences"
-description: "DROVER is a discrete diffusion-based solver for vehicle routing problems that conditions solution generation on natural-language verbal preferences. By formalizing Preference-Conditioned Combinatorial Optimization (PCond-CO) and introducing combinatorial reference guidance (CRG), DROVER efficiently generates preference-feasible solutions without evaluating satisfaction checks during construction. Experiments on TSP and CVRP demonstrate high success rates, strong zero-shot generalization to unseen conditions, and significant speedups over LLM baselines."
+description: "DROVER is a discrete diffusion-based routing solver that addresses Preference-Conditioned Combinatorial Optimization (PCond-CO) by generating solutions guided by natural-language verbal preferences. It utilizes combinatorial reference guidance (CRG) with joint graph-text encoders and reusable decoder representations to achieve high preference-satisfaction rates on TSP and CVRP while maintaining high inference speeds and strong out-of-distribution generalization."
 resource: "https://arxiv.org/abs/2612.18348"
 tags:
-  - "combinatorial-optimization"
   - "routing-solver"
   - "discrete-diffusion"
-timestamp: "2026-12-22T12:27:43Z"
+  - "machine-learning"
+timestamp: "2026-12-23T12:02:36Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
+  - literal: "Jesse van Remmerden"
+  - literal: "Yaoxin Wu"
+  - literal: "Yingqian Zhang"
+  - literal: "Zaharah Allah Bukhsh"
   - literal: "Jesse van Remmerden"
   - literal: "Yaoxin Wu"
   - literal: "Yingqian Zhang"
@@ -29,55 +33,50 @@ architectures:
   []
 concepts:
   - name: "preference-conditioned-combinatorial-optimization"
-    description: "A problem setting in combinatorial optimization where natural-language preferences dictate which structurally feasible solutions are acceptable."
+    description: "A problem formulation for combinatorial optimization where natural-language preferences dictate acceptable structurally feasible solutions."
   - name: "combinatorial-reference-guidance"
-    description: "A guidance technique for discrete diffusion models that uses reference predictions from preference-free instances to guide routing solutions."
+    description: "A guidance mechanism for discrete diffusion routing solvers that incorporates verbal preferences using reference-free predictions."
 datasets:
   []
 open_questions:
-  - name: "global-coordination-counting-constraints-in-diffusion-co"
-    description: "The authors note that route-level conditions in the Capacitated Vehicle Routing Problem (CVRP)—such as maximal routes and same-route constraints—as well as exact counting constraints exhibit performance degradation at larger instance scales because exact counting and global route coordination require global structural coordination across decisions."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-22T12:27:43Z"
-created_at: "2026-12-22T12:27:43Z"
+processed_at: "2026-12-23T12:02:36Z"
+created_at: "2026-12-23T12:02:36Z"
 ---
 
 # DROVER: Diffusion-Based Routing with Verbal Preferences
 
-**Authors**: Jesse van Remmerden, Yaoxin Wu, Yingqian Zhang, Zaharah Allah Bukhsh
+**Authors**: Jesse van Remmerden, Yaoxin Wu, Yingqian Zhang, Zaharah Allah Bukhsh, Jesse van Remmerden, Yaoxin Wu, Yingqian Zhang, Zaharah Allah Bukhsh
 **Date**: 2026-12-11
 **Paper ID**: [openalex:2612.18348](https://arxiv.org/abs/2612.18348)
 
 ## Summary
 
-DROVER is a discrete diffusion-based solver for vehicle routing problems that conditions solution generation on natural-language verbal preferences. By formalizing Preference-Conditioned Combinatorial Optimization (PCond-CO) and introducing combinatorial reference guidance (CRG), DROVER efficiently generates preference-feasible solutions without evaluating satisfaction checks during construction. Experiments on TSP and CVRP demonstrate high success rates, strong zero-shot generalization to unseen conditions, and significant speedups over LLM baselines.
+DROVER is a discrete diffusion-based routing solver that addresses Preference-Conditioned Combinatorial Optimization (PCond-CO) by generating solutions guided by natural-language verbal preferences. It utilizes combinatorial reference guidance (CRG) with joint graph-text encoders and reusable decoder representations to achieve high preference-satisfaction rates on TSP and CVRP while maintaining high inference speeds and strong out-of-distribution generalization.
 
 ## Key Contributions
 
-- Formalizes Preference-Conditioned Combinatorial Optimization (PCond-CO) for integrating natural-language constraints into routing problems.
-- Introduces DROVER, a discrete diffusion solver employing combinatorial reference guidance (CRG) to generate preference-feasible solutions without runtime constraint checking.
-- Achieves preference-feasible solutions in 98-100% of TSP cases and 80-96% of CVRP cases across diverse condition types.
-- Demonstrates robust zero-shot generalization to unseen TSP condition types, outperforming diffusion and LLM baselines.
-
-## Open Questions & Future Work
-
-- [[global-coordination-counting-constraints-in-diffusion-co]]
+- Formalized Preference-Conditioned Combinatorial Optimization (PCond-CO) to handle natural-language instance-specific preferences in routing problems.
+- Introduced DROVER, a discrete diffusion solver employing combinatorial reference guidance (CRG) to generate preference-satisfying routes without online satisfaction checks.
+- Achieved preference-feasible solution rates of 98-100% on TSP and 80-96% on CVRP across various condition types, outperforming diffusion and LLM baselines.
+- Demonstrated strong generalization to unseen condition types, achieving 87-90% success rates on four unseen TSP condition types compared to 0% for diffusion baselines.
 
 ## Key Concepts
 
-- [[preference-conditioned-combinatorial-optimization]]: A problem setting in combinatorial optimization where natural-language preferences dictate which structurally feasible solutions are acceptable.
-- [[combinatorial-reference-guidance]]: A guidance technique for discrete diffusion models that uses reference predictions from preference-free instances to guide routing solutions.
+- [[preference-conditioned-combinatorial-optimization]]: A problem formulation for combinatorial optimization where natural-language preferences dictate acceptable structurally feasible solutions.
+- [[combinatorial-reference-guidance]]: A guidance mechanism for discrete diffusion routing solvers that incorporates verbal preferences using reference-free predictions.
 
 ## Archivist Review
 
-Approved the two core conceptual contributions (Preference-Conditioned Combinatorial Optimization and Combinatorial Reference Guidance) as well as the open question concerning global route coordination and counting constraints, matching strict vault scarcity and novelty standards.
+Approved the two core concepts from the paper since both are already present as exact vault matches or clean canonical entries. Rejected the open question as it heavily overlaps with existing scaling and guidance challenges in combinatorial diffusion models.
 
 ### Approved Concepts
-- Preference-Conditioned Combinatorial Optimization: Formalizes the novel problem setting of integrating natural language preferences with combinatorial optimization constraints.
-- Combinatorial Reference Guidance: Introduces a novel guidance mechanism for discrete diffusion models conditioned on verbal preferences without explicit constraint checking during generation.
+- Preference-Conditioned Combinatorial Optimization: Formalizes the problem class of solving combinatorial optimization problems under natural-language verbal preferences.
+- Combinatorial Reference Guidance: Introduces a novel guidance mechanism for discrete diffusion models using reference distributions to incorporate verbal preferences efficiently.
 
-### Approved Open Questions
-- Global Coordination and Counting Constraints: Addressing global route coordination and counting constraints is crucial for scaling neural combinatorial optimization and diffusion-based solvers to complex, real-world operational planning tasks.
+### Rejected Candidates
+- [open_question] Global Coordination and Exact Counting (`global-coordination-exact-counting-diffusion-cvrp`) - duplicate_existing: Subsumed by broader scaling and guidance bottlenecks for discrete diffusion and routing models already tracked in the vault.
 
 ## Links
 
