@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "What Should a Column Remember? An Anatomy of the ng-Route Relaxation"
-description: "This paper investigates the theoretical foundations of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model and theory to explain why cycles weaken bounds. Guided by this analysis, the author constructs resource- and MST-based ng-sets and introduces counting-based relaxations that reduce memory states from exponential to linear for interchangeable elements. Experiments across vehicle routing and machine scheduling validate the proposed theory and designs."
+description: "This paper investigates the theoretical foundations of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model for sequencing elements to characterize cycle weakness. By employing resource feasibility, minimum spanning trees, and a novel counting-based relaxation for interchangeable elements, the work achieves exponential-to-linear memory reductions while strengthening LP bounds. Experiments across vehicle routing and machine scheduling demonstrate the efficacy of these theoretical insights."
 resource: "https://arxiv.org/abs/2612.19839"
 tags:
   - "combinatorial-optimization"
+  - "vehicle-routing-problem"
   - "routing-solver"
-timestamp: "2026-12-23T12:00:05Z"
+timestamp: "2026-12-24T12:03:56Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -25,16 +26,15 @@ architectures:
   []
 concepts:
   - name: "ng-route-relaxation"
-    description: "A relaxation technique for vehicle routing and sequencing problems that permits certain cycles while maintaining tight linear programming bounds."
-  - name: "counting-based-relaxations"
-    description: "A relaxation approach that counts visits instead of tracking subsets to achieve elementary bounds with linear memory states."
+    description: "A relaxation technique for vehicle routing and combinatorial optimization that permits certain cycles to maintain tractability while bounding elementary paths."
 datasets:
   []
 open_questions:
-  []
+  - name: "ng-relaxation-nonhereditary-models"
+    description: "Investigate and extend the anatomy of the ng-route relaxation beyond hereditary sequencing models to nonhereditary constraints, such as pickup-and-delivery pairing or complex precedence constraints, while integrating dynamic memory structure refinements alongside subset-row inequalities."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-23T12:00:05Z"
-created_at: "2026-12-23T12:00:05Z"
+processed_at: "2026-12-24T12:03:56Z"
+created_at: "2026-12-24T12:03:56Z"
 ---
 
 # What Should a Column Remember? An Anatomy of the ng-Route Relaxation
@@ -45,31 +45,32 @@ created_at: "2026-12-23T12:00:05Z"
 
 ## Summary
 
-This paper investigates the theoretical foundations of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model and theory to explain why cycles weaken bounds. Guided by this analysis, the author constructs resource- and MST-based ng-sets and introduces counting-based relaxations that reduce memory states from exponential to linear for interchangeable elements. Experiments across vehicle routing and machine scheduling validate the proposed theory and designs.
+This paper investigates the theoretical foundations of the ng-route relaxation in branch-price-and-cut algorithms, introducing a hereditary model for sequencing elements to characterize cycle weakness. By employing resource feasibility, minimum spanning trees, and a novel counting-based relaxation for interchangeable elements, the work achieves exponential-to-linear memory reductions while strengthening LP bounds. Experiments across vehicle routing and machine scheduling demonstrate the efficacy of these theoretical insights.
 
 ## Key Contributions
 
-- Introduced a hereditary model for sequencing elements and a theory characterizing when cycles weaken the LP bound in ng-route relaxations.
-- Constructed ng-sets using resource feasibility and minimum spanning trees with proved bound guarantees and optimized fixed-size hub selection.
-- Developed counting-based relaxations that recover the elementary bound while reducing memory states from exponential to linear in group size for interchangeable elements.
-- Validated the theoretical findings and new designs through experiments on vehicle routing and machine scheduling problems.
+- Introduces a hereditary model for sequencing elements to characterize when cycles weaken the bound of the ng-route relaxation.
+- Constructs novel ng-sets using resource feasibility and minimum spanning trees with proven bound guarantees and optimized fixed-size hub selection.
+- Develops a counting-based relaxation replacing subset tracking for interchangeable elements, reducing memory states from exponential to linear in group size.
+- Validates the theory and designs through experiments on vehicle routing and machine scheduling problems.
 
-## Limitations
+## Open Questions & Future Work
 
-Limitations are not explicitly detailed in the abstract, focusing instead on theoretical characterizations and empirical validation across routing and scheduling domains.
+- [[ng-relaxation-nonhereditary-models]]
 
 ## Key Concepts
 
-- [[ng-route-relaxation]]: A relaxation technique for vehicle routing and sequencing problems that permits certain cycles while maintaining tight linear programming bounds.
-- [[counting-based-relaxations]]: A relaxation approach that counts visits instead of tracking subsets to achieve elementary bounds with linear memory states.
+- [[ng-route-relaxation]]: A relaxation technique for vehicle routing and combinatorial optimization that permits certain cycles to maintain tractability while bounding elementary paths.
 
 ## Archivist Review
 
-Approved two core conceptual contributions regarding ng-route relaxation and counting-based relaxations as they represent reusable methodological primitives in combinatorial optimization and branch-price-and-cut algorithms. No open questions or datasets met the strict novelty and standalone standards.
+Approved the core concept of the ng-route relaxation and the associated open question on extending it to nonhereditary models, as both are theoretically significant and reusable across routing and combinatorial optimization research.
 
 ### Approved Concepts
-- ng-route relaxation: It forms the central methodological focus of the paper, analyzing its theoretical properties, failure modes, and improvements.
-- counting-based relaxations: A novel methodological alternative proposed to replace subset tracking for interchangeable elements.
+- ng-route relaxation: The paper provides a foundational hereditary model and theory characterizing when cycles weaken the bound for the ng-route relaxation, explaining why distance-based ng-sets work and proposing new resource-feasibility and counting-based designs.
+
+### Approved Open Questions
+- Extending ng-Relaxation to Nonhereditary Models: Understanding the theoretical boundaries of state-space relaxations and extending them beyond hereditary models is crucial for scaling column generation algorithms to more complex industrial routing and scheduling problems.
 
 ## Links
 

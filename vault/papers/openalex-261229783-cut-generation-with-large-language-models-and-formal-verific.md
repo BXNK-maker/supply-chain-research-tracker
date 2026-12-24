@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Cut Generation with Large Language Models and Formal Verification"
-description: "This paper introduces the Neuro-Symbolic Cut Generation (NSCG) framework, which automates the creation of cutting planes and separation algorithms for mixed integer programming solvers. Large language models propose cut families and separation routines, while Lean 4 formally verifies their validity to ensure no invalid cuts reach the solver. Evaluated on the capacitated vehicle routing problem and the maximum edge-disjoint paths problem, NSCG produces certified cuts that improve Gurobi's solving efficiency and yield cut families competitive with established human-designed separators."
+description: "The paper introduces the Neuro-Symbolic Cut Generation (NSCG) framework, which automates the discovery of cutting planes and separation algorithms for mixed integer programming solvers. By leveraging large language models to propose cut families and Lean 4 to formally verify their mathematical validity and separation properties, NSCG ensures that only certified cuts reach the solver. Evaluated on the capacitated vehicle routing problem and the maximum edge-disjoint paths problem, the framework improves solver efficiency and matches well-established separators after refinement."
 resource: "https://arxiv.org/abs/2612.29783"
 tags:
   - "machine-learning"
-  - "combinatorial-optimization"
   - "routing-solver"
-timestamp: "2026-12-23T12:11:34Z"
+  - "combinatorial-optimization"
+timestamp: "2026-12-24T12:10:48Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,15 +30,14 @@ architectures:
   []
 concepts:
   - name: "neuro-symbolic-cut-generation"
-    description: "A framework that combines large language models to propose cutting planes and separation algorithms with formal verification via Lean 4 to ensure mathematical validity before solver integration."
+    description: "A neuro-symbolic framework that uses large language models to propose cutting planes and separation algorithms, verified formally via Lean 4 before integration into mixed integer programming solvers."
 datasets:
   []
 open_questions:
-  - name: "certifying-cut-strength-and-separation-quality"
-    description: "Extend the formal proof obligations beyond validity and violation to explicitly cover cut strength and separation quality. This involves proving that generated cut families contain known strong families (such as rounded capacity cuts) or define facets of the integer hull, as well as proving that separators reliably find violated members whenever they exist within specific subsets of the family."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-23T12:11:34Z"
-created_at: "2026-12-23T12:11:34Z"
+processed_at: "2026-12-24T12:10:48Z"
+created_at: "2026-12-24T12:10:48Z"
 ---
 
 # Cut Generation with Large Language Models and Formal Verification
@@ -49,31 +48,24 @@ created_at: "2026-12-23T12:11:34Z"
 
 ## Summary
 
-This paper introduces the Neuro-Symbolic Cut Generation (NSCG) framework, which automates the creation of cutting planes and separation algorithms for mixed integer programming solvers. Large language models propose cut families and separation routines, while Lean 4 formally verifies their validity to ensure no invalid cuts reach the solver. Evaluated on the capacitated vehicle routing problem and the maximum edge-disjoint paths problem, NSCG produces certified cuts that improve Gurobi's solving efficiency and yield cut families competitive with established human-designed separators.
+The paper introduces the Neuro-Symbolic Cut Generation (NSCG) framework, which automates the discovery of cutting planes and separation algorithms for mixed integer programming solvers. By leveraging large language models to propose cut families and Lean 4 to formally verify their mathematical validity and separation properties, NSCG ensures that only certified cuts reach the solver. Evaluated on the capacitated vehicle routing problem and the maximum edge-disjoint paths problem, the framework improves solver efficiency and matches well-established separators after refinement.
 
 ## Key Contributions
 
-- Introduced the Neuro-Symbolic Cut Generation (NSCG) framework, using Large Language Models to propose cutting planes and separation algorithms, and Lean 4 for formal verification of their validity.
-- Applied NSCG to the capacitated vehicle routing problem (CVRP) and the maximum edge-disjoint paths problem, demonstrating that generated certified cuts help Gurobi solve problems more efficiently than the default solver.
-- Showed that with solver feedback refinement, NSCG generates a cut family competitive with well-established human-designed separators for the CVRP.
-
-## Open Questions & Future Work
-
-- [[certifying-cut-strength-and-separation-quality]]
+- Introduces the Neuro-Symbolic Cut Generation (NSCG) framework, combining large language models for cut family and separator proposal with Lean 4 for formal verification of validity.
+- Demonstrates that automatically generated and certified cuts can be integrated into Gurobi to solve the capacitated vehicle routing problem and the maximum edge-disjoint paths problem more efficiently than default solvers.
+- Shows that solver feedback refinement enables NSCG to produce cut families competitive with well-established separators for the capacitated vehicle routing problem.
 
 ## Key Concepts
 
-- [[neuro-symbolic-cut-generation]]: A framework that combines large language models to propose cutting planes and separation algorithms with formal verification via Lean 4 to ensure mathematical validity before solver integration.
+- [[neuro-symbolic-cut-generation]]: A neuro-symbolic framework that uses large language models to propose cutting planes and separation algorithms, verified formally via Lean 4 before integration into mixed integer programming solvers.
 
 ## Archivist Review
 
-Approved the primary neuro-symbolic cut generation concept and its corresponding open question on formal certification of cut strength. Both items are distinct, reusable, and fit the strict standards of the vault.
+Applied strict selectivity standards: Neuro-Symbolic Cut Generation is approved as it is already present in the vault as an existing concept, while the open question was rejected as a paper-local future work extension regarding specific proof obligations rather than a major foundational open bottleneck.
 
 ### Approved Concepts
-- Neuro-Symbolic Cut Generation: Introduces a novel neuro-symbolic approach combining large language models for cut proposal and Lean 4 for formal verification in integer programming.
-
-### Approved Open Questions
-- Certifying Cut Strength and Separation Quality: Ensures that neuro-symbolic cut generation does not just produce valid inequalities, but guarantees deep mathematical strength and effective separation performance, bridging the gap between heuristic discovery and theoretical facet characterization.
+- Neuro-Symbolic Cut Generation: Introduces an automated framework combining large language models for cut proposal with formal verification via Lean 4 for cutting plane generation in mixed integer programming.
 
 ## Links
 

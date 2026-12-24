@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people"
-description: "This paper introduces a causal framework for medical-demand forecasting and inventory optimization in camps for forcibly displaced people, where orders must be placed over a year in advance amidst high stochasticity in population dynamics and morbidity. The authors formulate policy optimization under quantile constraints to bound the number of untreated cases, developing a gradient-based method to handle a large number of potential morbidities. Through simulations across multiple conflict-displacement scenarios, the proposed quantile-based constraint framework outperforms current UNHCR protocols by providing robust uncertainty control."
+description: "This paper proposes a causal framework and gradient-based optimization methodology for medical supply procurement in camps for forcibly displaced people, where orders must be placed months in advance amidst stochastic displacement and morbidity drivers. The authors formulate the procurement task as minimizing ordered supplies subject to quantile constraints on untreated cases under delayed shift interventions. Evaluated via simulations across 100 morbidities and four conflict scenarios, the approach demonstrates superior uncertainty control compared to existing UNHCR protocols."
 resource: "https://arxiv.org/abs/2612.22889"
 tags:
   - "demand-forecasting"
   - "stochastic-demands"
-  - "time-series"
-timestamp: "2026-12-23T12:11:48Z"
+timestamp: "2026-12-24T12:10:53Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +31,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-23T12:11:48Z"
-created_at: "2026-12-23T12:11:48Z"
+processed_at: "2026-12-24T12:10:53Z"
+created_at: "2026-12-24T12:10:53Z"
 ---
 
 # Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people
@@ -44,21 +43,25 @@ created_at: "2026-12-23T12:11:48Z"
 
 ## Summary
 
-This paper introduces a causal framework for medical-demand forecasting and inventory optimization in camps for forcibly displaced people, where orders must be placed over a year in advance amidst high stochasticity in population dynamics and morbidity. The authors formulate policy optimization under quantile constraints to bound the number of untreated cases, developing a gradient-based method to handle a large number of potential morbidities. Through simulations across multiple conflict-displacement scenarios, the proposed quantile-based constraint framework outperforms current UNHCR protocols by providing robust uncertainty control.
+This paper proposes a causal framework and gradient-based optimization methodology for medical supply procurement in camps for forcibly displaced people, where orders must be placed months in advance amidst stochastic displacement and morbidity drivers. The authors formulate the procurement task as minimizing ordered supplies subject to quantile constraints on untreated cases under delayed shift interventions. Evaluated via simulations across 100 morbidities and four conflict scenarios, the approach demonstrates superior uncertainty control compared to existing UNHCR protocols.
 
 ## Key Contributions
 
-- Provides a causal framework combining displacement and morbidity drivers with camp medical operations to address medical-demand forecasting and optimization.
-- Derives identification of forecasted quantiles of potential untreated cases within a Markov setting.
-- Formulates medical supply optimization as minimizing ordered supplies subject to a quantile constraint on potential untreated cases under shift interventions.
-- Develops a gradient-based methodology to scale optimization to handle large numbers of potential morbidities.
+- Developed a causal framework combining displacement, morbidity, and camp operational models to address medical demand forecasting and optimization under stochastic conflict and climate drivers.
+- Formulated medical supply optimization as minimizing ordered supplies subject to a zero-quantile constraint on potential untreated cases under delayed-delivery interventions.
+- Introduced a gradient-based methodology to scale optimization to handle large numbers of potential morbidities under delayed-delivery shift interventions.
+- Demonstrated through simulation across 100 morbidities and four conflict-displacement scenarios that quantile-based constraints improve uncertainty control compared to current UNHCR protocols.
+
+## Limitations
+
+Evaluated on simulated scenarios; real-world deployment challenges regarding coarse population-level monthly data collection remain.
 
 ## Archivist Review
 
-Applied strict curation standards, rejecting the domain-specific open question because it focuses on niche humanitarian logistics extensions (such as medication expiry and storage constraints) rather than generalizable machine learning research bottlenecks.
+The paper addresses medical supply procurement for displaced people using causal framework and quantile constraints. The proposed open question is highly domain-specific to humanitarian logistics and does not represent a broadly reusable ML research bottleneck, so it was rejected to maintain vault standards.
 
 ### Rejected Candidates
-- [open_question] Extending Supply Optimization Logistical Constraints (`extending-supply-optimization-logistical-constraints`) - low_impact: The proposed open question focuses on domain-specific extensions such as medication expiration dates and storage constraints for humanitarian logistics rather than a broad, reusable machine learning or methodological research bottleneck.
+- [open_question] Operational Constraints in Medical Procurement (`operational-constraints-medical-procurement`) - low_impact: The question focuses heavily on domain-specific logistical details of refugee camp medical supply chains rather than a broadly reusable machine learning or algorithmic research bottleneck.
 
 ## Links
 

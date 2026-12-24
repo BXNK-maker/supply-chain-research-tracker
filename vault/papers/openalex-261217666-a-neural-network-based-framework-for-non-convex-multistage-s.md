@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization"
-description: "The paper introduces Multistage Stochastic Neural Networks Programming (MSNNP), a framework combining neural networks with mathematical programming to solve large-scale and non-convex multistage stochastic optimization problems. By approximating cost-to-go functions offline with stage-specific neural networks and embedding them into stagewise subproblems, MSNNP overcomes the exponential growth of extensive forms and the convexity requirements of stochastic dual dynamic programming. Theoretical analysis establishes an error-propagation bound tied to downstream Bellman residuals, leading to a progressive fine-tuning strategy that curbs error accumulation. Experiments across resource allocation, inventory management, and hydrothermal generation confirm that MSNNP handles complex non-convex instances with up to 36 stages efficiently while remaining competitive on convex baselines."
+description: "This paper introduces Multistage Stochastic Neural Networks Programming (MSNNP), a learning-based optimization framework designed to tackle large-scale and non-convex multistage stochastic optimization (MSSO) problems. Following approximate dynamic programming, MSNNP trains stage-specific neural networks to approximate cost-to-go functions offline, embedding them as constraints in stagewise subproblems. The authors establish an error-propagation bound showing approximation errors are bounded by downstream Bellman residuals and propose a progressive stagewise fine-tuning procedure. Experiments across resource allocation, inventory management, and hydrothermal generation demonstrate that MSNNP successfully handles large non-convex instances with up to 36 stages in under 500 seconds."
 resource: "https://arxiv.org/abs/2612.17666"
 tags:
   - "stochastic-demands"
-  - "reinforcement-learning"
-timestamp: "2026-12-23T12:06:47Z"
+  - "time-series"
+  - "control-theory"
+timestamp: "2026-12-24T12:08:05Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,14 +31,14 @@ architectures:
   []
 concepts:
   - name: "msnnp"
-    description: "A learning-based optimization framework that trains stage-specific neural networks to approximate cost-to-go functions in multistage stochastic optimization problems."
+    description: "A learning-based optimization framework that combines neural networks with mathematical programming to solve non-convex multistage stochastic optimization problems by approximating cost-to-go functions."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-23T12:06:47Z"
-created_at: "2026-12-23T12:06:47Z"
+processed_at: "2026-12-24T12:08:05Z"
+created_at: "2026-12-24T12:08:05Z"
 ---
 
 # A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization
@@ -48,29 +49,28 @@ created_at: "2026-12-23T12:06:47Z"
 
 ## Summary
 
-The paper introduces Multistage Stochastic Neural Networks Programming (MSNNP), a framework combining neural networks with mathematical programming to solve large-scale and non-convex multistage stochastic optimization problems. By approximating cost-to-go functions offline with stage-specific neural networks and embedding them into stagewise subproblems, MSNNP overcomes the exponential growth of extensive forms and the convexity requirements of stochastic dual dynamic programming. Theoretical analysis establishes an error-propagation bound tied to downstream Bellman residuals, leading to a progressive fine-tuning strategy that curbs error accumulation. Experiments across resource allocation, inventory management, and hydrothermal generation confirm that MSNNP handles complex non-convex instances with up to 36 stages efficiently while remaining competitive on convex baselines.
+This paper introduces Multistage Stochastic Neural Networks Programming (MSNNP), a learning-based optimization framework designed to tackle large-scale and non-convex multistage stochastic optimization (MSSO) problems. Following approximate dynamic programming, MSNNP trains stage-specific neural networks to approximate cost-to-go functions offline, embedding them as constraints in stagewise subproblems. The authors establish an error-propagation bound showing approximation errors are bounded by downstream Bellman residuals and propose a progressive stagewise fine-tuning procedure. Experiments across resource allocation, inventory management, and hydrothermal generation demonstrate that MSNNP successfully handles large non-convex instances with up to 36 stages in under 500 seconds.
 
 ## Key Contributions
 
-- Proposes Multistage Stochastic Neural Networks Programming (MSNNP), combining neural networks with mathematical programming to approximate cost-to-go functions for multistage stochastic optimization.
-- Establishes an error-propagation bound showing that stagewise approximation error is bounded by downstream Bellman residuals, motivating a progressive fine-tuning procedure.
-- Demonstrates on convex instances that MSNNP achieves objective values within 0.14% of extensive form and SDDP benchmarks with tractable solution times.
-- Solves large-scale non-convex instances with up to 36 stages in under 500 seconds where standard SDDP and extensive form methods fail.
+- Proposes Multistage Stochastic Neural Networks Programming (MSNNP), a framework combining neural networks with mathematical programming to solve non-convex multistage stochastic optimization problems.
+- Establishes an error-propagation bound demonstrating that the approximation error at each stage is bounded by downstream stagewise Bellman residuals, motivating a progressive stagewise fine-tuning procedure.
+- Demonstrates on resource allocation, inventory management, and hydrothermal generation that MSNNP matches convex benchmarks within 0.14% and handles large non-convex instances up to 36 stages in under 500 seconds where traditional methods fail.
 
 ## Limitations
 
-Future work could explore tighter theoretical error bounds and extensions to broader classes of infinite-horizon or decentralized sequential decision problems.
+Future work may explore tighter error bounds, broader problem classes, and improved scalability for even higher-dimensional state spaces.
 
 ## Key Concepts
 
-- [[msnnp]]: A learning-based optimization framework that trains stage-specific neural networks to approximate cost-to-go functions in multistage stochastic optimization problems.
+- [[msnnp]]: A learning-based optimization framework that combines neural networks with mathematical programming to solve non-convex multistage stochastic optimization problems by approximating cost-to-go functions.
 
 ## Archivist Review
 
-Approved the central framework concept (msnnp), which already exists in the vault. No new open questions or datasets met the strict novelty and scarcity standards.
+Approved the core methodology concept 'msnnp' (Multistage Stochastic Neural Networks Programming), which already exists in the vault. No datasets or open questions met the strict standalone thresholds for permanent vault entries.
 
 ### Approved Concepts
-- Multistage Stochastic Neural Networks Programming: Central methodological contribution of the paper, enabling scalable non-convex multistage stochastic optimization.
+- Multistage Stochastic Neural Networks Programming: It is the core methodological contribution of the paper, serving as a neural network-based framework for solving non-convex multistage stochastic optimization problems.
 
 ## Links
 

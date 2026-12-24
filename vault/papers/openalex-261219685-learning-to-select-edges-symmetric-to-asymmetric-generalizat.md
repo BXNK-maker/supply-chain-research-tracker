@@ -3,13 +3,14 @@
 type: "paper"
 
 # OKF Recommended Core Fields
-title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search"
-description: "This paper proposes a Graph Neural Network to guide k-opt local search in LKH3 for Vehicle Routing Problems by predicting which incumbent edges are preserved in high-quality reference solutions. By combining preferential removal of non-preserved edges with a stochastic release rule, the method achieves symmetric-to-asymmetric generalization, improving solution quality and primal integral across six routing variants when trained solely on symmetric CVRP."
+title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search"
+description: "This paper introduces a Graph Neural Network (GNN) that guides $k$-opt local search in the LKH3 solver by predicting whether incumbent edges in vehicle routing problems appear in high-quality reference solutions. By training on symmetric Capacitated Vehicle Routing Problems (CVRP), the model generalizes effectively in a zero-shot manner to asymmetric variants, Traveling Salesman Problems (TSP), and Vehicle Routing Problems with Time Windows (VRPTW). Guided by a stochastic release rule, the learned edge selection mechanism consistently improves baseline performance across six routing variants in terms of primal integral and solution quality."
 resource: "https://arxiv.org/abs/2612.19685"
 tags:
-  - "vehicle-routing-problem"
   - "routing-solver"
-timestamp: "2026-12-23T12:03:39Z"
+  - "vehicle-routing-problem"
+  - "machine-learning"
+timestamp: "2026-12-24T12:07:15Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -26,17 +27,17 @@ architectures:
   []
 concepts:
   - name: "learning-to-select-edges"
-    description: "A Graph Neural Network that guides k-opt local search by predicting whether incumbent edges appear in a high-quality reference solution."
+    description: "A GNN-based edge selection mechanism that guides k-opt local search by predicting which incumbent edges appear in high-quality reference solutions."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-23T12:03:39Z"
-created_at: "2026-12-23T12:03:39Z"
+processed_at: "2026-12-24T12:07:15Z"
+created_at: "2026-12-24T12:07:15Z"
 ---
 
-# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search
+# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search
 
 **Authors**: Bachtiar Herdianto, Christine Solnon
 **Date**: 2026-12-12
@@ -44,27 +45,29 @@ created_at: "2026-12-23T12:03:39Z"
 
 ## Summary
 
-This paper proposes a Graph Neural Network to guide k-opt local search in LKH3 for Vehicle Routing Problems by predicting which incumbent edges are preserved in high-quality reference solutions. By combining preferential removal of non-preserved edges with a stochastic release rule, the method achieves symmetric-to-asymmetric generalization, improving solution quality and primal integral across six routing variants when trained solely on symmetric CVRP.
+This paper introduces a Graph Neural Network (GNN) that guides $k$-opt local search in the LKH3 solver by predicting whether incumbent edges in vehicle routing problems appear in high-quality reference solutions. By training on symmetric Capacitated Vehicle Routing Problems (CVRP), the model generalizes effectively in a zero-shot manner to asymmetric variants, Traveling Salesman Problems (TSP), and Vehicle Routing Problems with Time Windows (VRPTW). Guided by a stochastic release rule, the learned edge selection mechanism consistently improves baseline performance across six routing variants in terms of primal integral and solution quality.
 
 ## Key Contributions
 
-- Proposed a Graph Neural Network to guide k-opt local search in LKH3 by predicting which incumbent edges are preserved in high-quality reference solutions.
-- Introduced a stochastic release rule allowing preserved edges to be removed selectively to balance search exploration and exploitation.
-- Demonstrated robust symmetric-to-asymmetric generalization by training on symmetric CVRP and evaluating across symmetric and asymmetric variants of CVRP, TSP, and VRPTW, improving both final gap and primal integral over the LKH3 baseline.
+- Proposed a GNN-based edge selector that guides k-opt local search in LKH3 by predicting whether incumbent edges appear in high-quality reference solutions.
+- Implemented a stochastic release rule allowing preserved edges to be removed with controlled probability during local search moves.
+- Demonstrated zero-shot symmetric-to-asymmetric generalization by training on symmetric CVRP and evaluating across symmetric and asymmetric variants of CVRP, TSP, and VRPTW.
+- Improved baseline LKH3 performance across six routing variants, achieving lower mean primal integrals and smaller final gaps to best-known solutions within time limits.
+
+## Limitations
+
+Evaluation relies on time-limit constraints using primal integrals and gaps to best-known solutions.
 
 ## Key Concepts
 
-- [[learning-to-select-edges]]: A Graph Neural Network that guides k-opt local search by predicting whether incumbent edges appear in a high-quality reference solution.
+- [[learning-to-select-edges]]: A GNN-based edge selection mechanism that guides k-opt local search by predicting which incumbent edges appear in high-quality reference solutions.
 
 ## Archivist Review
 
-Approved the central concept 'Learning to Select Edges' as a reusable and well-formulated GNN guidance technique for local search in routing solvers. Rejected the open question because it represents generic future work proposing real-world deployment evaluation rather than an unresolved theoretical or algorithmic bottleneck.
+Approved the core methodological concept 'learning-to-select-edges' since it is already present in the vault and represents a well-defined approach for guiding local search heuristics in combinatorial optimization. No new open questions or datasets met the strict vault inclusion criteria.
 
 ### Approved Concepts
-- Learning to Select Edges: Introduces a GNN-guided edge selection mechanism for k-opt local search in routing solvers that generalizes across symmetric and asymmetric VRP variants.
-
-### Rejected Candidates
-- [open_question] Real-World Transportation Scenario Evaluation (`real-world-transportation-evaluation`) - low_impact: Boilerplate future work requesting real-world application evaluation without specifying a concrete technical or algorithmic bottleneck.
+- Learning to Select Edges: Central methodological framework for guiding k-opt local search via edge selection and symmetric-to-asymmetric generalization.
 
 ## Links
 
