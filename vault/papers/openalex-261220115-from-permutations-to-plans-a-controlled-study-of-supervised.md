@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing"
-description: "This paper investigates neural combinatorial optimization in the fleet-constrained Capacitated Vehicle Routing Problem (CVRP), where a hard bound on the number of vehicles couples routing with explicit customer-to-vehicle assignment. The authors demonstrate that while standard generalist neural constructors fail completely on tight-fleet instances, a fleet-aware supervised construction method paired with a GPU-parallel best-of-K sampling decoder achieves zero fleet violations and sub-second inference. Furthermore, the approach matches state-of-the-art metaheuristics on operational cost under matched computation budgets, establishing that the constrained regime is where specialized neural combinatorial optimization delivers distinct value."
+description: "This paper studies neural combinatorial optimization for the fleet-constrained capacitated vehicle routing problem (CVRP), where an explicit upper bound on the number of vehicles couples routing with customer-to-vehicle assignment. The authors perform a controlled evaluation showing that standard generalist neural constructors frequently violate tight fleet budgets, whereas a fleet-aware supervised construction method combined with a GPU-parallel best-of-K sampling decoder achieves zero violations at sub-second inference. Furthermore, at matched inference budgets, the proposed approach matches the performance of state-of-the-art metaheuristics while guaranteeing a known, bounded operational cost prior to deployment."
 resource: "https://arxiv.org/abs/2612.20115"
 tags:
-  - "routing-solver"
+  - "vehicle-routing-problem"
   - "combinatorial-optimization"
-timestamp: "2026-12-24T12:10:30Z"
+  - "machine-learning"
+timestamp: "2026-12-25T11:57:02Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,11 +32,11 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "scaling-and-generalization-in-fleet-constrained-cvrp"
-    description: "Future work needs to address scaling these methods to large industrial instances, learning the decoder jointly with the representation, amortizing over multiple fleet sizes within a single model, and developing heatmap models that natively encode the capacity and fleet constraints of the capacitated vehicle routing problem."
+  - name: "scaling-and-amortizing-fleet-constrained-nco"
+    description: "Scaling neural routing solvers to large industrial instances, jointly learning the decoder with the representation, amortizing over variable fleet sizes in a single unified model, and developing heatmap models that natively encode capacity and fleet constraints remain important directions for future research."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-24T12:10:30Z"
-created_at: "2026-12-24T12:10:30Z"
+processed_at: "2026-12-25T11:57:02Z"
+created_at: "2026-12-25T11:57:02Z"
 ---
 
 # From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing
@@ -46,32 +47,25 @@ created_at: "2026-12-24T12:10:30Z"
 
 ## Summary
 
-This paper investigates neural combinatorial optimization in the fleet-constrained Capacitated Vehicle Routing Problem (CVRP), where a hard bound on the number of vehicles couples routing with explicit customer-to-vehicle assignment. The authors demonstrate that while standard generalist neural constructors fail completely on tight-fleet instances, a fleet-aware supervised construction method paired with a GPU-parallel best-of-K sampling decoder achieves zero fleet violations and sub-second inference. Furthermore, the approach matches state-of-the-art metaheuristics on operational cost under matched computation budgets, establishing that the constrained regime is where specialized neural combinatorial optimization delivers distinct value.
+This paper studies neural combinatorial optimization for the fleet-constrained capacitated vehicle routing problem (CVRP), where an explicit upper bound on the number of vehicles couples routing with customer-to-vehicle assignment. The authors perform a controlled evaluation showing that standard generalist neural constructors frequently violate tight fleet budgets, whereas a fleet-aware supervised construction method combined with a GPU-parallel best-of-K sampling decoder achieves zero violations at sub-second inference. Furthermore, at matched inference budgets, the proposed approach matches the performance of state-of-the-art metaheuristics while guaranteeing a known, bounded operational cost prior to deployment.
 
 ## Key Contributions
 
-- Demonstrates that generalist neural constructors collapse on fleet-constrained CVRP, violating vehicle budgets on 50-100% of tight-fleet instances.
-- Proposes fleet-aware supervised construction combined with a GPU-parallel best-of-K sampling decoder to achieve 0% fleet violation at sub-second inference.
-- Shows that the proposed approach matches state-of-the-art metaheuristics on operational cost under a matched per-instance budget.
-- Provides a controlled analysis showing that heatmap architecture and normalization choices have minor impact, while decode- and budget-matched evaluation is essential.
-
-## Limitations
-
-The abstract notes that validation likelihood fails to track the true objective, requiring careful decode- and budget-matched evaluation.
+- Demonstrated that standard generalist neural constructors collapse on fleet-constrained CVRP, violating vehicle budgets on 50-100% of tight-fleet instances
+- Introduced a fleet-aware supervised construction method paired with a GPU-parallel best-of-K sampling decoder that achieves 0% fleet violation at sub-second inference
+- Showed that at a matched per-instance budget, the proposed approach draws level with state-of-the-art metaheuristics on operational cost Cost_v
+- Provided a controlled analysis proving that heatmap architecture variations minimally impact operational cost, whereas decode- and budget-matched evaluation is essential
 
 ## Open Questions & Future Work
 
-- [[scaling-and-generalization-in-fleet-constrained-cvrp]]
+- [[scaling-and-amortizing-fleet-constrained-nco]]
 
 ## Archivist Review
 
-The paper provides an insightful study on fleet-constrained vehicle routing, but the proposed concepts are too paper-local to justify standalone vault entries. The open question is well-formulated, but given vault saturation and strict scarcity standards, we approve it conditionally or selectively.
+Applied strict scarcity and novelty standards. No new concepts met the high bar for standalone notes. The open question regarding scaling and amortizing fleet-constrained NCO was approved as it targets a distinct methodological gap not yet captured by existing routing questions in the vault.
 
 ### Approved Open Questions
-- Scaling and Generalization in Fleet-Constrained Routing: These directions are critical for moving beyond fixed-size, synthetic instances toward practical, general-purpose neural combinatorial optimization solvers for real-world logistics.
-
-### Rejected Candidates
-- [open_question] Scaling and Generalization in Fleet-Constrained Routing (`scaling-and-generalization-in-fleet-constrained-cvrp`) - low_impact: The paper's proposed open question is a solid direction, but we are adhering to strict scarcity guidelines.
+- Scaling and Amortizing Fleet-Constrained NCO: Addressing these limitations is critical for transitioning neural routing methods from synthetic, fixed-fleet benchmarks to practical, real-world logistics applications where fleet sizes and problem scales frequently vary.
 
 ## Links
 

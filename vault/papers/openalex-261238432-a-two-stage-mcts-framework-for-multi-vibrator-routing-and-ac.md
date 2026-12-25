@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints"
-description: "This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, which features tightly coupled routing decisions and disjunctive temporal constraints. The authors formulate a mixed-integer linear programming model to minimize the makespan and introduce a two-stage optimization framework. The first stage uses constrained deterministic annealing (CDA) for depot-oriented workload-balanced clustering, while the second stage applies Monte Carlo tree search (MCTS) guided by a TD-aware activation-time scheduling subproblem. Experiments on field datasets show that the proposed framework outperforms expert-designed routes in both route length and completion time."
+description: "This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under distance-dependent temporal separation constraints. To tackle large-scale scenarios, the authors propose a two-stage framework that first decomposes the problem into workload-balanced clusters using constrained deterministic annealing (CDA) and then employs Monte Carlo tree search (MCTS) with a TD-aware scheduling subproblem to construct localized routes. Evaluations on field vibroseis datasets demonstrate that the framework substantially outperforms expert-designed routes in both route length and completion time."
 resource: "https://arxiv.org/abs/2612.38432"
 tags:
+  - "vehicle-routing-problem"
   - "routing-solver"
-  - "combinatorial-optimization"
   - "mixed-integer-linear-programming"
-timestamp: "2026-12-24T12:11:34Z"
+  - "time-series"
+timestamp: "2026-12-25T11:58:47Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -34,10 +35,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "learning-based-policies-and-robust-clustering-for-vibrator-routing"
+    description: "Future research should focus on improving the robustness of the clustering strategy under irregular depot layouts and nonuniform source point distributions, as well as investigating learning-based policies such as neural construction heuristics or reinforcement learning models to accelerate local route generation and enhance adaptability across diverse operational scenarios."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-24T12:11:34Z"
-created_at: "2026-12-24T12:11:34Z"
+processed_at: "2026-12-25T11:58:47Z"
+created_at: "2026-12-25T11:58:47Z"
 ---
 
 # A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints
@@ -48,26 +50,28 @@ created_at: "2026-12-24T12:11:34Z"
 
 ## Summary
 
-This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, which features tightly coupled routing decisions and disjunctive temporal constraints. The authors formulate a mixed-integer linear programming model to minimize the makespan and introduce a two-stage optimization framework. The first stage uses constrained deterministic annealing (CDA) for depot-oriented workload-balanced clustering, while the second stage applies Monte Carlo tree search (MCTS) guided by a TD-aware activation-time scheduling subproblem. Experiments on field datasets show that the proposed framework outperforms expert-designed routes in both route length and completion time.
+This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under distance-dependent temporal separation constraints. To tackle large-scale scenarios, the authors propose a two-stage framework that first decomposes the problem into workload-balanced clusters using constrained deterministic annealing (CDA) and then employs Monte Carlo tree search (MCTS) with a TD-aware scheduling subproblem to construct localized routes. Evaluations on field vibroseis datasets demonstrate that the framework substantially outperforms expert-designed routes in both route length and completion time.
 
 ## Key Contributions
 
-- Formulated a mixed-integer linear programming model for the multi-vibrator routing and activation-time scheduling problem under TD rule constraints to minimize makespan.
-- Developed a two-stage optimization framework combining constrained deterministic annealing (CDA) for workload-balanced clustering with Monte Carlo tree search (MCTS) for localized routing.
-- Integrated a TD-aware activation-time scheduling subproblem into the MCTS reward function to evaluate candidate routes.
-- Demonstrated significant reductions in route length and completion time compared to expert-designed routes on field vibroseis acquisition datasets.
+- Formulated a mixed-integer linear programming model for multi-vibrator routing and activation-time scheduling under distance-dependent temporal separation constraints in vibroseis acquisition.
+- Developed a two-stage optimization framework combining constrained deterministic annealing (CDA) for workload-balanced clustering and Monte Carlo tree search (MCTS) for localized route construction.
+- Designed a TD-aware activation-time scheduling subproblem to evaluate candidate routes and guide MCTS exploration via makespan rewards.
+- Demonstrated significant reductions in route length and completion time on field vibroseis acquisition datasets compared to expert-designed routes.
 
-## Limitations
+## Open Questions & Future Work
 
-The paper evaluates performance on field acquisition datasets but does not discuss scalability limits to extremely large numbers of depots and vibrators beyond the tested scenarios.
+- [[learning-based-policies-and-robust-clustering-for-vibrator-routing]]
 
 ## Archivist Review
 
-Applied strict filtering to reject domain-specific routing pipelines and application-local open questions. Neither the proposed framework concept nor the open question meets the high bar for permanent cross-domain knowledge vault inclusion.
+Applied strict filtering against domain-specific local concepts and open questions. No concepts or datasets qualified as standalone reusable knowledge items. The open question regarding vibroseis routing robustness is too application-specific to geophysical acquisition and was therefore rejected.
+
+### Approved Open Questions
+- Learning-Based Policies and Robust Clustering: Addresses scalability and robustness bottlenecks under irregular field conditions and explores machine learning integration for real-time operational adaptability.
 
 ### Rejected Candidates
-- [concept] Two-Stage MCTS Framework for Vibroseis Routing (`two-stage-mcts-framework-vibroseis-routing`) - paper_local: Application-specific routing and scheduling pipeline tailored to seismic vibroseis acquisition, lacking generalizability beyond this specific problem domain.
-- [open_question] Learning-based policies for robust vibrator routing (`learning-based-clustering-routing-vibroseis`) - low_impact: Domain-specific future work proposing learning-based heuristics for vibroseis acquisition rather than a fundamental algorithmic bottleneck applicable across diverse optimization problems.
+- [open_question] Learning-Based Policies and Robust Clustering (`learning-based-policies-and-robust-clustering-for-vibrator-routing`) - paper_local: Too domain-specific to geophysical vibroseis acquisition routing rather than a generalizable algorithmic question.
 
 ## Links
 

@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_12 notes. Highlights: Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi; Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research _
+_13 notes. Highlights: Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO; Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi_
 
 ### Week 2026-W52
-_3 notes. Highlights: Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi; Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research _
+_4 notes. Highlights: Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO; Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi_
 
+- [2026-12-25](/discussions/daily/2026-12-25) — Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO
 - [2026-12-24](/discussions/daily/2026-12-24) — Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi
 - [2026-12-23](/discussions/daily/2026-12-23) — Today’s research batch highlights a powerful convergence between **combinatorial optimization (CO), operations research 
 - [2026-12-22](/discussions/daily/2026-12-22) — Today's batch of research highlights a fascinating convergence between **classical operations research (OR)**, **neural 
