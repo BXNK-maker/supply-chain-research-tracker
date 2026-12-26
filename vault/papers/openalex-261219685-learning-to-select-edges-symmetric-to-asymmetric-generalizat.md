@@ -3,15 +3,15 @@
 type: "paper"
 
 # OKF Recommended Core Fields
-title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search"
-description: "The authors propose a Graph Neural Network (GNN) to guide k-opt local search in LKH3 by identifying promising edges that appear in high-quality reference solutions. By training the selector on symmetric CVRP instances and applying a stochastic release rule, the method demonstrates robust symmetric-to-asymmetric generalization. Evaluations across six routing problem variants, including asymmetric CVRP, TSP, and VRPTW, show improvements in both mean primal integral and final gap to the best-known solution."
+title: "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search"
+description: "This paper proposes a Graph Neural Network to guide k-opt local search in LKH3 for Vehicle Routing Problems by predicting whether incumbent edges appear in high-quality reference solutions. The edge selector is trained on symmetric CVRP and demonstrates symmetric-to-asymmetric generalization across six routing variants, including asymmetric CVRP, TSP, and VRPTW. The proposed mechanism consistently improves baseline LKH3 performance, achieving lower mean primal integrals and smaller gaps to best-known solutions."
 resource: "https://arxiv.org/abs/2612.19685"
 tags:
-  - "travelling-salesman-problem"
+  - "combinatorial-optimization"
+  - "traveling-salesman-problem"
   - "vehicle-routing-problem"
-  - "machine-learning"
   - "routing-solver"
-timestamp: "2026-12-25T11:56:29Z"
+timestamp: "2026-12-26T11:25:42Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -27,18 +27,17 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "symmetric-to-asymmetric-generalization"
-    description: "A generalization paradigm allowing models trained on symmetric routing instances to solve asymmetric variants."
+  []
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-25T11:56:29Z"
-created_at: "2026-12-25T11:56:29Z"
+processed_at: "2026-12-26T11:25:42Z"
+created_at: "2026-12-26T11:25:42Z"
 ---
 
-# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search
+# Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient k-Opt Local Search
 
 **Authors**: Bachtiar Herdianto, Christine Solnon
 **Date**: 2026-12-12
@@ -46,27 +45,20 @@ created_at: "2026-12-25T11:56:29Z"
 
 ## Summary
 
-The authors propose a Graph Neural Network (GNN) to guide k-opt local search in LKH3 by identifying promising edges that appear in high-quality reference solutions. By training the selector on symmetric CVRP instances and applying a stochastic release rule, the method demonstrates robust symmetric-to-asymmetric generalization. Evaluations across six routing problem variants, including asymmetric CVRP, TSP, and VRPTW, show improvements in both mean primal integral and final gap to the best-known solution.
+This paper proposes a Graph Neural Network to guide k-opt local search in LKH3 for Vehicle Routing Problems by predicting whether incumbent edges appear in high-quality reference solutions. The edge selector is trained on symmetric CVRP and demonstrates symmetric-to-asymmetric generalization across six routing variants, including asymmetric CVRP, TSP, and VRPTW. The proposed mechanism consistently improves baseline LKH3 performance, achieving lower mean primal integrals and smaller gaps to best-known solutions.
 
 ## Key Contributions
 
-- Proposes a GNN-guided k-opt local search mechanism for LKH3 that predicts promising edges in incumbent solutions of Vehicle Routing Problems.
-- Introduces a symmetric-to-asymmetric generalization framework where edge selectors trained on symmetric CVRP are evaluated on asymmetric variants, TSP, and VRPTW.
-- Achieves lower mean primal integral and smaller mean gap to best-known solutions across six routing variants compared to the baseline.
-
-## Key Concepts
-
-- [[symmetric-to-asymmetric-generalization]]: A generalization paradigm allowing models trained on symmetric routing instances to solve asymmetric variants.
+- Proposed a Graph Neural Network edge selector that guides k-opt local search in LKH3 for Vehicle Routing Problems.
+- Trained the selector on symmetric CVRP and generalized successfully to asymmetric variants of CVRP, TSP, and VRPTW.
+- Improved baseline LKH3 performance across six routing variants, achieving lower mean primal integral and smaller mean gap to best-known solutions.
 
 ## Archivist Review
 
-Approved the core concept of symmetric-to-asymmetric generalization for routing optimization as it represents a distinct and reusable transfer paradigm. Rejected the open question as boilerplate future work about applying models to real-world scenarios.
-
-### Approved Concepts
-- Symmetric-to-Asymmetric Generalization: Enables models trained on symmetric variants to generalize effectively to asymmetric routing problems.
+Applied rigorous standards for vault admission. The paper's conceptual contribution ('symmetric-to-asymmetric generalization') is already covered by existing vault terminology or is too paper-local, and the proposed open question is standard boilerplate future work. Thus no items are approved.
 
 ### Rejected Candidates
-- [open_question] Real-World Transportation Evaluation (`real-world-transportation-evaluation`) - other: Standard future work request to test on real-world scenarios without identifying a precise mechanistic bottleneck.
+- [open_question] Real-World Transportation Extension (`real-world-transportation-extension`) - not_novel: Boilerplate future work requesting real-world application extension without a specific unresolved technical mechanism or bottleneck.
 
 ## Links
 

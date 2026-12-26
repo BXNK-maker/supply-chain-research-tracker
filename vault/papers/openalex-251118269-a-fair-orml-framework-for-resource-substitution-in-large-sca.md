@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks"
-description: "This paper presents a generic operations research and machine learning framework for addressing the resource substitution problem in large-scale logistics networks under fairness and decentralized constraints. The approach uses ML to learn historical substitution patterns, guide decision exploration, and dynamically select top-κ resources, while the OR component models network imbalance and fairness. Applied to the network of a major package delivery company, the framework delivers an 80% reduction in model size and a 90% decrease in execution time while supporting rolling-horizon deployment."
+description: "This paper presents a combined operations research (OR) and machine learning (ML) framework for solving the resource substitution problem in large-scale logistics networks under a fairness lens. The OR component models network imbalances and substitution costs, while the ML component uses historical data to learn operational preferences, guide search, and dynamically filter resources to enhance computational efficiency. Evaluated on the network of a major package delivery company, the framework achieves an 80% reduction in model size and a 90% decrease in execution time compared to state-of-the-art methods while maintaining high solution quality in a rolling-horizon setting."
 resource: "https://arxiv.org/abs/2511.18269"
 tags:
-  - "fleet-scheduling"
-  - "last-mile-delivery"
-timestamp: "2026-12-25T11:54:35Z"
+  - "machine-learning"
+  - "network-analysis"
+  - "logistics"
+timestamp: "2026-12-26T11:24:18Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +33,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-25T11:54:35Z"
-created_at: "2026-12-25T11:54:35Z"
+processed_at: "2026-12-26T11:24:18Z"
+created_at: "2026-12-26T11:24:18Z"
 ---
 
 # A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks
@@ -44,22 +45,20 @@ created_at: "2026-12-25T11:54:35Z"
 
 ## Summary
 
-This paper presents a generic operations research and machine learning framework for addressing the resource substitution problem in large-scale logistics networks under fairness and decentralized constraints. The approach uses ML to learn historical substitution patterns, guide decision exploration, and dynamically select top-κ resources, while the OR component models network imbalance and fairness. Applied to the network of a major package delivery company, the framework delivers an 80% reduction in model size and a 90% decrease in execution time while supporting rolling-horizon deployment.
+This paper presents a combined operations research (OR) and machine learning (ML) framework for solving the resource substitution problem in large-scale logistics networks under a fairness lens. The OR component models network imbalances and substitution costs, while the ML component uses historical data to learn operational preferences, guide search, and dynamically filter resources to enhance computational efficiency. Evaluated on the network of a major package delivery company, the framework achieves an 80% reduction in model size and a 90% decrease in execution time compared to state-of-the-art methods while maintaining high solution quality in a rolling-horizon setting.
 
 ## Key Contributions
 
-- Introduces a generic OR-ML framework for resource substitution in large-scale networks, incorporating fairness and decentralized preferences.
-- The ML component leverages historical data to learn substitution patterns, guide decision space exploration, and dynamically filter top-κ resources for each network arc.
-- Achieves an 80% reduction in model size and a 90% decrease in execution time compared to state-of-the-art methods on a real-world dataset from a major package delivery company while preserving solution quality.
-- Demonstrates effectiveness in a rolling-horizon deployment setting, maintaining high-quality and fair recommendations across successive planning periods.
+- Proposes a generic OR-ML framework for fair resource substitution in large-scale logistics networks that incorporates individual preferences and fairness considerations.
+- Leverages machine learning to learn substitution patterns, guide decision-space exploration, and dynamically select top-kappa resources for network arcs.
+- Achieves an 80% reduction in model size and a 90% decrease in execution time compared to state-of-the-art methods on real-world package delivery network data while preserving solution quality.
 
 ## Archivist Review
 
-Applied strict review standards to ensure high quality and prevent the admission of paper-local frameworks and standard boilerplate future work suggestions. Both candidates were rejected because they are overly domain-specific and do not represent broad, enduring foundational concepts or well-defined bottlenecks for the vault.
+Applied strict curation standards, rejecting the generic future work direction as it lacks a specific, novel algorithmic bottleneck. No concepts or datasets were proposed or deemed necessary.
 
 ### Rejected Candidates
-- [concept] Fair OR-ML Framework for Resource Substitution (`fair-or-ml-framework-for-resource-substitution`) - paper_local: Too specific to this particular paper's logistics application and combination of techniques rather than representing a broad, widely reusable foundational ML concept.
-- [open_question] Stochastic Uncertainty and Distributed Execution (`stochastic-uncertainty-distributed-resource-substitution`) - not_reusable: Standard boilerplate future work request for extending deterministic models to stochastic and distributed settings.
+- [open_question] Stochastic and Distributed Resource Substitution (`stochastic-and-distributed-resource-substitution`) - not_novel: Standard future work calling for stochastic and distributed extensions without a specific unresolved methodological bottleneck.
 
 ## Links
 

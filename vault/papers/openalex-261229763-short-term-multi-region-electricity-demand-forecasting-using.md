@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling"
-description: "This paper introduces the Recursive Multitask Network (Rec.MTR), a parameter-efficient architecture for short-term multi-region electricity demand forecasting that avoids negative transfer by substituting expert routing with weight-tied recursive blocks and feature-wise linear modulation. Evaluated on five Australian NEM regions, a single compact model reduces test error by 52% compared to per-region baselines, while a deep ensemble version achieves superior accuracy and calibrated uncertainty across all forecast horizons without exhibiting negative transfer."
+description: "The paper introduces the Recursive Multitask Network (Rec.MTR) for multi-region, multi-horizon electricity demand forecasting, replacing traditional mixture-of-experts routing with weight-tied recursive blocks and gated residual updates. Combined with feature-wise linear modulation and deep ensembling (DE-Rec.MTR), the approach eliminates negative transfer across multiple Australian NEM regions while maintaining a highly compact parameter footprint."
 resource: "https://arxiv.org/abs/2612.29763"
 tags:
   - "time-series"
   - "demand-forecasting"
-timestamp: "2026-12-25T11:57:45Z"
+timestamp: "2026-12-26T11:26:15Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +29,14 @@ architectures:
   []
 concepts:
   - name: "recursive-multitask-network"
-    description: "A multitask neural network architecture using weight-tied recursive blocks and feature-wise linear modulation for multi-region electricity demand forecasting."
+    description: "A multitask neural network architecture featuring weight-tied recursive blocks and gated residual updates for multi-region, multi-horizon electricity demand forecasting."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-25T11:57:45Z"
-created_at: "2026-12-25T11:57:45Z"
+processed_at: "2026-12-26T11:26:15Z"
+created_at: "2026-12-26T11:26:15Z"
 ---
 
 # Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling
@@ -47,13 +47,13 @@ created_at: "2026-12-25T11:57:45Z"
 
 ## Summary
 
-This paper introduces the Recursive Multitask Network (Rec.MTR), a parameter-efficient architecture for short-term multi-region electricity demand forecasting that avoids negative transfer by substituting expert routing with weight-tied recursive blocks and feature-wise linear modulation. Evaluated on five Australian NEM regions, a single compact model reduces test error by 52% compared to per-region baselines, while a deep ensemble version achieves superior accuracy and calibrated uncertainty across all forecast horizons without exhibiting negative transfer.
+The paper introduces the Recursive Multitask Network (Rec.MTR) for multi-region, multi-horizon electricity demand forecasting, replacing traditional mixture-of-experts routing with weight-tied recursive blocks and gated residual updates. Combined with feature-wise linear modulation and deep ensembling (DE-Rec.MTR), the approach eliminates negative transfer across multiple Australian NEM regions while maintaining a highly compact parameter footprint.
 
 ## Key Contributions
 
-- Introduced the Recursive Multitask Network (Rec.MTR), a parameter-efficient architecture replacing expert routing with weight-tied recursive blocks and gated residual updates for multi-region electricity demand forecasting.
-- Achieved a 52% average test error reduction over per-region baselines on five Australian NEM regions using a single Rec.MTR model with approximately 17,500 parameters.
-- Demonstrated through deep ensembling (DE-Rec.MTR) that averaging five models achieves the lowest error across all four forecast horizons and 16 of 20 region-horizon settings while eliminating negative transfer.
+- Introduces the Recursive Multitask Network (Rec.MTR), which replaces expert routing with weight-tied recursive blocks and gated residual updates for multi-region electricity demand forecasting.
+- Achieves a 52% reduction in average test error compared to per-region baselines using a single model with approximately 17,500 parameters on five Australian NEM regions.
+- Demonstrates that deep ensembling of five models (DE-Rec.MTR) achieves the lowest error across all forecast horizons and 16 of 20 region-horizon settings while avoiding negative transfer.
 
 ## Limitations
 
@@ -61,17 +61,18 @@ Evaluated specifically on electricity demand forecasting across five Australian 
 
 ## Key Concepts
 
-- [[recursive-multitask-network]]: A multitask neural network architecture using weight-tied recursive blocks and feature-wise linear modulation for multi-region electricity demand forecasting.
+- [[recursive-multitask-network]]: A multitask neural network architecture featuring weight-tied recursive blocks and gated residual updates for multi-region, multi-horizon electricity demand forecasting.
 
 ## Archivist Review
 
-Approved the core concept 'Recursive Multitask Network' because it introduces a distinct architectural pattern (weight-tied recursive blocks with FiLM for multi-region forecasting). The open question regarding domain generalization was rejected as a routine application request. No datasets were approved since Australian NEM is a regional market partition rather than a standalone standard dataset.
+Approved the core 'Recursive Multitask Network' concept as a distinct and reusable architectural pattern replacing mixture-of-experts routing with weight-tied recursion. Rejected both open questions as routine applications and scaling extensions rather than fundamental open bottlenecks.
 
 ### Approved Concepts
-- Recursive Multitask Network: Replaces expert routing with weight-tied recursive blocks and gated residual updates to capture shared patterns across regions without negative transfer.
+- Recursive Multitask Network: Replaces expert routing with weight-tied recursive blocks and gated residual updates for multi-region forecasting.
 
 ### Rejected Candidates
-- [open_question] Generalizing Recursive Multitask Networks to Other Forecasting Domains (`generalizing-recursive-multitask-networks-to-other-forecasting-domains`) - low_impact: Standard domain generalization request lacking a precise methodological bottleneck or formal open question.
+- [open_question] Scaling Multitask Forecasting to Regions and Features (`scaling-multitask-forecasting-regions-features`) - not_novel: Standard future work on scaling datasets and input features without identifying a distinct foundational bottleneck.
+- [open_question] Extending Recursive Backbones to Multi-Building Forecasting (`extending-recursive-backbones-multi-building-forecasting`) - low_impact: Domain transfer application request rather than an enduring technical or theoretical bottleneck.
 
 ## Links
 
