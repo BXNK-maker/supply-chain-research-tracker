@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities"
-description: "This paper explores universal design principles for last-mile delivery robots operating on shared pedestrian sidewalks through focus groups with participants of diverse abilities. By examining how bystanders read robot cues and negotiate encounters, the authors identify key themes where standard universal design frameworks strain or require extension. The study contributes an empirical account of robot-bystander interactions and eight evidence-based design recommendations for robotics developers and municipal regulators."
+description: "This paper explores universal design principles for last-mile delivery robots (LMDRs) operating on shared pedestrian sidewalks through focus groups with 14 participants of diverse abilities. Using reflexive thematic analysis, the authors identify seven themes regarding robot cues, bystander burdens, and communication preferences, showing how traditional universal design principles strain under involuntary bystander interactions. The study concludes with eight evidence-based design recommendations for designers, operators, and municipalities."
 resource: "https://arxiv.org/abs/2612.35364"
 tags:
   - "autonomous-delivery"
+  - "last-mile-delivery"
   - "robotics"
-timestamp: "2026-12-26T11:25:46Z"
+timestamp: "2026-12-27T11:34:33Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,10 +30,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "extending-universal-design-for-sidewalk-delivery-robots"
+    description: "Investigate how in-situ encounters with deployed robots, participation from d/Deaf, hard-of-hearing, and deafblind pedestrians, and evaluations of waiting contracts and sensor-first recognition of mobility aids on real platforms can extend universal design principles for sidewalk delivery robots."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-26T11:25:46Z"
-created_at: "2026-12-26T11:25:46Z"
+processed_at: "2026-12-27T11:34:33Z"
+created_at: "2026-12-27T11:34:33Z"
 ---
 
 # Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities
@@ -43,25 +45,32 @@ created_at: "2026-12-26T11:25:46Z"
 
 ## Summary
 
-This paper explores universal design principles for last-mile delivery robots operating on shared pedestrian sidewalks through focus groups with participants of diverse abilities. By examining how bystanders read robot cues and negotiate encounters, the authors identify key themes where standard universal design frameworks strain or require extension. The study contributes an empirical account of robot-bystander interactions and eight evidence-based design recommendations for robotics developers and municipal regulators.
+This paper explores universal design principles for last-mile delivery robots (LMDRs) operating on shared pedestrian sidewalks through focus groups with 14 participants of diverse abilities. Using reflexive thematic analysis, the authors identify seven themes regarding robot cues, bystander burdens, and communication preferences, showing how traditional universal design principles strain under involuntary bystander interactions. The study concludes with eight evidence-based design recommendations for designers, operators, and municipalities.
 
 ## Key Contributions
 
-- Conducted an exploratory examination of universal design (UD) for last-mile delivery robots through four online focus groups with 14 participants of diverse abilities.
-- Identified seven themes using reflexive thematic analysis spanning robot cues, pedestrian burden, and desired communication.
-- Analyzed how the seven universal design principles apply to sidewalk delivery robots, showing that four hold as written and three strain.
-- Proposed eight evidence-based design recommendations for last-mile delivery robot designers, operators, and permitting municipalities.
+- Conducted four online focus groups with 14 participants of diverse abilities to examine last-mile delivery robot (LMDR) design through the lens of universal design (UD).
+- Identified seven qualitative themes spanning how participants read robot cues, the burden placed on pedestrians, and desired communication using reflexive thematic analysis.
+- Evaluated how the seven UD principles apply to LMDRs, finding four principles hold and three strain due to involuntary bystander status and disclosure burdens.
+- Contributed eight evidence-backed design recommendations for LMDR designers, operators, and municipal regulators.
 
 ## Limitations
 
-The sample size is small, exploratory, weighted toward blind and low-vision participants, and lacks d/Deaf participants.
+The sample size is small (14 participants), weighted toward blind and low-vision participants, with no d/Deaf participants, meaning the study is strictly exploratory.
+
+## Open Questions & Future Work
+
+- [[extending-universal-design-for-sidewalk-delivery-robots]]
 
 ## Archivist Review
 
-Applied strict filtering standards to the submitted paper analysis. The paper is an HCI and universal design qualitative study on last-mile delivery robots and sidewalks, which lacks core algorithmic ML/AI novelties or reusable technical mechanisms suitable for permanent vault notes.
+Applied strict scarcity and generalization standards. No reusable machine learning concepts or canonical datasets were present, and the open question was rejected as a localized HCI study recommendation rather than a broad technical bottleneck.
+
+### Approved Open Questions
+- Universal Design for Delivery Robots: Essential for creating inclusive, accessible, and safe public infrastructure guidelines as autonomous delivery robots proliferate in shared pedestrian spaces.
 
 ### Rejected Candidates
-- [open_question] Evaluating Delivery Robot Sidewalk Interactions In-Situ (`evaluating-delivery-robot-sidewalk-interactions-in-situ`) - low_impact: This open question is primarily an empirical user study and in-situ evaluation request rather than an algorithmic or methodological research bottleneck suitable for the core ML vault.
+- [open_question] Universal Design for Delivery Robots (`extending-universal-design-for-sidewalk-delivery-robots`) - low_impact: The proposed open question is a localized and descriptive future work item specific to qualitative sidewalk delivery robot studies rather than a general technical bottleneck across machine learning.
 
 ## Links
 

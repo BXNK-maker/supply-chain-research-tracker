@@ -4,12 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints"
-description: "This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under TD rule constraints. To handle large-scale scenarios, the authors propose a two-stage framework: a constrained deterministic annealing algorithm decomposes the problem into workload-balanced clusters, while Monte Carlo tree search constructs localized routes guided by a TD-aware scheduling reward function. Experiments on field datasets demonstrate that the framework outperforms expert-designed routes in both route length and completion time."
+description: "This paper studies the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan. To address large-scale computational complexity, the authors propose a two-stage framework utilizing constrained deterministic annealing (CDA) for workload-balanced clustering in the first stage and Monte Carlo tree search (MCTS) combined with a TD-aware scheduling subproblem in the second stage. Experiments on field vibroseis acquisition datasets show that the framework outperforms expert-designed routes in both completion time and route length."
 resource: "https://arxiv.org/abs/2612.38432"
 tags:
   - "vehicle-routing-problem"
   - "mixed-integer-linear-programming"
-timestamp: "2026-12-26T11:28:33Z"
+  - "routing-solver"
+  - "logistics"
+timestamp: "2026-12-27T11:35:37Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +31,15 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "constrained-deterministic-annealing"
+    description: "An annealing-based clustering algorithm used to decompose routing problems into depot-oriented and workload-balanced clusters."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-26T11:28:33Z"
-created_at: "2026-12-26T11:28:33Z"
+processed_at: "2026-12-27T11:35:37Z"
+created_at: "2026-12-27T11:35:37Z"
 ---
 
 # A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints
@@ -47,21 +50,32 @@ created_at: "2026-12-26T11:28:33Z"
 
 ## Summary
 
-This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under TD rule constraints. To handle large-scale scenarios, the authors propose a two-stage framework: a constrained deterministic annealing algorithm decomposes the problem into workload-balanced clusters, while Monte Carlo tree search constructs localized routes guided by a TD-aware scheduling reward function. Experiments on field datasets demonstrate that the framework outperforms expert-designed routes in both route length and completion time.
+This paper studies the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan. To address large-scale computational complexity, the authors propose a two-stage framework utilizing constrained deterministic annealing (CDA) for workload-balanced clustering in the first stage and Monte Carlo tree search (MCTS) combined with a TD-aware scheduling subproblem in the second stage. Experiments on field vibroseis acquisition datasets show that the framework outperforms expert-designed routes in both completion time and route length.
 
 ## Key Contributions
 
-- Formulated a mixed-integer linear programming model for multi-vibrator routing and activation-time scheduling under TD rule constraints to minimize makespan.
-- Developed a two-stage optimization framework combining constrained deterministic annealing (CDA) for depot-oriented clustering and Monte Carlo tree search (MCTS) for localized routing.
-- Integrated a TD-aware activation-time scheduling subproblem into the MCTS reward function to evaluate candidate routes and guide exploration.
+- Formulated a mixed-integer linear programming (MILP) model for the multi-vibrator routing and activation-time scheduling problem to minimize makespan under TD rule constraints.
+- Developed a two-stage optimization framework combining constrained deterministic annealing (CDA) for workload-balanced clustering and Monte Carlo tree search (MCTS) for localized route construction.
+- Integrated a TD-aware activation-time scheduling subproblem within the MCTS reward function to guide route exploration effectively.
 - Demonstrated significant reductions in route length and completion time compared to expert-designed routes on field vibroseis acquisition datasets.
+
+## Limitations
+
+Large-scale scenarios require specialized decomposition and search strategies, and performance depends on the tuning of the two-stage framework.
+
+## Key Concepts
+
+- [[constrained-deterministic-annealing]]: An annealing-based clustering algorithm used to decompose routing problems into depot-oriented and workload-balanced clusters.
 
 ## Archivist Review
 
-The paper investigates a highly domain-specific routing and scheduling problem in vibroseis acquisition. Since the candidates are limited to a single application-specific open question about multi-vibrator routing, it does not meet the vault's threshold for generalizable machine learning methodology or high-impact open problems.
+Applied strict standards for the knowledge vault: approved the core algorithmic concept of Constrained Deterministic Annealing for workload-balanced clustering in routing, while rejecting the open question as a routine request for learning-based heuristic variants without novel structural problem statements. No specific named public datasets were mentioned.
+
+### Approved Concepts
+- Constrained Deterministic Annealing: Serves as the clustering backbone in the first stage of the two-stage MCTS framework to decompose the multi-vibrator routing problem.
 
 ### Rejected Candidates
-- [open_question] Learning-Based Multi-Vibrator Routing Scheduling (`learning-based-multivibrator-routing-scheduling`) - low_impact: Too domain-specific to seismic vibroseis acquisition operations and does not represent a general ML methodological bottleneck.
+- [open_question] Learning-Based Policies for Routing (`learning-based-policies-vibrator-routing`) - not_novel: This is a routine future work suggestion proposing to apply neural models or reinforcement learning to accelerate local route generation, which lacks specific methodological constraints or novel problem formulations.
 
 ## Links
 

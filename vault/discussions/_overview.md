@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_14 notes. Highlights: Today’s collection of research highlights a major thrust at the intersection of **Operations Research (OR), Machine Lear; Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO_
+_15 notes. Highlights: Today’s batch of papers showcases a vibrant intersection between **Operations Research (OR)**, **Machine Learning (ML)**; Today’s collection of research highlights a major thrust at the intersection of **Operations Research (OR), Machine Lear_
 
 ### Week 2026-W52
-_5 notes. Highlights: Today’s collection of research highlights a major thrust at the intersection of **Operations Research (OR), Machine Lear; Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO_
+_6 notes. Highlights: Today’s batch of papers showcases a vibrant intersection between **Operations Research (OR)**, **Machine Learning (ML)**; Today’s collection of research highlights a major thrust at the intersection of **Operations Research (OR), Machine Lear_
 
+- [2026-12-27](/discussions/daily/2026-12-27) — Today’s batch of papers showcases a vibrant intersection between **Operations Research (OR)**, **Machine Learning (ML)**
 - [2026-12-26](/discussions/daily/2026-12-26) — Today’s collection of research highlights a major thrust at the intersection of **Operations Research (OR), Machine Lear
 - [2026-12-25](/discussions/daily/2026-12-25) — Today's research influx highlights a powerful and rapidly maturing intersection between **Combinatorial Optimization (CO
 - [2026-12-24](/discussions/daily/2026-12-24) — Today’s batch of papers presents a rich snapshot of current research at the intersection of **Operations Research, Combi

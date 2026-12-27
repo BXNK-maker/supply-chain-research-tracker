@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective"
-description: "This paper investigates foundational search models for vehicle routing problems by addressing the constraint-handling limitations of Learning-to-Search (L2S) paradigms. The authors propose a unified constraint-handling framework consisting of an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness. This design enables MT-L2S, the first L2S-based multi-task routing solver, which outperforms existing classical and neural baselines across 16 diverse VRP variants."
+description: "This paper proposes a constraint-handling framework to overcome the limitations of Learning-to-Search (L2S) in multi-task vehicle routing problems, introducing an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness. These components enable MT-L2S, the first L2S-based multi-task solver, which consistently outperforms state-of-the-art classical and neural baselines across 16 diverse VRP variants."
 resource: "https://arxiv.org/abs/2612.33022"
 tags:
+  - "combinatorial-optimization"
   - "vehicle-routing-problem"
-  - "machine-learning"
-timestamp: "2026-12-26T11:25:53Z"
+  - "reinforcement-learning"
+timestamp: "2026-12-27T11:34:41Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,14 +29,16 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "mt-l2s"
+    description: "The first Learning-to-Search-based multi-task solver for vehicle routing problems enabled by a systematic constraint-handling framework."
 datasets:
   []
 open_questions:
-  []
+  - name: "foundation-search-models-scaling"
+    description: "Developing dynamic masking strategies and richer operators to further advance the computational efficiency, scalability, and generalizability of iterative search-based foundation models for multi-task combinatorial optimization."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-26T11:25:53Z"
-created_at: "2026-12-26T11:25:53Z"
+processed_at: "2026-12-27T11:34:41Z"
+created_at: "2026-12-27T11:34:41Z"
 ---
 
 # Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective
@@ -46,20 +49,35 @@ created_at: "2026-12-26T11:25:53Z"
 
 ## Summary
 
-This paper investigates foundational search models for vehicle routing problems by addressing the constraint-handling limitations of Learning-to-Search (L2S) paradigms. The authors propose a unified constraint-handling framework consisting of an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness. This design enables MT-L2S, the first L2S-based multi-task routing solver, which outperforms existing classical and neural baselines across 16 diverse VRP variants.
+This paper proposes a constraint-handling framework to overcome the limitations of Learning-to-Search (L2S) in multi-task vehicle routing problems, introducing an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness. These components enable MT-L2S, the first L2S-based multi-task solver, which consistently outperforms state-of-the-art classical and neural baselines across 16 diverse VRP variants.
 
 ## Key Contributions
 
-- Proposes a constraint-handling framework for Learning-to-Search (L2S) in vehicle routing problems, featuring an adaptive dimensionless near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness.
-- Introduces MT-L2S, the first L2S-based multi-task solver for vehicle routing problems, unifying single-task search capabilities.
-- Validates the framework on OVRPBLTW (Open-route VRP with capacity, backhaul, duration, time-window constraints) and scales it across 16 diverse VRP variants, consistently outperforming classical and neural baselines.
+- Introduces a constraint-handling framework for Learning-to-Search (L2S) in vehicle routing, incorporating an adaptive dimensionless near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness.
+- Develops MT-L2S, the first L2S-based multi-task solver for vehicle routing problems, capable of handling complex, heterogeneous constraints across 16 diverse VRP variants.
+- Demonstrates that MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality across 16 VRP variants, including the highly complex OVRPBLTW.
+
+## Limitations
+
+Future work includes further scaling foundational search models to an even wider spectrum of combinatorial optimization problems and constraint structures.
+
+## Open Questions & Future Work
+
+- [[foundation-search-models-scaling]]
+
+## Key Concepts
+
+- [[mt-l2s]]: The first Learning-to-Search-based multi-task solver for vehicle routing problems enabled by a systematic constraint-handling framework.
 
 ## Archivist Review
 
-Applied strict standards: no new concepts or datasets were provided, and the single open question fell under routine performance and scalability future work rather than an architectural bottleneck.
+Approved the core multi-task learning-to-search solver concept (MT-L2S) and the open question regarding scaling iterative search foundation models. Applied strict scarcity standards and rejected paper-internal subcomponents.
 
-### Rejected Candidates
-- [open_question] Efficient Search-Based Routing Foundation Models (`scalable-dynamic-masking-and-richer-operators-for-l2s-foundation-models`) - not_novel: The question requests future work on dynamic masking and efficiency improvements, which is too broad and standard for scalability and performance optimization.
+### Approved Concepts
+- MT-L2S: It represents the first Learning-to-Search-based multi-task solver for vehicle routing problems, bridging single-task iterative search and foundational multi-task modeling.
+
+### Approved Open Questions
+- Scaling Iterative Search Foundation Models: Iterative search models face a fundamental trade-off between solution quality and computational inference time on larger problem instances, making scalability and efficiency key bottlenecks for foundation models.
 
 ## Links
 
