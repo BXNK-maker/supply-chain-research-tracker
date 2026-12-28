@@ -4,12 +4,11 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Persistent Tor of Quivers"
-description: "The authors introduce the persistent Tor of quivers, a topological data analysis framework that tracks the Tor groups of path algebras as tolerance parameters vary. They prove stability under data perturbations and characterize bars in degrees one and two in terms of graph cycles and path relations. An application to quantum gate calibration demonstrates how long degree-two bars recover exact matrix identities and measure their violations basis-independently."
+description: "This paper introduces the persistent Tor of quivers, a novel topological framework that tracks Tor groups of quiver path algebras as a tolerance parameter for parallel path agreement grows. The resulting barcodes are proven to be stable under data perturbations and capable of capturing non-trivial algebraic relations that are not determined by path counts alone. The authors demonstrate the method on quantum gate calibration, showing that degree-two bars recover exact matrix identities and provide basis-independent measures of their violation."
 resource: "https://arxiv.org/abs/2612.30993"
 tags:
-  - "algebraic-topology"
   - "topological-data-analysis"
-timestamp: "2026-12-27T11:34:29Z"
+timestamp: "2026-12-28T13:54:42Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -26,15 +25,15 @@ architectures:
   []
 concepts:
   - name: "persistent-tor-of-quivers"
-    description: "A topological data analysis method that tracks Tor groups of path algebras across varying tolerances to yield a stable barcode for quiver network data."
+    description: "A persistent homology framework using Tor groups of path algebras of quivers to measure approximate commutativity and relations across varying tolerances."
 datasets:
   []
 open_questions:
   - name: "higher-degree-persistent-tor-quivers"
-    description: "Investigate and establish explicit descriptions, vanishing criteria, and structural properties for the persistent Tor groups of quivers in homological degrees strictly higher than two, extending beyond the known characterizations available for degrees one and two."
+    description: "Develop a structural description and interpretation for the persistent Tor groups of quivers in degrees three and higher, analogous to the cycle-based and relation-based descriptions established in degrees one and two."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:34:29Z"
-created_at: "2026-12-27T11:34:29Z"
+processed_at: "2026-12-28T13:54:42Z"
+created_at: "2026-12-28T13:54:42Z"
 ---
 
 # Persistent Tor of Quivers
@@ -45,14 +44,13 @@ created_at: "2026-12-27T11:34:29Z"
 
 ## Summary
 
-The authors introduce the persistent Tor of quivers, a topological data analysis framework that tracks the Tor groups of path algebras as tolerance parameters vary. They prove stability under data perturbations and characterize bars in degrees one and two in terms of graph cycles and path relations. An application to quantum gate calibration demonstrates how long degree-two bars recover exact matrix identities and measure their violations basis-independently.
+This paper introduces the persistent Tor of quivers, a novel topological framework that tracks Tor groups of quiver path algebras as a tolerance parameter for parallel path agreement grows. The resulting barcodes are proven to be stable under data perturbations and capable of capturing non-trivial algebraic relations that are not determined by path counts alone. The authors demonstrate the method on quantum gate calibration, showing that degree-two bars recover exact matrix identities and provide basis-independent measures of their violation.
 
 ## Key Contributions
 
-- Introduces persistent Tor of quivers, yielding a stable barcode that tracks Tor groups of path algebras as tolerance grows.
-- Proves that the resulting barcode is stable under perturbations of the data and not determined solely by the numbers of path classes.
-- Characterizes degree-one bars as graph cycles formed by two parallel paths and degree-two bars as independent relations between paths.
-- Demonstrates an application to quantum gate calibration, recovering exact matrix identities and measuring their violations in a basis-independent manner.
+- Introduces persistent Tor of quivers, a barcode-based topological tool that tracks Tor groups of path algebras under varying tolerances of parallel path agreement.
+- Proves stability of the persistent Tor barcode under perturbations of input data and establishes that it is not determined solely by path class numbers.
+- Demonstrates applications in quantum gate calibration by recovering exact matrix identities and quantifying their violations in a basis-independent manner.
 
 ## Open Questions & Future Work
 
@@ -60,17 +58,17 @@ The authors introduce the persistent Tor of quivers, a topological data analysis
 
 ## Key Concepts
 
-- [[persistent-tor-of-quivers]]: A topological data analysis method that tracks Tor groups of path algebras across varying tolerances to yield a stable barcode for quiver network data.
+- [[persistent-tor-of-quivers]]: A persistent homology framework using Tor groups of path algebras of quivers to measure approximate commutativity and relations across varying tolerances.
 
 ## Archivist Review
 
-Approved the central concept 'persistent-tor-of-quivers' and the open question regarding higher-degree persistent Tor groups as they represent novel, highly reusable algebraic-topological contributions. No datasets or other candidates were presented.
+Approved the central concept of 'Persistent Tor of Quivers' and its corresponding open question regarding higher-degree characterization, as both represent novel, reusable topological data analysis tools and explicit mathematical bottlenecks.
 
 ### Approved Concepts
-- Persistent Tor of Quivers: Introduces a novel topological data analysis tool combining quiver representations and Tor groups across tolerances to analyze network data.
+- Persistent Tor of Quivers: Introduces a novel topological data analysis tool combining quiver representations and Tor groups to track path agreement across tolerances.
 
 ### Approved Open Questions
-- Higher Degree Persistent Tor: Degrees 1 and 2 are fully resolved via Webb's exact sequence and change of rings, but understanding degrees ≥ 3 is critical for a complete homological characterization of higher-dimensional persistence in quiver representations and algebraic topology of path categories.
+- Characterizing Higher-Degree Persistent Tor: Higher-degree Tor groups encode complex homological interactions and multi-path dependencies that are crucial for fully understanding the persistent Tor invariant beyond simple cycles and generating relations.
 
 ## Links
 

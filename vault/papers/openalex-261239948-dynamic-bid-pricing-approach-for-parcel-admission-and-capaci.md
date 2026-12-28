@@ -4,22 +4,20 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Dynamic Bid Pricing Approach for Parcel Admission and Capacity Management in Smart Locker Networks"
-description: "This paper studies dynamic parcel-locker capacity management under stochastic demand, uncertain pickup behavior, and hard delivery deadlines, formulating the problem as an infinite-horizon Markov decision process. To address scalability issues in realistic urban networks, the authors propose a dynamic bid-price policy (DBP) derived from a finite-horizon deterministic fluid relaxation, alongside an approximate linear programming (ALP) approach and interpretable shallow decision-tree rules. Evaluations on NYC LockerNYC data demonstrate that DBP scales effectively and outperforms alternative heuristics while achieving high interpretability through distillation."
+description: "This paper studies the dynamic capacity-management problem for smart locker networks under stochastic demand, uncertain pickup behavior, and hard delivery deadlines. The authors formulate the problem as an infinite-horizon Markov decision process and propose a scalable dynamic bid-price policy (DBP) derived from a deterministic fluid relaxation. Evaluation against benchmarks and realistic urban network data (NYC LockerNYC) shows that DBP achieves superior profitability and scalability while remaining interpretable through distilled decision-tree rules."
 resource: "https://arxiv.org/abs/2612.39948"
 tags:
   - "last-mile-delivery"
-  - "logistics"
   - "dynamic-pricing"
+  - "logistics"
   - "stochastic-demands"
-  - "retail-automation"
-timestamp: "2026-12-27T11:34:18Z"
+timestamp: "2026-12-28T13:52:21Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
   - literal: "Shahryar Moradi"
   - literal: "Antoine Sauré"
   - literal: "Jonathan Patrick"
-  - literal: "NYC LockerNYC (GoLocker)"
 issued:
   date-parts:
     - [2026, 12, 23]
@@ -30,60 +28,49 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "dynamic-bid-price-policy"
-    description: "A scalable operational policy derived from a deterministic fluid relaxation whose dual values guide parcel admission, placement, and relocation in smart locker networks."
+  []
 datasets:
   - name: "NYC LockerNYC"
-    description: "Realistic urban network data modeled after NYC LockerNYC (GoLocker) used for large-scale evaluation where ALP is intractable."
+    description: "Real-world data modeled after NYC LockerNYC (GoLocker) used for evaluating the scalability and performance of the dynamic bid-price policy in an urban network."
 open_questions:
-  - name: "integrated-locker-routing-and-multitype-management"
-    description: "Future work can integrate locker-capacity control with vehicle routing, courier capacity, stochastic transportation lead times, nonstationary demand, adaptive rule thresholds, online parameter learning, customer cancellations, pickup incentives, and nonlinear or hybrid reinforcement-learning approximations, as well as multi-purpose models jointly allocating capacity among inbound deliveries, returns, and outbound shipments."
+  - name: "locker-capacity-routing-integration"
+    description: "Extending the dynamic parcel-locker capacity management framework to jointly incorporate vehicle routing, courier capacity constraints, and stochastic transportation lead times remains an important avenue for future research."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:34:18Z"
-created_at: "2026-12-27T11:34:18Z"
+processed_at: "2026-12-28T13:52:21Z"
+created_at: "2026-12-28T13:52:21Z"
 ---
 
 # Dynamic Bid Pricing Approach for Parcel Admission and Capacity Management in Smart Locker Networks
 
-**Authors**: Shahryar Moradi, Antoine Sauré, Jonathan Patrick, NYC LockerNYC (GoLocker)
+**Authors**: Shahryar Moradi, Antoine Sauré, Jonathan Patrick
 **Date**: 2026-12-23
 **Paper ID**: [openalex:2612.39948](https://arxiv.org/abs/2612.39948)
 
 ## Summary
 
-This paper studies dynamic parcel-locker capacity management under stochastic demand, uncertain pickup behavior, and hard delivery deadlines, formulating the problem as an infinite-horizon Markov decision process. To address scalability issues in realistic urban networks, the authors propose a dynamic bid-price policy (DBP) derived from a finite-horizon deterministic fluid relaxation, alongside an approximate linear programming (ALP) approach and interpretable shallow decision-tree rules. Evaluations on NYC LockerNYC data demonstrate that DBP scales effectively and outperforms alternative heuristics while achieving high interpretability through distillation.
+This paper studies the dynamic capacity-management problem for smart locker networks under stochastic demand, uncertain pickup behavior, and hard delivery deadlines. The authors formulate the problem as an infinite-horizon Markov decision process and propose a scalable dynamic bid-price policy (DBP) derived from a deterministic fluid relaxation. Evaluation against benchmarks and realistic urban network data (NYC LockerNYC) shows that DBP achieves superior profitability and scalability while remaining interpretable through distilled decision-tree rules.
 
 ## Key Contributions
 
-- Formulated the parcel-locker capacity-management problem as an infinite-horizon discounted Markov decision process with stochastic pickups and hard delivery deadlines.
-- Developed a scalable dynamic bid-price policy (DBP) derived from a finite-horizon deterministic fluid relaxation, whose dual values guide admission, placement, and relocation decisions.
-- Distilled DBP into shallow decision-tree rules trained on one million simulated days, achieving 93-99% agreement with DBP and statistically indistinguishable profit at base demand.
-- Demonstrated that DBP scales effectively to realistic urban network instances modeled after NYC LockerNYC data where approximate linear programming (ALP) is intractable, earning the highest average profit.
-
-## Limitations
-
-Assumes specific customer preference profiles and requires simulation for distillation.
+- Formulates the dynamic parcel-locker capacity-management problem as an infinite-horizon discounted Markov decision process incorporating stochastic pickups, hard delivery deadlines, and parcel relocation.
+- Develops a scalable dynamic bid-price policy (DBP) derived from a finite-horizon deterministic fluid relaxation whose dual values guide admission, placement, and relocation.
+- Demonstrates that DBP outperforms approximate linear programming (ALP) benchmarks, myopic policies, and rule-based heuristics, while successfully scaling to realistic urban network settings (NYC LockerNYC data) where ALP is intractable.
+- Distills DBP into shallow decision-tree rules trained on one million simulated days, achieving 93-99% agreement with DBP and statistically indistinguishable profit at base demand.
 
 ## Open Questions & Future Work
 
-- [[integrated-locker-routing-and-multitype-management]]
-
-## Key Concepts
-
-- [[dynamic-bid-price-policy]]: A scalable operational policy derived from a deterministic fluid relaxation whose dual values guide parcel admission, placement, and relocation in smart locker networks.
+- [[locker-capacity-routing-integration]]
 
 ## Archivist Review
 
-Approved the dynamic-bid-price-policy concept as a clean, reusable method for network capacity management, along with the NYC LockerNYC dataset and an open question on integrated locker routing and multitype management. Rejected the broad domain term smart locker networks.
-
-### Approved Concepts
-- Dynamic Bid-Price Policy: Central scalable policy framework driving admission, placement, and relocation decisions in smart locker networks under stochastic demand.
+Approved the existing NYC LockerNYC dataset as it represents a concrete, named evaluation benchmark. Rejected the open questions due to overlap with existing vault routing/supply-chain questions or because they represent specific application extensions rather than universal methodological bottlenecks.
 
 ### Approved Open Questions
-- Integrated Locker Routing and Multitype Management: Extending the dynamic locker management framework to incorporate vehicle routing, multi-type transactions, and nonstationary environments represents a critical direction for making operational models applicable to realistic, large-scale last-mile logistics networks.
+- Integrating Routing and Lead Times: Connecting inventory control with vehicle routing and lead time uncertainty bridges the gap between tactical locker management and operational fleet logistics.
 
 ### Rejected Candidates
-- [concept] Smart Locker Networks (`smart-locker-networks`) - not_novel: Too broad as an architectural domain term rather than a specific reusable ML/optimization method.
+- [open_question] Integrating Routing and Lead Times (`locker-capacity-routing-integration`) - duplicate_existing: Already present in vault or closely overlapping existing logistics routing questions.
+- [open_question] Multi-Purpose Compartment Allocation Models (`multi-purpose-locker-allocation`) - low_impact: Future work direction is too specific to multi-directional parcel flows without a well-defined universal mechanism.
 
 ## Datasets
 

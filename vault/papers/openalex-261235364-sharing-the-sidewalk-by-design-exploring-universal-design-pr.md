@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities"
-description: "This paper explores universal design principles for last-mile delivery robots (LMDRs) operating on shared pedestrian sidewalks through focus groups with 14 participants of diverse abilities. Using reflexive thematic analysis, the authors identify seven themes regarding robot cues, bystander burdens, and communication preferences, showing how traditional universal design principles strain under involuntary bystander interactions. The study concludes with eight evidence-based design recommendations for designers, operators, and municipalities."
+description: "Last-mile delivery robots operate on shared pedestrian sidewalks, often assuming unimpaired pedestrians, which creates accessibility barriers for people of diverse abilities. The authors conducted exploratory focus groups with participants of diverse abilities using web simulations of robot encounters to evaluate last-mile delivery robots through universal design principles. The analysis produced seven qualitative themes, revealed limitations in applying universal design to involuntary bystanders, and yielded eight concrete design recommendations for robots and municipal policies."
 resource: "https://arxiv.org/abs/2612.35364"
 tags:
+  - "robotics"
   - "autonomous-delivery"
   - "last-mile-delivery"
-  - "robotics"
-timestamp: "2026-12-27T11:34:33Z"
+timestamp: "2026-12-28T13:55:17Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,11 +30,10 @@ concepts:
 datasets:
   []
 open_questions:
-  - name: "extending-universal-design-for-sidewalk-delivery-robots"
-    description: "Investigate how in-situ encounters with deployed robots, participation from d/Deaf, hard-of-hearing, and deafblind pedestrians, and evaluations of waiting contracts and sensor-first recognition of mobility aids on real platforms can extend universal design principles for sidewalk delivery robots."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:34:33Z"
-created_at: "2026-12-27T11:34:33Z"
+processed_at: "2026-12-28T13:55:17Z"
+created_at: "2026-12-28T13:55:17Z"
 ---
 
 # Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities
@@ -45,32 +44,21 @@ created_at: "2026-12-27T11:34:33Z"
 
 ## Summary
 
-This paper explores universal design principles for last-mile delivery robots (LMDRs) operating on shared pedestrian sidewalks through focus groups with 14 participants of diverse abilities. Using reflexive thematic analysis, the authors identify seven themes regarding robot cues, bystander burdens, and communication preferences, showing how traditional universal design principles strain under involuntary bystander interactions. The study concludes with eight evidence-based design recommendations for designers, operators, and municipalities.
+Last-mile delivery robots operate on shared pedestrian sidewalks, often assuming unimpaired pedestrians, which creates accessibility barriers for people of diverse abilities. The authors conducted exploratory focus groups with participants of diverse abilities using web simulations of robot encounters to evaluate last-mile delivery robots through universal design principles. The analysis produced seven qualitative themes, revealed limitations in applying universal design to involuntary bystanders, and yielded eight concrete design recommendations for robots and municipal policies.
 
 ## Key Contributions
 
-- Conducted four online focus groups with 14 participants of diverse abilities to examine last-mile delivery robot (LMDR) design through the lens of universal design (UD).
-- Identified seven qualitative themes spanning how participants read robot cues, the burden placed on pedestrians, and desired communication using reflexive thematic analysis.
-- Evaluated how the seven UD principles apply to LMDRs, finding four principles hold and three strain due to involuntary bystander status and disclosure burdens.
-- Contributed eight evidence-backed design recommendations for LMDR designers, operators, and municipal regulators.
+- Conducted four online focus groups with 14 participants of diverse abilities to examine last-mile delivery robot (LMDR) design through the lens of universal design.
+- Identified seven qualitative themes using reflexive thematic analysis mapped to the seven universal design principles, revealing how current robot cues place burdens on pedestrians.
+- Proposed eight evidence-backed design recommendations for LMDR designers, operators, and municipal regulators.
 
 ## Limitations
 
-The sample size is small (14 participants), weighted toward blind and low-vision participants, with no d/Deaf participants, meaning the study is strictly exploratory.
-
-## Open Questions & Future Work
-
-- [[extending-universal-design-for-sidewalk-delivery-robots]]
+The study sample is small and weighted toward blind and low-vision participants with no d/Deaf participants, limiting generalizability and rendering the work exploratory.
 
 ## Archivist Review
 
-Applied strict scarcity and generalization standards. No reusable machine learning concepts or canonical datasets were present, and the open question was rejected as a localized HCI study recommendation rather than a broad technical bottleneck.
-
-### Approved Open Questions
-- Universal Design for Delivery Robots: Essential for creating inclusive, accessible, and safe public infrastructure guidelines as autonomous delivery robots proliferate in shared pedestrian spaces.
-
-### Rejected Candidates
-- [open_question] Universal Design for Delivery Robots (`extending-universal-design-for-sidewalk-delivery-robots`) - low_impact: The proposed open question is a localized and descriptive future work item specific to qualitative sidewalk delivery robot studies rather than a general technical bottleneck across machine learning.
+No concepts or datasets met the strict reusability criteria for permanent vault entries.
 
 ## Links
 

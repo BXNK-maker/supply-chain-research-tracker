@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints"
-description: "This paper studies the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan. To address large-scale computational complexity, the authors propose a two-stage framework utilizing constrained deterministic annealing (CDA) for workload-balanced clustering in the first stage and Monte Carlo tree search (MCTS) combined with a TD-aware scheduling subproblem in the second stage. Experiments on field vibroseis acquisition datasets show that the framework outperforms expert-designed routes in both completion time and route length."
+description: "This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under spatial-temporal TD rule constraints. To tackle large-scale instances, the authors propose a two-stage optimization framework using a constrained deterministic annealing algorithm for workload-balanced clustering and Monte Carlo tree search combined with a TD-aware scheduling subproblem for route construction. Experiments on field datasets demonstrate that the proposed framework substantially outperforms expert-designed routes in both route length and completion time."
 resource: "https://arxiv.org/abs/2612.38432"
 tags:
-  - "vehicle-routing-problem"
-  - "mixed-integer-linear-programming"
   - "routing-solver"
-  - "logistics"
-timestamp: "2026-12-27T11:35:37Z"
+  - "mixed-integer-linear-programming"
+  - "vehicle-routing-problem"
+  - "stochastic-demands"
+timestamp: "2026-12-28T13:59:53Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -20,6 +20,7 @@ author:
   - literal: "Shangyi Gao"
   - literal: "Jiangshe Zhang"
   - literal: "Yan Wang"
+  - literal: "Long Wu"
   - literal: "Long Wu"
 issued:
   date-parts:
@@ -32,50 +33,52 @@ architectures:
   []
 concepts:
   - name: "constrained-deterministic-annealing"
-    description: "An annealing-based clustering algorithm used to decompose routing problems into depot-oriented and workload-balanced clusters."
+    description: "A deterministic annealing algorithm used for workload-balanced clustering in multi-vibrator routing."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:35:37Z"
-created_at: "2026-12-27T11:35:37Z"
+processed_at: "2026-12-28T13:59:53Z"
+created_at: "2026-12-28T13:59:53Z"
 ---
 
 # A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints
 
-**Authors**: Long Li, Chunxia Zhang, Shangyi Gao, Jiangshe Zhang, Yan Wang, Long Wu
+**Authors**: Long Li, Chunxia Zhang, Shangyi Gao, Jiangshe Zhang, Yan Wang, Long Wu, Long Wu
 **Date**: 2026-12-23
 **Paper ID**: [openalex:2612.38432](https://arxiv.org/abs/2612.38432)
 
 ## Summary
 
-This paper studies the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan. To address large-scale computational complexity, the authors propose a two-stage framework utilizing constrained deterministic annealing (CDA) for workload-balanced clustering in the first stage and Monte Carlo tree search (MCTS) combined with a TD-aware scheduling subproblem in the second stage. Experiments on field vibroseis acquisition datasets show that the framework outperforms expert-designed routes in both completion time and route length.
+This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition, formulating it as a mixed-integer linear programming model to minimize the makespan under spatial-temporal TD rule constraints. To tackle large-scale instances, the authors propose a two-stage optimization framework using a constrained deterministic annealing algorithm for workload-balanced clustering and Monte Carlo tree search combined with a TD-aware scheduling subproblem for route construction. Experiments on field datasets demonstrate that the proposed framework substantially outperforms expert-designed routes in both route length and completion time.
 
 ## Key Contributions
 
-- Formulated a mixed-integer linear programming (MILP) model for the multi-vibrator routing and activation-time scheduling problem to minimize makespan under TD rule constraints.
-- Developed a two-stage optimization framework combining constrained deterministic annealing (CDA) for workload-balanced clustering and Monte Carlo tree search (MCTS) for localized route construction.
-- Integrated a TD-aware activation-time scheduling subproblem within the MCTS reward function to guide route exploration effectively.
-- Demonstrated significant reductions in route length and completion time compared to expert-designed routes on field vibroseis acquisition datasets.
+- Formulates a mixed-integer linear programming model for the multi-vibrator routing and activation-time scheduling problem under TD rule constraints to minimize makespan.
+- Develops a two-stage optimization framework combining constrained deterministic annealing (CDA) for workload-balanced clustering and Monte Carlo tree search (MCTS) for route construction.
+- Introduces a TD-aware activation-time scheduling subproblem integrated into the MCTS reward function to guide route exploration under spatial-temporal constraints.
+- Demonstrates significant reductions in route length and completion time on field vibroseis acquisition datasets compared to expert-designed routes.
 
 ## Limitations
 
-Large-scale scenarios require specialized decomposition and search strategies, and performance depends on the tuning of the two-stage framework.
+Scalability in extremely large-scale seismic survey operations requires further investigation under dynamic field constraints.
 
 ## Key Concepts
 
-- [[constrained-deterministic-annealing]]: An annealing-based clustering algorithm used to decompose routing problems into depot-oriented and workload-balanced clusters.
+- [[constrained-deterministic-annealing]]: A deterministic annealing algorithm used for workload-balanced clustering in multi-vibrator routing.
 
 ## Archivist Review
 
-Applied strict standards for the knowledge vault: approved the core algorithmic concept of Constrained Deterministic Annealing for workload-balanced clustering in routing, while rejecting the open question as a routine request for learning-based heuristic variants without novel structural problem statements. No specific named public datasets were mentioned.
+Applied strict selectivity standards: Constrained Deterministic Annealing is approved as it is already present in the vault as a standalone concept. All other candidates were rejected as domain-specific subcomponents or routine future work suggestions.
 
 ### Approved Concepts
-- Constrained Deterministic Annealing: Serves as the clustering backbone in the first stage of the two-stage MCTS framework to decompose the multi-vibrator routing problem.
+- Constrained Deterministic Annealing: Provides a novel clustering mechanism for decomposing coupled routing and scheduling problems in vibroseis acquisition.
 
 ### Rejected Candidates
-- [open_question] Learning-Based Policies for Routing (`learning-based-policies-vibrator-routing`) - not_novel: This is a routine future work suggestion proposing to apply neural models or reinforcement learning to accelerate local route generation, which lacks specific methodological constraints or novel problem formulations.
+- [concept] TD-Aware Activation-Time Scheduling (`td-aware-activation-time-scheduling`) - paper_local: This is a paper-local scheduling subproblem evaluation tailored specifically to vibroseis TD rule constraints rather than a widely reusable general ML concept.
+- [open_question] Robustness under Irregular Layouts (`clustering-robustness-irregular-layouts`) - paper_local: Too specific to the spatial layout variations of vibroseis acquisition clustering rather than a broad foundational open problem.
+- [open_question] Learning-Based Dynamic Route Generation (`learning-based-policies-dynamic-scenarios`) - not_novel: A standard future work suggestion to apply neural heuristics to combinatorial solvers, already covered by broader learning-to-optimize directions.
 
 ## Links
 

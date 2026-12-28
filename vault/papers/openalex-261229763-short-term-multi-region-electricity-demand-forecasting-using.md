@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling"
-description: "The paper introduces the Recursive Multitask Network (Rec.MTR), a parameter-efficient architecture for multi-region, multi-horizon electricity demand forecasting that avoids negative transfer by employing weight-tied recursive blocks and feature-wise linear modulation conditioning instead of mixture-of-experts routing. Evaluated on five Australian NEM regions, a single Rec.MTR model reduces average test error by 52% compared to per-region baselines, while a deep ensemble version (DE-Rec.MTR) achieves top-tier accuracy and calibrated uncertainty estimates with minimal parameter overhead."
+description: "The paper introduces the Recursive Multitask Network (Rec.MTR) to address short-term, multi-region electricity demand forecasting without incurring negative transfer or requiring complex mixture-of-experts routing. By combining a shared LSTM encoder with weight-tied recursive blocks, gated residual updates, and feature-wise linear modulation conditioning, Rec.MTR captures shared spatial-temporal patterns across interconnected regions with high parameter efficiency. Evaluated on five Australian NEM regions, a single compact model substantially outperforms per-region baselines, while deep ensembling yields superior forecasting accuracy and calibrated uncertainty estimates."
 resource: "https://arxiv.org/abs/2612.29763"
 tags:
   - "time-series"
   - "demand-forecasting"
-timestamp: "2026-12-27T11:34:47Z"
+  - "machine-learning"
+timestamp: "2026-12-28T13:58:06Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,14 +30,14 @@ architectures:
   []
 concepts:
   - name: "recursive-multitask-network"
-    description: "A multitask neural network architecture that uses weight-tied recursive blocks and feature-wise linear modulation conditioning to forecast multi-region electricity demand without negative transfer."
+    description: "A parameter-efficient multitask network that uses weight-tied recursive blocks and feature-wise linear modulation to perform multi-region electricity demand forecasting without negative transfer."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:34:47Z"
-created_at: "2026-12-27T11:34:47Z"
+processed_at: "2026-12-28T13:58:06Z"
+created_at: "2026-12-28T13:58:06Z"
 ---
 
 # Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling
@@ -47,29 +48,29 @@ created_at: "2026-12-27T11:34:47Z"
 
 ## Summary
 
-The paper introduces the Recursive Multitask Network (Rec.MTR), a parameter-efficient architecture for multi-region, multi-horizon electricity demand forecasting that avoids negative transfer by employing weight-tied recursive blocks and feature-wise linear modulation conditioning instead of mixture-of-experts routing. Evaluated on five Australian NEM regions, a single Rec.MTR model reduces average test error by 52% compared to per-region baselines, while a deep ensemble version (DE-Rec.MTR) achieves top-tier accuracy and calibrated uncertainty estimates with minimal parameter overhead.
+The paper introduces the Recursive Multitask Network (Rec.MTR) to address short-term, multi-region electricity demand forecasting without incurring negative transfer or requiring complex mixture-of-experts routing. By combining a shared LSTM encoder with weight-tied recursive blocks, gated residual updates, and feature-wise linear modulation conditioning, Rec.MTR captures shared spatial-temporal patterns across interconnected regions with high parameter efficiency. Evaluated on five Australian NEM regions, a single compact model substantially outperforms per-region baselines, while deep ensembling yields superior forecasting accuracy and calibrated uncertainty estimates.
 
 ## Key Contributions
 
-- Introduced the Recursive Multitask Network (Rec.MTR) utilizing weight-tied recursive blocks and gated residual updates to perform multi-region, multi-horizon electricity demand forecasting without negative transfer.
-- Achieved a 52% reduction in average test error compared to per-region baselines on five Australian NEM regions using a single lightweight model of approximately 17,500 parameters.
-- Demonstrated that deep ensembling (DE-Rec.MTR with N=5) attains superior accuracy across all forecast horizons and region-horizon settings while providing calibrated uncertainty estimates.
-- Confirmed strictly positive transfer across all twenty region-horizon cells through per-region transfer analysis, outperforming standard multitask backbones that suffer from negative transfer.
+- Introduces the Recursive Multitask Network (Rec.MTR), which replaces expert routing with weight-tied recursive blocks and gated residual updates to prevent negative transfer across regions.
+- Employs feature-wise linear modulation conditioning alongside dedicated prediction heads for each region to capture shared patterns while maintaining region-specific accuracy.
+- Achieves a 52% reduction in average test error compared to per-region baselines on five Australian NEM regions over three months of half-hourly data with a single model of approximately 17,500 parameters.
+- Demonstrates that deep ensembling of five models (DE-Rec.MTR) achieves the lowest error across all four forecast horizons and in 16 of 20 region-horizon settings while providing calibrated uncertainty estimates with a total parameter count comparable to single-region models.
 
 ## Limitations
 
-Evaluated specifically on electricity demand forecasting across five Australian NEM regions; scalability to larger regional grids remains to be explored.
+Evaluated specifically on five Australian NEM regions; generalization to other power grids with different scale and volatility characteristics remains to be explored.
 
 ## Key Concepts
 
-- [[recursive-multitask-network]]: A multitask neural network architecture that uses weight-tied recursive blocks and feature-wise linear modulation conditioning to forecast multi-region electricity demand without negative transfer.
+- [[recursive-multitask-network]]: A parameter-efficient multitask network that uses weight-tied recursive blocks and feature-wise linear modulation to perform multi-region electricity demand forecasting without negative transfer.
 
 ## Archivist Review
 
-Approved the core concept 'recursive-multitask-network' as it is already present in the vault and represents a distinct architectural approach for multi-region forecasting. No new open questions or datasets met the rigorous standards for permanent vault notes.
+The concept 'recursive-multitask-network' is already present in the existing vault, so it was approved and linked via its canonical slug. No datasets or open questions met the strict standalone criteria.
 
 ### Approved Concepts
-- Recursive Multitask Network: Rec.MTR replaces traditional expert routing with weight-tied recursive blocks and gated residual updates to capture shared patterns across interconnected regions without negative transfer.
+- Recursive Multitask Network: It replaces expert routing with weight-tied recursive blocks and gated residual updates to prevent negative transfer in multi-region demand forecasting.
 
 ## Links
 
