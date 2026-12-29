@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures"
-description: "This chapter establishes a unified framework for understanding supply chain disruptions by contrasting them with general uncertainty, classifying their origins across natural, geopolitical, technological, and market dimensions, and analyzing their vertical and horizontal network propagation. As its central contribution, the paper reviews operations research metrics for assessing supply chain resilience—including time-to-recovery, performance loss, and resilience indices—and evaluates whether disruption measurement and resilience assessment are analytically distinct."
+description: "This paper provides a comprehensive conceptual and methodological framework for understanding supply chain disruptions, distinguishing them from general supply chain uncertainty. It classifies disruption origins, analyzes the propagation of consequences across networks (the ripple effect), and critically reviews formal operations research metrics used to quantify supply chain resilience such as time-to-recovery and performance loss."
 resource: "https://arxiv.org/abs/2612.38529"
 tags:
   - "logistics"
-  - "routing-solver"
-  - "stochastic-demands"
-timestamp: "2026-12-27T11:34:23Z"
+  - "inventory-management"
+  - "network-analysis"
+timestamp: "2026-12-29T13:14:48Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -25,16 +25,14 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "supply-chain-disruption-assessment"
-    description: "A unified framework and formal operational research formulations for assessing supply chain disruptions, resilience indices, and recovery targets."
+  []
 datasets:
   []
 open_questions:
-  - name: "standardizing-supply-chain-resilience-metrics"
-    description: "Develop and standardize resilience metrics across studies to enable valid cross-context and cross-industry comparisons."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-27T11:34:23Z"
-created_at: "2026-12-27T11:34:23Z"
+processed_at: "2026-12-29T13:14:48Z"
+created_at: "2026-12-29T13:14:48Z"
 ---
 
 # Disruptions in Supply Chains: Definition, Origins, and Assessment Measures
@@ -45,40 +43,22 @@ created_at: "2026-12-27T11:34:23Z"
 
 ## Summary
 
-This chapter establishes a unified framework for understanding supply chain disruptions by contrasting them with general uncertainty, classifying their origins across natural, geopolitical, technological, and market dimensions, and analyzing their vertical and horizontal network propagation. As its central contribution, the paper reviews operations research metrics for assessing supply chain resilience—including time-to-recovery, performance loss, and resilience indices—and evaluates whether disruption measurement and resilience assessment are analytically distinct.
+This paper provides a comprehensive conceptual and methodological framework for understanding supply chain disruptions, distinguishing them from general supply chain uncertainty. It classifies disruption origins, analyzes the propagation of consequences across networks (the ripple effect), and critically reviews formal operations research metrics used to quantify supply chain resilience such as time-to-recovery and performance loss.
 
 ## Key Contributions
 
-- Develops a unified conceptual perspective of supply chain disruptions differentiated from supply chain uncertainty.
-- Classifies disruption origins spanning natural disasters, geopolitical shocks, technological failures, and supplier/demand vulnerabilities.
-- Analyzes disruption consequences by distinguishing vertical impact depth at a disrupted node from horizontal network propagation (the ripple effect).
-- Presents formal operations research formulations of time-to-recovery, performance loss, and resilience indices to assess supply chain resilience.
+- Develops a unified conceptual perspective on supply chain disruptions, differentiating disruptions from supply chain uncertainty.
+- Classifies disruptions by origin into natural disasters, geopolitical and regulatory shocks, technological failures, supplier vulnerabilities, and demand volatility.
+- Analyzes disruption consequences by separating vertical impact depth at a node from the horizontal network-wide ripple effect.
+- Presents formal operations research formulations for resilience assessment metrics, including time-to-recovery, performance loss, and resilience indices.
 
 ## Limitations
 
-The abstract outlines a conceptual and analytical framework based on existing literature and case illustrations without reporting empirical validation results on a new benchmark dataset.
-
-## Open Questions & Future Work
-
-- [[standardizing-supply-chain-resilience-metrics]]
-
-## Key Concepts
-
-- [[supply-chain-disruption-assessment]]: A unified framework and formal operational research formulations for assessing supply chain disruptions, resilience indices, and recovery targets.
+The chapter focuses on conceptual synthesis and methodological review rather than introducing a new empirical technique or computational algorithm.
 
 ## Archivist Review
 
-Approved the foundational concept of supply chain disruption assessment and one critical open question on metric standardization. Rejected auxiliary open questions that duplicate existing vault themes or address tangential sustainability concerns.
-
-### Approved Concepts
-- Supply Chain Disruption Assessment: Presents formal operations research formulations of time-to-recovery, performance loss, and resilience indices for supply chain disruptions.
-
-### Approved Open Questions
-- Standardizing Supply Chain Resilience Metrics: Without standardized metrics, quantitative findings on supply chain resilience remain fragmented and difficult to compare or operationalize broadly.
-
-### Rejected Candidates
-- [open_question] Unified Structural and Performance Indices (`unified-structural-performance-resilience-indices`) - duplicate_existing: Substantially overlaps with existing standardization and resilience metric questions in the supply chain domain.
-- [open_question] Coupling Resilience with Sustainability (`coupling-resilience-with-sustainability`) - low_impact: Too broad and tangential to core algorithmic or ML decision-making models in the vault.
+No concepts or datasets met the strict reuse and specificity criteria for vault entries.
 
 ## Links
 

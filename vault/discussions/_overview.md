@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_16 notes. Highlights: Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi; Today’s batch of papers showcases a vibrant intersection between **Operations Research (OR)**, **Machine Learning (ML)**_
+_17 notes. Highlights: The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and ; Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi_
 
 ### Week 2026-W53
-_1 notes. Highlights: Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi_
+_2 notes. Highlights: The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and ; Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi_
 
+- [2026-12-29](/discussions/daily/2026-12-29) — The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and 
 - [2026-12-28](/discussions/daily/2026-12-28) — Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi
 
 ### Week 2026-W52

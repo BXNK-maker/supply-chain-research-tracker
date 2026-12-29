@@ -4,13 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces"
-description: "This paper investigates the non-asymptotic statistical rates of distributional temporal difference (TD) learning for policy evaluation. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), proving minimax-optimal sample complexity bounds under generative and Markovian data-generating processes using variance-reduction techniques. To establish these sharp statistical rates, the authors introduce a novel Freedman's inequality in Hilbert spaces that is of independent interest for infinite-dimensional online learning."
+description: "This paper establishes finite-sample guarantees and sample complexity bounds for distributional temporal difference learning in tabular Markov decision processes. Under a fixed-distribution generative model, the derived sample complexity matches theoretical lower bounds up to logarithmic factors. To achieve this, the authors develop a novel Freedman's concentration inequality in infinite-dimensional Hilbert spaces and extend the analysis to Markovian sampling with variance-reduced algorithms. Numerical experiments on inventory management validate the theoretical convergence rates."
 resource: "https://arxiv.org/abs/2403.05811"
 tags:
   - "reinforcement-learning"
-  - "stochastic-demands"
-  - "time-series"
-timestamp: "2026-12-03T04:32:06Z"
+  - "inventory-management"
+timestamp: "2026-12-29T13:16:40Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -19,7 +18,7 @@ author:
   - literal: "Zhihua Zhang"
 issued:
   date-parts:
-    - [2026, 11, 20]
+    - [2026, 12, 28]
 
 # Domain-specific custom fields
 paper_id: "2403.05811"
@@ -28,51 +27,50 @@ architectures:
   []
 concepts:
   - name: "freedmans-inequality-in-hilbert-spaces"
-    description: "A novel concentration inequality for martingales in Hilbert spaces used to derive sharp non-asymptotic bounds for distributional reinforcement learning."
+    description: "An extension of Freedman's classical concentration inequality to infinite-dimensional Hilbert spaces."
 datasets:
   []
 open_questions:
-  - name: "vanilla-distributional-td-markovian-complexity"
-    description: "Determine whether vanilla (non-variance-reduced) distributional temporal difference learning in the Markovian setting can achieve tight sample complexity bounds matching variance-reduced variants."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-03T04:32:06Z"
-created_at: "2026-12-03T04:32:06Z"
+processed_at: "2026-12-29T13:16:40Z"
+created_at: "2026-12-29T13:16:40Z"
 ---
 
 # Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces
 
 **Authors**: Peng Ling Yang, Liangyu Zhang, Zhihua Zhang
-**Date**: 2026-11-20
+**Date**: 2026-12-28
 **Paper ID**: [openalex:2403.05811](https://arxiv.org/abs/2403.05811)
 
 ## Summary
 
-This paper investigates the non-asymptotic statistical rates of distributional temporal difference (TD) learning for policy evaluation. The authors propose non-parametric distributional TD learning (NTD) and categorical distributional TD learning (CTD), proving minimax-optimal sample complexity bounds under generative and Markovian data-generating processes using variance-reduction techniques. To establish these sharp statistical rates, the authors introduce a novel Freedman's inequality in Hilbert spaces that is of independent interest for infinite-dimensional online learning.
+This paper establishes finite-sample guarantees and sample complexity bounds for distributional temporal difference learning in tabular Markov decision processes. Under a fixed-distribution generative model, the derived sample complexity matches theoretical lower bounds up to logarithmic factors. To achieve this, the authors develop a novel Freedman's concentration inequality in infinite-dimensional Hilbert spaces and extend the analysis to Markovian sampling with variance-reduced algorithms. Numerical experiments on inventory management validate the theoretical convergence rates.
 
 ## Key Contributions
 
-- Proposed non-parametric distributional TD learning (NTD) and established a minimax-optimal sample complexity bound of Õ(ε^-2 μ_min^-1 (1-γ)^-3) under a generative model measured in the supremum 1-Wasserstein distance.
-- Extended non-asymptotic convergence bounds to categorical distributional TD learning (CTD).
-- Developed variance-reduced variants of NTD and CTD under a Markovian data-generating process achieving state-of-the-art statistical results matching classic policy evaluation.
-- Established a novel Freedman’s inequality in Hilbert spaces to derive sharp statistical rates, providing a tool of independent interest for infinite-dimensional online learning.
+- Established finite-sample guarantees for distributional temporal difference learning in tabular Markov decision processes under a fixed-distribution generative model.
+- Derived sample complexity bounds that match theoretical lower bounds up to logarithmic factors.
+- Extended Freedman's concentration inequality to infinite-dimensional Hilbert spaces for analyzing stochastic approximation in distributional RL.
+- Developed variance-reduced algorithms for data collected along Markovian trajectories.
 
-## Open Questions & Future Work
+## Limitations
 
-- [[vanilla-distributional-td-markovian-complexity]]
+Not explicitly detailed in the abstract.
 
 ## Key Concepts
 
-- [[freedmans-inequality-in-hilbert-spaces]]: A novel concentration inequality for martingales in Hilbert spaces used to derive sharp non-asymptotic bounds for distributional reinforcement learning.
+- [[freedmans-inequality-in-hilbert-spaces]]: An extension of Freedman's classical concentration inequality to infinite-dimensional Hilbert spaces.
 
 ## Archivist Review
 
-Approved the novel Freedman's inequality in Hilbert spaces as a valuable theoretical concept for infinite-dimensional online learning and the open question regarding vanilla distributional TD sample complexity under Markovian sampling. Rejections were unnecessary as no other candidates were present.
+Freedmans inequality in Hilbert spaces is approved because it is a distinct, highly reusable mathematical tool for infinite-dimensional concentration. Distributional temporal difference learning is rejected as too broad/foundational. No open questions or datasets met the strict novelty and non-duplication standard.
 
 ### Approved Concepts
-- Freedman’s Inequality in Hilbert Spaces: Crucial technical tool established to prove sharp statistical rates for infinite-dimensional online learning and distributional TD learning.
+- Freedman's Inequality in Hilbert Spaces: Provides a novel infinite-dimensional extension of Freedman's concentration inequality critical for analyzing Hilbert space operators.
 
-### Approved Open Questions
-- Vanilla Distributional TD Sample Complexity: Resolving this question would clarify whether variance reduction is fundamentally necessary to attain optimal sample complexity bounds for distributional TD learning under Markovian sampling.
+### Rejected Candidates
+- [concept] Distributional Temporal Difference Learning (`distributional-temporal-difference-learning`) - not_reusable: Too broad and foundational as a subfield term rather than a distinct reusable method.
 
 ## Links
 
