@@ -4,18 +4,22 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces"
-description: "This paper establishes statistical efficiency and sample complexity bounds for distributional temporal difference learning in tabular Markov decision processes, showing that algorithms achieve near-optimal data efficiency under generative and Markovian sampling models. A core theoretical contribution is a novel Freedman's inequality generalized to Hilbert spaces, enabling sharp infinite-dimensional concentration analysis. Numerical experiments on inventory management validate the theoretical convergence rates."
+description: "This paper establishes finite-sample guarantees and sample complexity lower-bound matches for distributional temporal difference learning in tabular Markov decision processes under generative models and Markovian trajectories. The authors introduce variance-reduced algorithms and develop a novel Freedman's inequality in Hilbert spaces to handle infinite-dimensional concentration bounds. Numerical experiments on inventory management validate the theoretical convergence rates."
 resource: "https://arxiv.org/abs/2403.05811"
 tags:
   - "reinforcement-learning"
   - "inventory-management"
-timestamp: "2026-12-30T12:33:56Z"
+  - "stochastic-demands"
+timestamp: "2026-12-31T12:53:16Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
   - literal: "Peng Ling Yang"
   - literal: "Liangyu Zhang"
   - literal: "Zhihua Zhang"
+  - literal: "Peng"
+  - literal: "Zhang"
+  - literal: "Zhang"
 issued:
   date-parts:
     - [2026, 12, 28]
@@ -26,44 +30,63 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
+  - name: "distributional-temporal-difference-learning"
+    description: "Temporal difference learning methods that estimate the full return distribution rather than expected values."
   - name: "freedmans-inequality-in-hilbert-spaces"
-    description: "An extension of the classical Freedman’s concentration inequality to infinite-dimensional Hilbert spaces."
+    description: "An extension of classical Freedman concentration inequality to infinite-dimensional Hilbert spaces."
 datasets:
   []
 open_questions:
-  []
+  - name: "freedmans-inequality-hilbert-spaces"
+    description: "Investigate and establish tighter concentration bounds and generalizations of Freedman’s inequality specifically tailored for infinite-dimensional Hilbert spaces and more complex online learning settings."
+  - name: "vanilla-distributional-td-markovian"
+    description: "Determine whether vanilla (non-variance-reduced) distributional temporal difference learning algorithms in the Markovian setting can achieve the same optimal sample complexity bounds as their variance-reduced counterparts."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-30T12:33:56Z"
-created_at: "2026-12-30T12:33:56Z"
+processed_at: "2026-12-31T12:53:16Z"
+created_at: "2026-12-31T12:53:16Z"
 ---
 
 # Statistical Efficiency of Distributional Temporal Difference Learning and Freedman’s Inequality in Hilbert Spaces
 
-**Authors**: Peng Ling Yang, Liangyu Zhang, Zhihua Zhang
+**Authors**: Peng Ling Yang, Liangyu Zhang, Zhihua Zhang, Peng, Zhang, Zhang
 **Date**: 2026-12-28
 **Paper ID**: [openalex:2403.05811](https://arxiv.org/abs/2403.05811)
 
 ## Summary
 
-This paper establishes statistical efficiency and sample complexity bounds for distributional temporal difference learning in tabular Markov decision processes, showing that algorithms achieve near-optimal data efficiency under generative and Markovian sampling models. A core theoretical contribution is a novel Freedman's inequality generalized to Hilbert spaces, enabling sharp infinite-dimensional concentration analysis. Numerical experiments on inventory management validate the theoretical convergence rates.
+This paper establishes finite-sample guarantees and sample complexity lower-bound matches for distributional temporal difference learning in tabular Markov decision processes under generative models and Markovian trajectories. The authors introduce variance-reduced algorithms and develop a novel Freedman's inequality in Hilbert spaces to handle infinite-dimensional concentration bounds. Numerical experiments on inventory management validate the theoretical convergence rates.
 
 ## Key Contributions
 
-- Established finite-sample guarantees for distributional temporal difference learning in tabular Markov decision processes under a fixed-distribution generative model.
-- Derived sample complexity bounds that match theoretical lower bounds up to logarithmic factors.
-- Developed variance-reduced algorithms for data collected along a Markovian trajectory.
-- Introduced a new Freedman’s inequality in Hilbert spaces extending classical concentration tools to infinite-dimensional settings.
+- Established finite-sample guarantees for distributional temporal difference learning in tabular Markov decision processes matching theoretical lower bounds up to logarithmic factors under a fixed-distribution generative model.
+- Analyzed sample efficiency and developed variance-reduced algorithms for data collected along Markovian trajectories.
+- Derived a novel Freedman's inequality in Hilbert spaces, extending classical concentration tools to infinite-dimensional settings.
+
+## Limitations
+
+Evaluated on tabular MDPs and inventory management numerical experiments, but specific scaling bounds for complex function approximation remain for future work.
+
+## Open Questions & Future Work
+
+- [[freedmans-inequality-hilbert-spaces]]
+- [[vanilla-distributional-td-markovian]]
 
 ## Key Concepts
 
-- [[freedmans-inequality-in-hilbert-spaces]]: An extension of the classical Freedman’s concentration inequality to infinite-dimensional Hilbert spaces.
+- [[distributional-temporal-difference-learning]]: Temporal difference learning methods that estimate the full return distribution rather than expected values.
+- [[freedmans-inequality-in-hilbert-spaces]]: An extension of classical Freedman concentration inequality to infinite-dimensional Hilbert spaces.
 
 ## Archivist Review
 
-Approved 'Freedmans-inequality-in-hilbert-spaces' since it is already present in the vault and represents a fundamental theoretical contribution reusable across infinite-dimensional concentration analysis.
+Approved two key methodological concepts and two open questions that directly capture the theoretical advances and open problems regarding concentration inequalities and distributional temporal difference learning in Hilbert spaces.
 
 ### Approved Concepts
-- Freedman's Inequality in Hilbert Spaces: Extends a classical concentration inequality to infinite-dimensional Hilbert spaces, serving as a core theoretical tool for analyzing distributional temporal difference learning.
+- Distributional Temporal Difference Learning: Central methodological subject of the paper's finite-sample analysis and lower-bound matching.
+- Freedman's Inequality in Hilbert Spaces: Novel technical concentration inequality developed and applied to infinite-dimensional settings.
+
+### Approved Open Questions
+- Freedman’s Inequality in Hilbert Spaces: Freedman's inequality in Hilbert spaces is the core technical tool enabling sharp non-asymptotic analysis of distributional temporal difference learning and various other infinite-dimensional online algorithms.
+- Vanilla Distributional TD in Markovian Settings: We wonder if it is possible that the vanilla (instead of variance-reduced) distributional TD in the Markovian setting could achieve such a tight sample complexity bound. We leave this question for future work.
 
 ## Links
 

@@ -4,13 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities"
-description: "This paper examines last-mile delivery robot (LMDR) design through the lens of universal design principles using four exploratory focus groups with participants of diverse abilities. Through reflexive thematic analysis, the authors identify seven themes regarding pedestrian-robot encounters and propose eight actionable design recommendations. The findings highlight how current sidewalk robots disproportionately burden bystanders and fail to account for accessibility needs on shared pedestrian infrastructure."
+description: "Last-mile delivery robots share pedestrian sidewalks yet currently assume unimpaired sensory and mobility capabilities. This exploratory study uses focus groups with participants of diverse abilities and the universal design framework to examine robot-pedestrian interactions. The findings reveal specific strains in applying universal design to non-consenting sidewalk bystanders and yield eight concrete design recommendations for inclusive robot deployment."
 resource: "https://arxiv.org/abs/2612.35364"
 tags:
-  - "autonomous-delivery"
   - "last-mile-delivery"
   - "robotics"
-timestamp: "2026-12-30T12:32:29Z"
+  - "privacy-preserving"
+timestamp: "2026-12-31T12:51:44Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -32,8 +32,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-30T12:32:29Z"
-created_at: "2026-12-30T12:32:29Z"
+processed_at: "2026-12-31T12:51:44Z"
+created_at: "2026-12-31T12:51:44Z"
 ---
 
 # Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities
@@ -44,17 +44,25 @@ created_at: "2026-12-30T12:32:29Z"
 
 ## Summary
 
-This paper examines last-mile delivery robot (LMDR) design through the lens of universal design principles using four exploratory focus groups with participants of diverse abilities. Through reflexive thematic analysis, the authors identify seven themes regarding pedestrian-robot encounters and propose eight actionable design recommendations. The findings highlight how current sidewalk robots disproportionately burden bystanders and fail to account for accessibility needs on shared pedestrian infrastructure.
+Last-mile delivery robots share pedestrian sidewalks yet currently assume unimpaired sensory and mobility capabilities. This exploratory study uses focus groups with participants of diverse abilities and the universal design framework to examine robot-pedestrian interactions. The findings reveal specific strains in applying universal design to non-consenting sidewalk bystanders and yield eight concrete design recommendations for inclusive robot deployment.
 
 ## Key Contributions
 
-- Conducted four exploratory online focus groups with 14 participants of diverse abilities examining last-mile delivery robot design through the lens of universal design.
-- Identified seven themes using reflexive thematic analysis spanning how participants read robot cues, the burden pushed onto pedestrians, and desired communication.
-- Contributed eight concrete design recommendations tied to empirical evidence for last-mile delivery robot designers, operators, and municipalities.
+- Explored last-mile delivery robot (LMDR) design through the lens of universal design using four online focus groups with 14 participants of diverse abilities.
+- Identified seven themes regarding how participants read robot cues, the burden placed on pedestrians, and desired communication modalities.
+- Found that four universal design principles hold for LMDRs while three strain due to bystander consent and disclosure dynamics.
+- Proposed eight evidence-backed design recommendations for LMDR designers, operators, and municipal regulators.
 
 ## Limitations
 
-The sample size is small, weighted toward blind and low-vision participants, and lacks d/Deaf participants, restricting findings to an exploratory scope.
+The sample size is small, exploratory, weighted toward blind and low-vision participants, and lacks d/Deaf participants.
+
+## Archivist Review
+
+The submitted paper focuses on an exploratory human-robot interaction study using universal design principles for last-mile delivery robots. No concepts or open questions met the rigorous standard for permanent knowledge vault inclusion, as the proposed open question is primarily a call for empirical field testing rather than a reusable machine learning or algorithmic bottleneck.
+
+### Rejected Candidates
+- [open_question] In-Situ Evaluation of Delivery Robot Accessibility (`in-situ-evaluation-lmdr-accessibility`) - low_impact: This open question is primarily a call for more empirical field studies and deployment testing rather than a fundamental theoretical or algorithmic bottleneck.
 
 ## Links
 

@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "An FTTE-LGBM-RL Model for Irregular Electricity Price Forecasting"
-description: "This paper proposes an FTTE-LGBM-RL hybrid model to address the challenges of irregular electricity price forecasting, which exhibits weak periodicity and sudden spikes. The approach integrates feature representation learning via FTTE, base forecasting via LightGBM, and error correction components. Experimental results show that combining feature layer selection, weighting, and linear residual correction significantly reduces prediction errors compared to baseline models."
+description: "This study proposes an FTTE-LGBM-RL model designed to tackle the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework combines feature representation learning via FTTE, base forecasting using LGBM, and residual error adjustment through a reinforcement learning or residual correction component. Experimental evaluations demonstrate that linear residual correction effectively improves forecasting accuracy by significantly reducing standard error metrics compared to initial price forecasts."
 resource: "https://arxiv.org/abs/2612.41735"
 tags:
   - "demand-forecasting"
   - "time-series"
-timestamp: "2026-12-30T12:37:22Z"
+timestamp: "2026-12-31T12:55:06Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -34,8 +34,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-30T12:37:22Z"
-created_at: "2026-12-30T12:37:22Z"
+processed_at: "2026-12-31T12:55:06Z"
+created_at: "2026-12-31T12:55:06Z"
 ---
 
 # An FTTE-LGBM-RL Model for Irregular Electricity Price Forecasting
@@ -46,17 +46,13 @@ created_at: "2026-12-30T12:37:22Z"
 
 ## Summary
 
-This paper proposes an FTTE-LGBM-RL hybrid model to address the challenges of irregular electricity price forecasting, which exhibits weak periodicity and sudden spikes. The approach integrates feature representation learning via FTTE, base forecasting via LightGBM, and error correction components. Experimental results show that combining feature layer selection, weighting, and linear residual correction significantly reduces prediction errors compared to baseline models.
+This study proposes an FTTE-LGBM-RL model designed to tackle the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework combines feature representation learning via FTTE, base forecasting using LGBM, and residual error adjustment through a reinforcement learning or residual correction component. Experimental evaluations demonstrate that linear residual correction effectively improves forecasting accuracy by significantly reducing standard error metrics compared to initial price forecasts.
 
 ## Key Contributions
 
-- Proposed an FTTE-LGBM-RL integrated framework for irregular electricity price forecasting characterized by weak periodicity and sudden price spikes.
-- Combined multi-layer feature representation with LightGBM base forecasting and reinforcement learning / residual correction mechanisms.
-- Demonstrated through experiments that linear residual correction on top of feature-fused price and demand models reduces MSE, RMSE, and MAE by 4.03%, 2.03%, and 16.36%, respectively.
-
-## Limitations
-
-Evaluated primarily on specific irregular electricity pricing and demand datasets; requires careful tuning of layer weighting and residual correction configurations.
+- Proposes an FTTE-LGBM-RL model integrating feature representation, base forecasting, and residual correction for irregular electricity price forecasting.
+- Demonstrates that linear residual correction on top of the FTTE and LGBM framework reduces MSE, RMSE, and MAE by approximately 4.03%, 2.03%, and 16.36%, while increasing R2 by about 1.24%.
+- Evaluates feature layer selection, feature fusion, feature weighting, and various residual correction methods to identify optimal configurations for electricity price and demand forecasting.
 
 ## Links
 

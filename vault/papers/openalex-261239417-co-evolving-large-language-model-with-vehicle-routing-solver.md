@@ -4,15 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search"
-description: "This paper introduces EvoHGS, an LLM-guided evolutionary framework designed to automatically generate, evaluate, and refine search operators for Hybrid Genetic Search (HGS) applied to vehicle routing problems. By leveraging reinforcement learning feedback from downstream search dynamics, the framework co-evolves the large language model to produce better-adapted operators. Experiments demonstrate that EvoHGS consistently outperforms traditional HGS baselines and exhibits promising zero-shot generalization to unseen problem variants."
+description: "This paper introduces EvoHGS, a large language model-guided evolutionary framework designed to automatically improve Hybrid Genetic Search operators for vehicle routing problems. By integrating LLM-based heuristic generation with evolutionary search and reinforcement learning feedback, EvoHGS iteratively refines search operators to better match solver dynamics. Experiments demonstrate that EvoHGS outperforms standard HGS baselines and generalizes well to larger instances and unseen routing problem variants."
 resource: "https://arxiv.org/abs/2612.39417"
 tags:
-  - "combinatorial-optimization"
   - "vehicle-routing-problem"
-  - "reinforcement-learning"
   - "operations-research"
   - "evolutionary-algorithms"
-timestamp: "2026-12-30T12:29:03Z"
+  - "reinforcement-learning"
+timestamp: "2026-12-31T12:50:37Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -36,14 +35,14 @@ architectures:
   []
 concepts:
   - name: "evohgs"
-    description: "An LLM-guided evolutionary framework that automatically generates and refines search operators for hybrid genetic search in vehicle routing problems."
+    description: "An LLM-guided evolutionary framework that automatically designs and refines search operators for Hybrid Genetic Search across vehicle routing problem variants."
 datasets:
   []
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-30T12:29:03Z"
-created_at: "2026-12-30T12:29:03Z"
+processed_at: "2026-12-31T12:50:37Z"
+created_at: "2026-12-31T12:50:37Z"
 ---
 
 # Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search
@@ -54,24 +53,31 @@ created_at: "2026-12-30T12:29:03Z"
 
 ## Summary
 
-This paper introduces EvoHGS, an LLM-guided evolutionary framework designed to automatically generate, evaluate, and refine search operators for Hybrid Genetic Search (HGS) applied to vehicle routing problems. By leveraging reinforcement learning feedback from downstream search dynamics, the framework co-evolves the large language model to produce better-adapted operators. Experiments demonstrate that EvoHGS consistently outperforms traditional HGS baselines and exhibits promising zero-shot generalization to unseen problem variants.
+This paper introduces EvoHGS, a large language model-guided evolutionary framework designed to automatically improve Hybrid Genetic Search operators for vehicle routing problems. By integrating LLM-based heuristic generation with evolutionary search and reinforcement learning feedback, EvoHGS iteratively refines search operators to better match solver dynamics. Experiments demonstrate that EvoHGS outperforms standard HGS baselines and generalizes well to larger instances and unseen routing problem variants.
 
 ## Key Contributions
 
-- Proposed EvoHGS, an LLM-guided evolutionary framework that automates the design of search operators for Hybrid Genetic Search (HGS) across multiple vehicle routing problem variants.
-- Integrated iterative reinforcement learning based on downstream search feedback to finetune the LLM and progressively adapt generated operators to HGS search dynamics.
-- Demonstrated consistent performance improvements over the original HGS baseline at evolution scale, competitive generalization to larger problem instances, and zero-shot transferability to unseen VRP variants.
+- Proposes EvoHGS, an LLM-guided evolutionary framework that automatically generates, evaluates, and refines Hybrid Genetic Search operators across vehicle routing problem variants.
+- Integrates reinforcement learning feedback collected during evolutionary search to finetune the LLM and align generation with downstream solver performance.
+- Demonstrates consistent outperformance over the standard HGS baseline, competitive performance on larger problem instances, and zero-shot generalization to unseen VRP variants.
+
+## Limitations
+
+Performance scaling when applied to significantly larger instances compared to the evolution scale requires further study.
 
 ## Key Concepts
 
-- [[evohgs]]: An LLM-guided evolutionary framework that automatically generates and refines search operators for hybrid genetic search in vehicle routing problems.
+- [[evohgs]]: An LLM-guided evolutionary framework that automatically designs and refines search operators for Hybrid Genetic Search across vehicle routing problem variants.
 
 ## Archivist Review
 
-Approved the core framework concept 'EvoHGS' as it represents a novel and reusable co-evolutionary reinforcement learning approach for optimizing combinatorial metaheuristics. No open questions or datasets met the strict vault standards.
+The concept 'evohgs' is approved as it represents a distinct and reusable co-evolutionary framework combining LLMs with metaheuristic hybrid genetic search. The proposed open question is rejected as a paper-local extension of the framework's search components. No standalone datasets are named.
 
 ### Approved Concepts
-- EvoHGS: EvoHGS is the primary methodological contribution of the paper, introducing a co-evolving framework for large language models and vehicle routing solvers.
+- EvoHGS: EvoHGS is the central framework introduced by the paper, combining LLM-based heuristic generation with evolutionary search and reinforcement learning feedback.
+
+### Rejected Candidates
+- [open_question] Jointly Evolving Multiple HGS Operators (`joint-evolution-multiple-hgs-operators`) - low_impact: This open question is a routine request for extending an operator-evolution framework to multiple interacting operators and lacks sufficient standalone theoretical depth across general ML.
 
 ## Links
 

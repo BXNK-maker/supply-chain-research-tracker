@@ -4,13 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers"
-description: "The paper introduces CEMM, a framework that uses Large Language Models to co-evolve merging algorithms and source models for multi-task Vehicle Routing Problems, addressing the tradeoff between specialization and generalization in Neural Combinatorial Optimization. By combining LLM-generated merging programs with a dual-role population mechanism, CEMM successfully synthesizes unified generalist models without retraining while preserving task-specific capabilities. Experiments across five representative VRP variants show that CEMM outperforms existing multi-task learning and model-merging baselines."
+description: "Neural Combinatorial Optimization for multi-task Vehicle Routing Problems often struggles with negative transfer between specialization and generalization. To address this, the authors propose Large Language Model-Empowered Co-Evolutionary Model Merging (CEMM), a framework that co-evolves merging algorithms and source models. Experiments across five VRP variants and two backbones show that CEMM outperforms traditional multi-task learning and existing model-merging baselines."
 resource: "https://arxiv.org/abs/2612.43551"
 tags:
   - "vehicle-routing-problem"
-  - "machine-learning"
+  - "neural-routing-solver"
   - "operations-research"
-timestamp: "2026-12-30T12:28:26Z"
+  - "machine-learning"
+timestamp: "2026-12-31T12:50:29Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,15 +32,14 @@ architectures:
   []
 concepts:
   - name: "co-evolutionary-model-merging"
-    description: "A framework that jointly co-evolves merging algorithms and source models using LLMs and dual-role populations for neural vehicle routing solvers."
+    description: "A framework that co-evolves merging algorithms and source models using LLMs and task-wise marginal contributions to balance specialization and generalization in neural vehicle routing solvers."
 datasets:
   []
 open_questions:
-  - name: "efficient-llm-operators-for-model-merging"
-    description: "Investigate more efficient LLM-driven operators and search strategies to reduce the computational overhead and carbon emissions associated with the offline evolutionary process of discovering model merging algorithms."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-30T12:28:26Z"
-created_at: "2026-12-30T12:28:26Z"
+processed_at: "2026-12-31T12:50:29Z"
+created_at: "2026-12-31T12:50:29Z"
 ---
 
 # Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers
@@ -50,32 +50,27 @@ created_at: "2026-12-30T12:28:26Z"
 
 ## Summary
 
-The paper introduces CEMM, a framework that uses Large Language Models to co-evolve merging algorithms and source models for multi-task Vehicle Routing Problems, addressing the tradeoff between specialization and generalization in Neural Combinatorial Optimization. By combining LLM-generated merging programs with a dual-role population mechanism, CEMM successfully synthesizes unified generalist models without retraining while preserving task-specific capabilities. Experiments across five representative VRP variants show that CEMM outperforms existing multi-task learning and model-merging baselines.
+Neural Combinatorial Optimization for multi-task Vehicle Routing Problems often struggles with negative transfer between specialization and generalization. To address this, the authors propose Large Language Model-Empowered Co-Evolutionary Model Merging (CEMM), a framework that co-evolves merging algorithms and source models. Experiments across five VRP variants and two backbones show that CEMM outperforms traditional multi-task learning and existing model-merging baselines.
 
 ## Key Contributions
 
-- Proposes Large Language Model-Empowered Co-Evolutionary Model Merging (CEMM) to co-evolve merging algorithms and source models for multi-task Neural Combinatorial Optimization.
-- Employs LLMs to generate merging programs tailored to evolving perturbation-sensitive NCO models, selected via task-wise marginal contributions.
-- Maintains a dual-role population using task-wise NCO objectives to preserve specialized capabilities while continuously improving generalist performance.
-- Demonstrates superior performance over multi-task learning, model-merging baselines, and task-specific experts across five VRP variants and two NCO backbones.
-
-## Open Questions & Future Work
-
-- [[efficient-llm-operators-for-model-merging]]
+- Proposes Large Language Model (LLM)-Empowered Co-Evolutionary Model Merging (CEMM) to co-evolve merging algorithms and source models for neural vehicle routing solvers.
+- Uses LLMs to generate merging programs tailored to evolving neural combinatorial optimization models based on task-wise marginal contributions.
+- Maintains a dual-role population using task-wise objectives to preserve specialized capabilities while improving generalist performance across vehicle routing variants.
 
 ## Key Concepts
 
-- [[co-evolutionary-model-merging]]: A framework that jointly co-evolves merging algorithms and source models using LLMs and dual-role populations for neural vehicle routing solvers.
+- [[co-evolutionary-model-merging]]: A framework that co-evolves merging algorithms and source models using LLMs and task-wise marginal contributions to balance specialization and generalization in neural vehicle routing solvers.
 
 ## Archivist Review
 
-Approved the central methodology concept 'Co-Evolutionary Model Merging' and its primary computational efficiency open question, adhering strictly to the scarcity and novelty guidelines.
+The concept 'co-evolutionary-model-merging' already exists in the vault (under synonymous/matching naming) and captures the core technical mechanism well, so it is approved. The open question regarding efficient LLM-driven evolution methods is rejected as standard computational/efficiency future work without a specific unresolved technical bottleneck. No datasets were proposed or approved.
 
 ### Approved Concepts
-- Co-Evolutionary Model Merging: Introduces a novel co-evolutionary framework for model merging that jointly evolves merging algorithms via LLMs and source models for NCO.
+- Co-Evolutionary Model Merging: CEMM introduces a co-evolutionary framework for model merging and source models guided by LLMs to balance specialization and generalization in neural vehicle routing solvers.
 
-### Approved Open Questions
-- Efficient LLM-Driven Evolution Operators: Reducing computational overhead is critical for making LLM-empowered evolutionary model merging practical and environmentally sustainable at scale.
+### Rejected Candidates
+- [open_question] Efficient LLM-Driven Evolution Methods (`efficient-llm-driven-evolution-methods`) - not_novel: Standard boilerplate future work calling for reducing computational overhead and improving efficiency of an LLM-driven search process.
 
 ## Links
 

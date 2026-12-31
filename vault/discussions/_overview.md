@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_17 notes. Highlights: The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and ; Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi_
+_18 notes. Highlights: Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),; The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and _
 
 ### Week 2026-W53
-_2 notes. Highlights: The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and ; Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi_
+_3 notes. Highlights: Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),; The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and _
 
+- [2026-12-31](/discussions/daily/2026-12-31) — Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),
 - [2026-12-29](/discussions/daily/2026-12-29) — The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and 
 - [2026-12-28](/discussions/daily/2026-12-28) — Today’s research batch highlights a powerful overarching theme: **bridging the gap between macro-level stochastic optimi
 
@@ -41,11 +42,3 @@ _3 notes. Highlights: Today’s collection of papers presents a fascinating conv
 - [2026-12-05](/discussions/daily/2026-12-05) — Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation
 - [2026-12-03](/discussions/daily/2026-12-03) — Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin
 - [2026-12-01](/discussions/daily/2026-12-01) — The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large
-
-## 2026-11
-_1 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-_
-
-### Week 2026-W49
-_1 notes. Highlights: Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-_
-
-- [2026-11-30](/discussions/daily/2026-11-30) — Today’s research papers showcase a striking convergence around **combinatorial optimization, vehicle routing, and large-
