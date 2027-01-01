@@ -4,14 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Zone-Tariff Multi-Trip Vehicle Routing with a Heterogeneous Fleet and Type-Dependent Access Charges"
-description: "This paper investigates a multi-trip vehicle routing problem involving a heterogeneous fleet, zone-based tariffs from logistics service providers, and type-dependent access charges for restricted areas like low-emission zones. The authors propose an arc-based formulation and a column-generation method utilizing complete vehicle-days via a Dantzig-Wolfe reformulation. Computational results show that the column-generation approach significantly outperforms the arc-based formulation, yielding optimal solutions on small instances and low optimality gaps on instances up to 60 customers. Furthermore, application to a London-based instance reveals that low-emission zone policies can increase overall transport costs by altering vehicle choices even when the access charges are avoided."
+description: "This paper studies a multi-trip vehicle routing problem featuring a heterogeneous fleet, zone-dependent logistics tariffs, and type-dependent access charges for restricted areas like low-emission zones. To solve this problem, the authors introduce an arc-based formulation and a column-generation algorithm based on a Dantzig-Wolfe reformulation with complete vehicle-days. Computational experiments on instances up to 60 customers demonstrate that the column-generation method significantly outperforms standard arc-based formulations, achieving optimal or near-optimal solutions with low optimality gaps. Additionally, a case study based on London store locations reveals that low-emission zone policies can elevate total transport costs by forcing shifts in vehicle types even when direct access charges are avoided."
 resource: "https://arxiv.org/abs/2612.45541"
 tags:
   - "vehicle-routing-problem"
-  - "operations-research"
   - "logistics"
-  - "mixed-integer-linear-programming"
-timestamp: "2026-12-31T12:54:40Z"
+  - "operations-research"
+timestamp: "2027-01-01T13:24:22Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,10 +30,11 @@ concepts:
 datasets:
   []
 open_questions:
-  []
+  - name: "integrated-route-generation-pricing"
+    description: "Future research should explore integrating advanced route generation mechanisms—such as resource-constrained shortest-path pricing methods that track load, travel length, farthest tariff zone, and area exposures for each vehicle type—within the pricing problem to improve scalability beyond explicit subset enumeration."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:54:40Z"
-created_at: "2026-12-31T12:54:40Z"
+processed_at: "2027-01-01T13:24:22Z"
+created_at: "2027-01-01T13:24:22Z"
 ---
 
 # Zone-Tariff Multi-Trip Vehicle Routing with a Heterogeneous Fleet and Type-Dependent Access Charges
@@ -45,24 +45,32 @@ created_at: "2026-12-31T12:54:40Z"
 
 ## Summary
 
-This paper investigates a multi-trip vehicle routing problem involving a heterogeneous fleet, zone-based tariffs from logistics service providers, and type-dependent access charges for restricted areas like low-emission zones. The authors propose an arc-based formulation and a column-generation method utilizing complete vehicle-days via a Dantzig-Wolfe reformulation. Computational results show that the column-generation approach significantly outperforms the arc-based formulation, yielding optimal solutions on small instances and low optimality gaps on instances up to 60 customers. Furthermore, application to a London-based instance reveals that low-emission zone policies can increase overall transport costs by altering vehicle choices even when the access charges are avoided.
+This paper studies a multi-trip vehicle routing problem featuring a heterogeneous fleet, zone-dependent logistics tariffs, and type-dependent access charges for restricted areas like low-emission zones. To solve this problem, the authors introduce an arc-based formulation and a column-generation algorithm based on a Dantzig-Wolfe reformulation with complete vehicle-days. Computational experiments on instances up to 60 customers demonstrate that the column-generation method significantly outperforms standard arc-based formulations, achieving optimal or near-optimal solutions with low optimality gaps. Additionally, a case study based on London store locations reveals that low-emission zone policies can elevate total transport costs by forcing shifts in vehicle types even when direct access charges are avoided.
 
 ## Key Contributions
 
-- Proposed a Dantzig-Wolfe reformulation and column-generation method based on complete vehicle-days for the zone-tariff multi-trip vehicle routing problem with a heterogeneous fleet.
-- Achieved optimal solutions on instances with 15 customers, with average gaps at most 2.0% for 45 customers and 3.9% for 60 customers, outperforming the standard arc-based formulation.
-- Demonstrated through a London store instance that low-emission zone access charges can increase transport costs even when the charge is never paid, by altering vehicle selection.
+- Formulated a multi-trip vehicle routing problem with a heterogeneous fleet, zone-based tariffs, and type-dependent access charges for restricted areas.
+- Proposed an arc-based formulation and a column-generation method using a Dantzig-Wolfe reformulation where columns represent complete vehicle-days.
+- Demonstrated that the column-generation approach finds optimal solutions for 15-customer instances and maintains average gaps under 3.9% for up to 60 customers, substantially outperforming the standard arc-based formulation.
+- Analyzed the impact of access charges on vehicle composition and showed via a London store case study that low-emission zones can increase transport costs even when charges are avoided by altering vehicle selection.
 
 ## Limitations
 
 Evaluated on instances up to 60 customers.
 
+## Open Questions & Future Work
+
+- [[integrated-route-generation-pricing]]
+
 ## Archivist Review
 
-The paper investigates a specific variant of multi-trip vehicle routing with zone-tariff pricing and access charges. No new vault concepts or non-boilerplate open questions were proposed.
+Approved the open question on integrated route generation pricing as it articulates a distinct scaling bottleneck in column generation for complex vehicle routing problems. No concepts or datasets met the rigorous vault standard for standalone notes.
+
+### Approved Open Questions
+- Integrated Route Generation Pricing: Crucial for overcoming scalability bottlenecks in column generation frameworks for rich vehicle routing problems with complex nonlinear cost structures and access charges.
 
 ### Rejected Candidates
-- [open_question] Advanced Pricing and Branch-and-Price Extensions (`future-work-resource-constrained-pricing-branch-and-price`) - not_novel: Standard future work proposing branch-and-price extensions and pricing problem generalizations for a specific vehicle routing variant.
+- [open_question] Integrated Route Generation Pricing (`integrated-route-generation-pricing`) - other: Approved instead of rejected.
 
 ## Links
 

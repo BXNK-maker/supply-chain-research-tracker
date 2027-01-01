@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Minimax-Optimal Average-Reward RL via $\\lambda$-Targeted Q-Learning"
-description: "This paper studies finite-sample guarantees for Q-learning in average-reward Markov decision processes by introducing $\\lambda$-targeting, an approach that iteratively adjusts the rewards of an auxiliary discounted MDP. The authors establish sample complexity upper bounds for both synchronous and asynchronous settings under the unichain assumption. Furthermore, by incorporating variance reduction, they propose an algorithm that achieves the minimax lower bound for estimating the optimal relative Q-function."
+description: "This paper investigates finite-sample guarantees for Q-learning in average-reward Markov decision processes (AMDPs) by addressing the lack of contraction of the average-reward Bellman operator in the span seminorm. The authors propose $\\lambda$-targeted Q-learning, which iteratively adjusts the rewards of an auxiliary discounted MDP while fixing the discount factor, thereby bypassing approximation bias. Under the unichain assumption, they establish sample complexity upper bounds for both synchronous and asynchronous settings and introduce a variance-reduced algorithm matching the minimax lower bound for estimating the optimal relative Q-function."
 resource: "https://arxiv.org/abs/2612.46828"
 tags:
   - "reinforcement-learning"
   - "inventory-management"
-timestamp: "2026-12-31T12:53:56Z"
+timestamp: "2027-01-01T13:23:25Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,15 +28,14 @@ architectures:
   []
 concepts:
   - name: "lambda-targeted-q-learning"
-    description: "An algorithmic technique for average-reward reinforcement learning that iteratively adjusts rewards of an auxiliary discounted MDP to achieve minimax-optimal sample complexity."
+    description: "A reinforcement learning algorithm that iteratively adjusts the rewards of an auxiliary discounted MDP with a fixed discount factor to solve average-reward Markov decision processes."
 datasets:
   []
 open_questions:
-  - name: "lambda-targeting-weakly-communicating-and-function-approximation"
-    description: "Extend the lambda-targeting framework to average-reward reinforcement learning under weaker assumptions, such as the weakly communicating assumption where the optimal relative Q-function may no longer be unique up to a constant shift, and develop lambda-targeted Q-learning with function approximation to accommodate large or continuous state spaces while addressing the instability associated with bootstrapping, off-policy learning, and function approximation."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:53:56Z"
-created_at: "2026-12-31T12:53:56Z"
+processed_at: "2027-01-01T13:23:25Z"
+created_at: "2027-01-01T13:23:25Z"
 ---
 
 # Minimax-Optimal Average-Reward RL via $\lambda$-Targeted Q-Learning
@@ -47,35 +46,24 @@ created_at: "2026-12-31T12:53:56Z"
 
 ## Summary
 
-This paper studies finite-sample guarantees for Q-learning in average-reward Markov decision processes by introducing $\lambda$-targeting, an approach that iteratively adjusts the rewards of an auxiliary discounted MDP. The authors establish sample complexity upper bounds for both synchronous and asynchronous settings under the unichain assumption. Furthermore, by incorporating variance reduction, they propose an algorithm that achieves the minimax lower bound for estimating the optimal relative Q-function.
+This paper investigates finite-sample guarantees for Q-learning in average-reward Markov decision processes (AMDPs) by addressing the lack of contraction of the average-reward Bellman operator in the span seminorm. The authors propose $\lambda$-targeted Q-learning, which iteratively adjusts the rewards of an auxiliary discounted MDP while fixing the discount factor, thereby bypassing approximation bias. Under the unichain assumption, they establish sample complexity upper bounds for both synchronous and asynchronous settings and introduce a variance-reduced algorithm matching the minimax lower bound for estimating the optimal relative Q-function.
 
 ## Key Contributions
 
-- Established finite-sample guarantees for Q-learning in average-reward MDPs using $\lambda$-targeting under the unichain assumption.
-- Derived sample complexity upper bounds of $\widetilde{O}(|\mathcal{S}||\mathcal{A}|t_{\mathrm{avg}}^4\varepsilon^{-2})$ and $\widetilde{O}(t_{\mathrm{avg}}^4\mu_\wedge^{-1}\varepsilon^{-2}+t_{\mathrm{avg}}t_{\mathrm{mix}}(P_{\pi_b})\mu_{\wedge}^{-1})$ for synchronous and asynchronous settings respectively.
-- Proposed a variance-reduced algorithm that matches the minimax lower bound of $\widetilde{\Theta}(|\mathcal{S}||\mathcal{A}|t_{\mathrm{avg}}^{3}\varepsilon^{-2})$ in estimating the optimal relative $Q$-function.
-
-## Limitations
-
-Evaluated under the unichain assumption and validated primarily through a stylized inventory management setting.
-
-## Open Questions & Future Work
-
-- [[lambda-targeting-weakly-communicating-and-function-approximation]]
+- Introduces $\lambda$-targeted Q-learning, which iteratively adjusts rewards in an auxiliary discounted MDP to eliminate approximation bias while maintaining contraction.
+- Establishes sample complexity upper bounds of $\widetilde{O}(|\mathcal{S}||\mathcal{A}|t_{\mathrm{avg}}^4\varepsilon^{-2})$ and $\widetilde{O}(t_{\mathrm{avg}}^4μ_\wedge^{-1}\varepsilon^{-2}+t_{\mathrm{avg}}t_{\mathrm{mix}}(P_{π_b})μ_{\wedge}^{-1})$ for synchronous and asynchronous settings under the unichain assumption.
+- Proposes a variance-reduced algorithm that matches the minimax lower bound of $\widetilde{\Theta}(|\mathcal{S}||\mathcal{A}|t_{\mathrm{avg}}^{3}\varepsilon^{-2})$ for estimating the relative $Q$-function in average-reward MDPs.
 
 ## Key Concepts
 
-- [[lambda-targeted-q-learning]]: An algorithmic technique for average-reward reinforcement learning that iteratively adjusts rewards of an auxiliary discounted MDP to achieve minimax-optimal sample complexity.
+- [[lambda-targeted-q-learning]]: A reinforcement learning algorithm that iteratively adjusts the rewards of an auxiliary discounted MDP with a fixed discount factor to solve average-reward Markov decision processes.
 
 ## Archivist Review
 
-Approved lambda-targeted q-learning as a core conceptual method for average-reward reinforcement learning and its extension to weakly communicating and function approximation regimes as an open question. Strict limits were maintained on candidate approvals.
+Approved the central methodological contribution 'lambda-targeted-q-learning', which is already represented in the existing vault list and serves as the core algorithmic technique for minimax-optimal average-reward RL. No new datasets met the strict criteria for standalone archival.
 
 ### Approved Concepts
-- λ-Targeted Q-Learning: Introduces a novel mechanism to avoid approximation bias in average-reward Q-learning while maintaining contraction properties.
-
-### Approved Open Questions
-- Lambda-Targeting for Weakly Communicating MDPs: Extending average-reward reinforcement learning guarantees beyond unichain assumptions and incorporating function approximation are critical open frontiers for scaling model-free algorithms to complex, real-world operational and control tasks.
+- $\lambda$-Targeted Q-Learning: Core methodological mechanism proposed to establish sharp finite-sample guarantees and minimax-optimal sample complexity for average-reward reinforcement learning without incurring approximation bias.
 
 ## Links
 

@@ -2,8 +2,16 @@
 
 This file is auto-generated from daily discussion notes.
 
+## 2027-01
+_1 notes. Highlights: Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
+
+### Week 2026-W53
+_1 notes. Highlights: Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
+
+- [2027-01-01](/discussions/daily/2027-01-01) — Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c
+
 ## 2026-12
-_18 notes. Highlights: Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),; The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and _
+_17 notes. Highlights: Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),; The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and _
 
 ### Week 2026-W53
 _3 notes. Highlights: Today's literature reveals a powerful, accelerating trend: the deep hybridization of classical Operations Research (OR),; The latest batch of research highlights a major convergence across operations research (OR), machine learning (ML), and _
@@ -37,8 +45,7 @@ _2 notes. Highlights: The latest body of research highlights a powerful converge
 - [2026-12-12](/discussions/daily/2026-12-12) — The latest batch of research reveals a powerful overarching theme: **the hybridization of classical operations research 
 
 ### Week 2026-W49
-_3 notes. Highlights: Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation; Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin_
+_2 notes. Highlights: Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation; Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin_
 
 - [2026-12-05](/discussions/daily/2026-12-05) — Today’s collection of papers presents a fascinating convergence between **Combinatorial Optimization (CO)**, **Operation
 - [2026-12-03](/discussions/daily/2026-12-03) — Today’s literature offers a rich cross-section of advancements at the intersection of **Operations Research (OR), Combin
-- [2026-12-01](/discussions/daily/2026-12-01) — The latest body of research reflects a powerful convergence of **operations research (OR), graph machine learning, large

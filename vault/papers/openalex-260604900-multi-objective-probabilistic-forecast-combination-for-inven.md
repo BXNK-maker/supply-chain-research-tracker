@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Multi-objective probabilistic forecast combination for inventory demand"
-description: "This paper proposes a multi-objective probabilistic forecast combination framework that jointly optimizes statistical forecast accuracy and downstream inventory decision performance, addressing the mismatch between statistical loss and operational costs. By generating non-dominated candidate solutions, the framework enables decision-makers to select actionable combinations based on their preferences. Empirical evaluations on Walmart retail and Royal Air Force spare parts data demonstrate Pareto improvements over traditional single-objective and weighted-sum approaches."
+description: "This paper proposes a multi-objective probabilistic forecast combination framework designed to bridge the gap between statistical forecast accuracy and operational decision performance in inventory management. By generating non-dominated candidate combinations under nonlinear cost structures, the approach enables decision-makers to select actionable solutions reflecting their operational preferences. Empirical evaluations on retail and spare parts datasets demonstrate Pareto improvements over baseline combination methods, while revealing asymmetric trade-offs between forecast accuracy and inventory cost savings."
 resource: "https://arxiv.org/abs/2606.04900"
 tags:
   - "demand-forecasting"
   - "inventory-management"
   - "operations-research"
   - "time-series"
-timestamp: "2026-12-31T12:55:50Z"
+timestamp: "2027-01-01T13:24:32Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -29,15 +29,15 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "multi-objective-probabilistic-forecast-combination"
-    description: "A multi-objective optimization framework for probabilistic forecast combination that jointly optimizes statistical forecast accuracy and inventory decision performance."
+  []
 datasets:
   []
 open_questions:
-  []
+  - name: "dynamic-pareto-solutions-non-stationary-demand"
+    description: "Develop and evaluate dynamic, time-varying Pareto solution frameworks that continuously adapt combination weights and trade-off frontiers in response to non-stationary demand environments and structural shifts."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:55:50Z"
-created_at: "2026-12-31T12:55:50Z"
+processed_at: "2027-01-01T13:24:32Z"
+created_at: "2027-01-01T13:24:32Z"
 ---
 
 # Multi-objective probabilistic forecast combination for inventory demand
@@ -48,32 +48,32 @@ created_at: "2026-12-31T12:55:50Z"
 
 ## Summary
 
-This paper proposes a multi-objective probabilistic forecast combination framework that jointly optimizes statistical forecast accuracy and downstream inventory decision performance, addressing the mismatch between statistical loss and operational costs. By generating non-dominated candidate solutions, the framework enables decision-makers to select actionable combinations based on their preferences. Empirical evaluations on Walmart retail and Royal Air Force spare parts data demonstrate Pareto improvements over traditional single-objective and weighted-sum approaches.
+This paper proposes a multi-objective probabilistic forecast combination framework designed to bridge the gap between statistical forecast accuracy and operational decision performance in inventory management. By generating non-dominated candidate combinations under nonlinear cost structures, the approach enables decision-makers to select actionable solutions reflecting their operational preferences. Empirical evaluations on retail and spare parts datasets demonstrate Pareto improvements over baseline combination methods, while revealing asymmetric trade-offs between forecast accuracy and inventory cost savings.
 
 ## Key Contributions
 
-- Proposes a multi-objective probabilistic forecast combination framework that jointly optimizes statistical forecast accuracy and downstream inventory decision performance.
-- Generates non-dominated candidate combinations allowing actionable solutions to be selected based on decision-maker preferences.
-- Demonstrates Pareto improvements over individual models, simple averaging, single-objective optimization, and weighted-sum optimization using Walmart retail and Royal Air Force spare parts data.
-- Identifies asymmetric trade-offs where prioritizing forecast accuracy yields notable accuracy gains, whereas prioritizing inventory cost offers limited additional cost savings.
+- Proposes a multi-objective probabilistic forecast combination framework that jointly considers statistical forecast accuracy and inventory decision performance.
+- Generates non-dominated candidate combinations allowing actionable solutions to be selected based on decision-maker preferences under nonlinear cost structures.
+- Demonstrates Pareto improvements over individual models, simple averaging, single-objective optimisation, and weighted-sum optimisation using Walmart and Royal Air Force datasets.
 
 ## Limitations
 
-Potential advantages of Pareto improvements are not fully realized after solution selection, though selected combinations retain favorable performance relative to weighted-sum benchmarks.
+Potential advantages of Pareto-optimal solutions are not fully realized after solution selection, and asymmetric trade-offs exist where prioritizing inventory cost yields limited additional savings compared to prioritizing forecast accuracy.
 
-## Key Concepts
+## Open Questions & Future Work
 
-- [[multi-objective-probabilistic-forecast-combination]]: A multi-objective optimization framework for probabilistic forecast combination that jointly optimizes statistical forecast accuracy and inventory decision performance.
+- [[dynamic-pareto-solutions-non-stationary-demand]]
 
 ## Archivist Review
 
-The central concept of multi-objective probabilistic forecast combination is approved as it is already present in the vault and represents a clear, reusable methodological contribution bridging forecasting and downstream optimization. The open question is rejected because it duplicates existing vault entries regarding non-stationary demand and multi-objective optimization challenges. No datasets qualified for standalone vault entry as they are standard empirical benchmarks used across retail and military supply chain literature.
+Applied strict scarcity and novelty filters. No concepts or datasets met the rigorous threshold for standalone archival notes. One open question addressing dynamic adaptation under non-stationary demand was approved for its relevance to time-series forecasting.
 
-### Approved Concepts
-- Multi-Objective Probabilistic Forecast Combination: Bridges probabilistic forecasting and operational decision-making by jointly optimizing statistical accuracy and decision performance under nonlinear cost structures.
+### Approved Open Questions
+- Dynamic Pareto Solutions for Non-Stationary Demand: Real-world demand distributions are notoriously non-stationary, making static validation windows inadequate for long-term operational deployment.
 
 ### Rejected Candidates
-- [open_question] Scalable and Dynamic Multi-Objective Forecasting (`scalable-dynamic-moo-forecasting`) - duplicate_existing: Overlaps with existing non-stationary demand and multi-objective adaptation themes while bundling multiple distinct future work directions.
+- [open_question] Scalable Multi-Objective Optimization Algorithms (`scalable-moo-forecast-combination`) - low_impact: Standard computational complexity concern for multi-objective optimization algorithms rather than a distinct structural research bottleneck.
+- [open_question] Multi-Echelon Inventory Forecast Combination (`multi-echelon-inventory-forecasting-combination`) - low_impact: A straightforward domain extension from single-item to multi-echelon systems rather than a fundamental conceptual bottleneck.
 
 ## Links
 

@@ -4,15 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective"
-description: "This paper introduces a constraint-handling framework to advance Learning-to-Search (L2S) for vehicle routing problems, overcoming its limitations in handling heterogeneous constraints. The proposed method incorporates an adaptive near-feasible region, granular remove-and-reinsert operators, and active constraint-impact awareness. These components enable MT-L2S, the first L2S-based multi-task solver, which outperforms state-of-the-art classical and neural baselines across 16 diverse VRP variants."
+description: "This paper introduces a constraint-handling framework for Learning-to-Search (L2S) to bridge the gap toward foundation search models for vehicle routing problems. By incorporating an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms classical and neural baselines in solution quality."
 resource: "https://arxiv.org/abs/2612.33022"
 tags:
   - "vehicle-routing-problem"
-  - "neural-routing-solver"
-  - "combinatorial-optimization"
   - "operations-research"
   - "reinforcement-learning"
-timestamp: "2026-12-31T12:52:31Z"
+  - "combinatorial-optimization"
+timestamp: "2027-01-01T13:23:11Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,14 +30,16 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  []
+  - name: "mt-l2s"
+    description: "The first Learning-to-Search-based multi-task solver for routing problems capable of handling complex heterogeneous constraints."
 datasets:
   []
 open_questions:
-  []
+  - name: "scaling-efficiency-in-routing-foundation-models"
+    description: "Investigate advanced dynamic masking strategies and richer search operators to further improve the computational efficiency, scalability, and convergence properties of multi-task learning-to-search routing foundation models across larger and more diverse problem instances."
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:52:31Z"
-created_at: "2026-12-31T12:52:31Z"
+processed_at: "2027-01-01T13:23:11Z"
+created_at: "2027-01-01T13:23:11Z"
 ---
 
 # Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective
@@ -49,21 +50,38 @@ created_at: "2026-12-31T12:52:31Z"
 
 ## Summary
 
-This paper introduces a constraint-handling framework to advance Learning-to-Search (L2S) for vehicle routing problems, overcoming its limitations in handling heterogeneous constraints. The proposed method incorporates an adaptive near-feasible region, granular remove-and-reinsert operators, and active constraint-impact awareness. These components enable MT-L2S, the first L2S-based multi-task solver, which outperforms state-of-the-art classical and neural baselines across 16 diverse VRP variants.
+This paper introduces a constraint-handling framework for Learning-to-Search (L2S) to bridge the gap toward foundation search models for vehicle routing problems. By incorporating an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms classical and neural baselines in solution quality.
 
 ## Key Contributions
 
-- Proposes an adaptive dimensionless near-feasible region to guide exploration across unmasked search landscapes for constrained routing.
-- Introduces a granular remove-and-reinsert operator to prevent cascading constraint violations during iterative search.
-- Equips the search policy with active constraint-impact awareness using analytic lookahead features to anticipate move outcomes.
-- Develops MT-L2S, the first Learning-to-Search based multi-task routing solver, outperforming classical and neural baselines across 16 diverse VRP variants.
+- Proposes a constraint-handling framework for Learning-to-Search (L2S) that addresses adaptive dimensionless near-feasible regions, granular remove-and-reinsert operators, and active constraint-impact awareness.
+- Introduces MT-L2S, the first L2S-based multi-task routing solver capable of handling complex heterogeneous constraints.
+- Evaluates across 16 diverse VRP variants, consistently outperforming state-of-the-art classical and neural baselines in solution quality.
+
+## Limitations
+
+The paper focuses primarily on constraint handling for iterative search paradigms, and scalability across extremely large-scale industry instances requires further investigation.
+
+## Open Questions & Future Work
+
+- [[scaling-efficiency-in-routing-foundation-models]]
+
+## Key Concepts
+
+- [[mt-l2s]]: The first Learning-to-Search-based multi-task solver for routing problems capable of handling complex heterogeneous constraints.
 
 ## Archivist Review
 
-The sole candidate 'mt-l2s' already exists as an approved concept in the vault. Following the vault policy to avoid duplicates and adhere to strict scarcity standards, no new notes are approved.
+Approved MT-L2S as a distinct multi-task learning-to-search framework for routing problems, and retained the scaling efficiency open question. OVRPBLTW was rejected as it represents a problem variant/benchmark class rather than a discrete dataset.
+
+### Approved Concepts
+- MT-L2S: First Learning-to-Search-based multi-task solver for routing problems, serving as a unified foundation search model across 16 diverse VRP variants.
+
+### Approved Open Questions
+- Efficiency and Scalability of Routing Foundation Models: Crucial for reducing computational overhead during inference and scaling search-based neural routing solvers to larger real-world instances.
 
 ### Rejected Candidates
-- [concept] MT-L2S (`mt-l2s`) - duplicate_existing: MT-L2S already exists in the vault under this exact slug and definition.
+- [dataset] OVRPBLTW (`ovrpbltw`) - paper_local: OVRPBLTW is a problem variant/benchmark domain rather than a distinct dataset name.
 
 ## Links
 

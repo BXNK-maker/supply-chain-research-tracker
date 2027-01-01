@@ -4,12 +4,13 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "An FTTE-LGBM-RL Model for Irregular Electricity Price Forecasting"
-description: "This study proposes an FTTE-LGBM-RL model designed to tackle the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework combines feature representation learning via FTTE, base forecasting using LGBM, and residual error adjustment through a reinforcement learning or residual correction component. Experimental evaluations demonstrate that linear residual correction effectively improves forecasting accuracy by significantly reducing standard error metrics compared to initial price forecasts."
+description: "This paper introduces an integrated FTTE-LGBM-RL model to address the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework utilizes FTTE for feature representation, LightGBM (LGBM) for base forecasting, and a reinforcement learning (RL) component for residual error correction. Experimental results show that linear residual correction significantly improves accuracy, reducing MSE, RMSE, and MAE compared to baseline methods."
 resource: "https://arxiv.org/abs/2612.41735"
 tags:
-  - "demand-forecasting"
   - "time-series"
-timestamp: "2026-12-31T12:55:06Z"
+  - "demand-forecasting"
+  - "reinforcement-learning"
+timestamp: "2027-01-01T13:24:24Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -34,8 +35,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:55:06Z"
-created_at: "2026-12-31T12:55:06Z"
+processed_at: "2027-01-01T13:24:24Z"
+created_at: "2027-01-01T13:24:24Z"
 ---
 
 # An FTTE-LGBM-RL Model for Irregular Electricity Price Forecasting
@@ -46,13 +47,17 @@ created_at: "2026-12-31T12:55:06Z"
 
 ## Summary
 
-This study proposes an FTTE-LGBM-RL model designed to tackle the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework combines feature representation learning via FTTE, base forecasting using LGBM, and residual error adjustment through a reinforcement learning or residual correction component. Experimental evaluations demonstrate that linear residual correction effectively improves forecasting accuracy by significantly reducing standard error metrics compared to initial price forecasts.
+This paper introduces an integrated FTTE-LGBM-RL model to address the challenges of irregular electricity price forecasting, which involves weak periodicity, stochastic fluctuations, and sudden price spikes. The framework utilizes FTTE for feature representation, LightGBM (LGBM) for base forecasting, and a reinforcement learning (RL) component for residual error correction. Experimental results show that linear residual correction significantly improves accuracy, reducing MSE, RMSE, and MAE compared to baseline methods.
 
 ## Key Contributions
 
-- Proposes an FTTE-LGBM-RL model integrating feature representation, base forecasting, and residual correction for irregular electricity price forecasting.
-- Demonstrates that linear residual correction on top of the FTTE and LGBM framework reduces MSE, RMSE, and MAE by approximately 4.03%, 2.03%, and 16.36%, while increasing R2 by about 1.24%.
-- Evaluates feature layer selection, feature fusion, feature weighting, and various residual correction methods to identify optimal configurations for electricity price and demand forecasting.
+- Proposes an integrated FTTE-LGBM-RL model for forecasting irregular electricity prices characterized by weak periodicity, stochastic fluctuations, and price spikes.
+- Combines feature representation learning via FTTE, base forecasting via LightGBM (LGBM), and residual correction via a reinforcement learning (RL) component.
+- Demonstrates that linear residual correction reduces MSE, RMSE, and MAE by 4.03%, 2.03%, and 16.36% respectively, while improving R2 by 1.24% compared to initial price forecasts incorporating demand information.
+
+## Archivist Review
+
+No concepts or datasets met the strict criteria for standalone archival notes.
 
 ## Links
 

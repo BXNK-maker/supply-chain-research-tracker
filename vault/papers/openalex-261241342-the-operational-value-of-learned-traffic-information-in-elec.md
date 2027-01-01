@@ -4,15 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging"
-description: "This paper investigates the operational value of incorporating learned traffic uncertainty characteristics into electric vehicle routing and recharging optimization. Using floating-car data, the authors capture time-dependent travel times, variability, and spatial correlations, integrating them into a learning-enhanced adaptive large neighborhood search (ALNS). Out-of-sample evaluations demonstrate that learned uncertainty significantly reduces route infeasibility and operational loss compared to standard mean-based baselines."
+description: "This paper investigates how learned traffic uncertainty impacts electric vehicle routing, recharging decisions, and path selection under time windows and battery constraints. The authors incorporate learned time-dependent travel-time patterns, variability, and spatial correlations into an adaptive large neighborhood search (ALNS) algorithm. Out-of-sample evaluations on real urban floating-car data reveal that incorporating learned uncertainty substantially reduces route infeasibility compared to mean-based planning. Furthermore, the results demonstrate that the operational value of traffic learning depends critically on the coordination between routing decisions and path selection."
 resource: "https://arxiv.org/abs/2612.41342"
 tags:
   - "vehicle-routing-problem"
+  - "logistics"
   - "operations-research"
-  - "routing-solver"
-  - "stochastic-demands"
-  - "demand-forecasting"
-timestamp: "2026-12-31T12:54:12Z"
+  - "time-series"
+timestamp: "2027-01-01T13:23:35Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -39,8 +38,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2026-12-31T12:54:12Z"
-created_at: "2026-12-31T12:54:12Z"
+processed_at: "2027-01-01T13:23:35Z"
+created_at: "2027-01-01T13:23:35Z"
 ---
 
 # The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging
@@ -51,25 +50,18 @@ created_at: "2026-12-31T12:54:12Z"
 
 ## Summary
 
-This paper investigates the operational value of incorporating learned traffic uncertainty characteristics into electric vehicle routing and recharging optimization. Using floating-car data, the authors capture time-dependent travel times, variability, and spatial correlations, integrating them into a learning-enhanced adaptive large neighborhood search (ALNS). Out-of-sample evaluations demonstrate that learned uncertainty significantly reduces route infeasibility and operational loss compared to standard mean-based baselines.
+This paper investigates how learned traffic uncertainty impacts electric vehicle routing, recharging decisions, and path selection under time windows and battery constraints. The authors incorporate learned time-dependent travel-time patterns, variability, and spatial correlations into an adaptive large neighborhood search (ALNS) algorithm. Out-of-sample evaluations on real urban floating-car data reveal that incorporating learned uncertainty substantially reduces route infeasibility compared to mean-based planning. Furthermore, the results demonstrate that the operational value of traffic learning depends critically on the coordination between routing decisions and path selection.
 
 ## Key Contributions
 
-- Learned traffic uncertainty characteristics (time-dependent patterns, variability, and spatial correlations) incorporated into an adaptive large neighborhood search reduce the infeasible-route rate from 9.56% to 2.02% compared to mean-based planning.
-- Route-aware path selection between consecutive stops reduces penalized operational loss by 4.8% relative to the free-flow shortest-path baseline.
-- Demonstrated that same-day traffic information provides only limited further improvements compared to robust learned historical representations.
-
-## Limitations
-
-Evaluated primarily on floating-car data from a specific urban road network context; exact operational gains depend on the interaction between routing flexibility and traffic variability.
+- Investigates the operational value of different characteristics of learned traffic uncertainty in electric vehicle routing and recharging problems.
+- Integrates learned time-dependent travel-time patterns, variability, and correlations into an adaptive large neighborhood search (ALNS) framework.
+- Out-of-sample evaluation on seven unseen traffic days demonstrates that learned uncertainty reduces the infeasible-route rate from 9.56% to 2.02% compared to mean-based planning.
+- Shows that route-aware path selection reduces penalized operational loss by 4.8% relative to the free-flow shortest-path baseline.
 
 ## Archivist Review
 
-The proposed concept of learning-enhanced ALNS represents an application of a standard metaheuristic to electric vehicle routing rather than a universally reusable architectural primitive. The open question is a standard request for further empirical evaluations across cities, seasons, and fleets. Both candidates are rejected in accordance with our strict selection policy.
-
-### Rejected Candidates
-- [concept] Learning-Enhanced Adaptive Large Neighborhood Search (`learning-enhanced-adaptive-large-neighborhood-search`) - subcomponent_of_broader_mechanism: Adaptive Large Neighborhood Search (ALNS) is a standard metaheuristic in vehicle routing, and combining it with learned parameters is application-specific rather than a standalone vault-worthy paradigm.
-- [open_question] Transferability and Dynamic Reoptimization in EV Routing (`transferability-and-dynamic-reoptimization-in-ev-routing`) - generic: Combines routine empirical transferability across cities/seasons with standard dynamic reoptimization requests, lacking a specific architectural or algorithmic bottleneck.
+No concepts or datasets met the strict reusability and importance bar for permanent vault notes, as the methods and datasets are standard instantiations within vehicle routing and traffic modeling.
 
 ## Links
 
