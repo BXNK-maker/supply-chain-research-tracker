@@ -3,11 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2027-01
-_1 notes. Highlights: Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
+_2 notes. Highlights: The latest research reflects a powerful, convergent trend: **the deep integration of learning-based paradigms (Large Lan; Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
 
 ### Week 2026-W53
-_1 notes. Highlights: Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
+_2 notes. Highlights: The latest research reflects a powerful, convergent trend: **the deep integration of learning-based paradigms (Large Lan; Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c_
 
+- [2027-01-02](/discussions/daily/2027-01-02) — The latest research reflects a powerful, convergent trend: **the deep integration of learning-based paradigms (Large Lan
 - [2027-01-01](/discussions/daily/2027-01-01) — Today's batch of papers highlights a powerful, accelerating trend across supply chain management, urban logistics, and c
 
 ## 2026-12

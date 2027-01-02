@@ -4,12 +4,12 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures"
-description: "This paper provides a unified conceptual framework for analyzing supply chain disruptions by differentiating them from supply chain uncertainty, classifying their origins, and examining propagation dynamics such as the ripple effect. As its central contribution, the chapter reviews and formulates operational metrics for resilience assessment, including time-to-recovery, performance loss, and aggregate resilience indices. The work bridges conceptual definitions with formal operations research methodologies to guide the practical design of recovery targets and performance benchmarks."
+description: "This chapter provides a unified conceptual framework for analyzing supply chain disruptions by defining disruptions relative to uncertainty, classifying their origins, and examining propagation impacts like the ripple effect. As its central contribution, the paper reviews operations research formulations for assessing supply chain resilience, focusing on metrics such as time-to-recovery, performance loss, and resilience indices. The analysis addresses the analytical distinction between measuring specific disruptions and evaluating overall network resilience."
 resource: "https://arxiv.org/abs/2612.38529"
 tags:
   - "supply-chain-disruptions"
   - "operations-research"
-timestamp: "2027-01-01T13:22:20Z"
+timestamp: "2027-01-02T11:53:31Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -30,8 +30,8 @@ datasets:
 open_questions:
   []
 skill: "GeneralMLSkill"
-processed_at: "2027-01-01T13:22:20Z"
-created_at: "2027-01-01T13:22:20Z"
+processed_at: "2027-01-02T11:53:31Z"
+created_at: "2027-01-02T11:53:31Z"
 ---
 
 # Disruptions in Supply Chains: Definition, Origins, and Assessment Measures
@@ -42,25 +42,25 @@ created_at: "2027-01-01T13:22:20Z"
 
 ## Summary
 
-This paper provides a unified conceptual framework for analyzing supply chain disruptions by differentiating them from supply chain uncertainty, classifying their origins, and examining propagation dynamics such as the ripple effect. As its central contribution, the chapter reviews and formulates operational metrics for resilience assessment, including time-to-recovery, performance loss, and aggregate resilience indices. The work bridges conceptual definitions with formal operations research methodologies to guide the practical design of recovery targets and performance benchmarks.
+This chapter provides a unified conceptual framework for analyzing supply chain disruptions by defining disruptions relative to uncertainty, classifying their origins, and examining propagation impacts like the ripple effect. As its central contribution, the paper reviews operations research formulations for assessing supply chain resilience, focusing on metrics such as time-to-recovery, performance loss, and resilience indices. The analysis addresses the analytical distinction between measuring specific disruptions and evaluating overall network resilience.
 
 ## Key Contributions
 
-- Develops a unified conceptual perspective of supply chain disruptions organized around definition, origin classification, consequence propagation, and resilience assessment.
-- Classifies disruption origins into natural disasters, geopolitical shocks, technological failures, supplier vulnerabilities, and demand volatility.
-- Presents formal operations research formulations for time-to-recovery, performance loss, and resilience indices.
+- Develops a unified conceptual perspective on supply chain disruptions by differentiating disruptions from supply chain uncertainty.
+- Classifies disruptions by origin across natural disasters, geopolitical shocks, technological failures, supplier vulnerabilities, and demand volatility.
+- Analyzes disruption consequences by distinguishing vertical depth of impact from horizontal network propagation via the ripple effect.
+- Reviews operations research formulations of supply chain resilience metrics including time-to-recovery, performance loss, and resilience indices.
 
 ## Limitations
 
-The paper is a conceptual and methodological review chapter rather than an empirical study.
+The paper provides a conceptual review and taxonomy rather than an empirical evaluation on large-scale industrial datasets.
 
 ## Archivist Review
 
-The paper is a conceptual review and taxonomy chapter on supply chain disruptions. It does not introduce novel machine learning architectures, algorithms, or broadly reusable ML methodologies. The proposed open questions relate specifically to supply chain management definitions and metrics rather than general ML or algorithmic bottlenecks. Therefore, no concepts or open questions are approved for the vault.
+The paper is a conceptual review chapter on supply chain disruptions and operations research metrics rather than introducing a novel machine learning architecture, method, or dataset. Therefore, no standalone vault notes are approved.
 
 ### Rejected Candidates
-- [open_question] Standardization of Supply Chain Resilience Metrics (`standardization-of-resilience-metrics`) - low_impact: Too domain-specific to supply chain management rather than general machine learning or operations research methodology.
-- [open_question] Unified Indices for Structural and Performance Measures (`integration-of-structural-and-performance-measures`) - low_impact: Represents a localized supply chain measurement question rather than a fundamental algorithmic or modeling bottleneck.
+- [open_question] Standardization of Resilience Metrics (`standardization-of-resilience-metrics-in-supply-chains`) - low_impact: This open question calls for standardization in literature rather than highlighting a specific, technically deep unresolved mechanism or algorithmic bottleneck.
 
 ## Links
 

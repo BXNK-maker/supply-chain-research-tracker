@@ -4,14 +4,14 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective"
-description: "This paper introduces a constraint-handling framework for Learning-to-Search (L2S) to bridge the gap toward foundation search models for vehicle routing problems. By incorporating an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms classical and neural baselines in solution quality."
+description: "This paper presents a constraint-handling framework that extends Learning-to-Search (L2S) for vehicle routing problems to support complex, heterogeneous constraints and multi-task generalisation. By introducing adaptive near-feasible region exploration, granular remove-and-reinsert operators, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task routing solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality, marking a step toward foundation search models in neural combinatorial optimization."
 resource: "https://arxiv.org/abs/2612.33022"
 tags:
   - "vehicle-routing-problem"
+  - "neural-routing-solver"
   - "operations-research"
   - "reinforcement-learning"
-  - "combinatorial-optimization"
-timestamp: "2027-01-01T13:23:11Z"
+timestamp: "2027-01-02T11:55:41Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -31,15 +31,14 @@ architectures:
   []
 concepts:
   - name: "mt-l2s"
-    description: "The first Learning-to-Search-based multi-task solver for routing problems capable of handling complex heterogeneous constraints."
+    description: "The first Learning-to-Search-based multi-task solver for vehicle routing problems capable of handling diverse constraints across multiple problem variants."
 datasets:
   []
 open_questions:
-  - name: "scaling-efficiency-in-routing-foundation-models"
-    description: "Investigate advanced dynamic masking strategies and richer search operators to further improve the computational efficiency, scalability, and convergence properties of multi-task learning-to-search routing foundation models across larger and more diverse problem instances."
+  []
 skill: "GeneralMLSkill"
-processed_at: "2027-01-01T13:23:11Z"
-created_at: "2027-01-01T13:23:11Z"
+processed_at: "2027-01-02T11:55:41Z"
+created_at: "2027-01-02T11:55:41Z"
 ---
 
 # Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective
@@ -50,38 +49,32 @@ created_at: "2027-01-01T13:23:11Z"
 
 ## Summary
 
-This paper introduces a constraint-handling framework for Learning-to-Search (L2S) to bridge the gap toward foundation search models for vehicle routing problems. By incorporating an adaptive near-feasible region, a granular remove-and-reinsert operator, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms classical and neural baselines in solution quality.
+This paper presents a constraint-handling framework that extends Learning-to-Search (L2S) for vehicle routing problems to support complex, heterogeneous constraints and multi-task generalisation. By introducing adaptive near-feasible region exploration, granular remove-and-reinsert operators, and active constraint-impact awareness, the authors develop MT-L2S, the first L2S-based multi-task routing solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality, marking a step toward foundation search models in neural combinatorial optimization.
 
 ## Key Contributions
 
-- Proposes a constraint-handling framework for Learning-to-Search (L2S) that addresses adaptive dimensionless near-feasible regions, granular remove-and-reinsert operators, and active constraint-impact awareness.
-- Introduces MT-L2S, the first L2S-based multi-task routing solver capable of handling complex heterogeneous constraints.
-- Evaluates across 16 diverse VRP variants, consistently outperforming state-of-the-art classical and neural baselines in solution quality.
+- Proposes a constraint-handling framework that enhances Learning-to-Search (L2S) for vehicle routing problems across three perspectives: adaptive near-feasible region exploration, granular remove-and-reinsert operators, and active constraint-impact awareness lookahead features.
+- Introduces MT-L2S, the first L2S-based multi-task solver capable of handling heterogeneous constraints across complex vehicle routing variants.
+- Evaluates MT-L2S across 16 diverse VRP variants (including OVRPBLTW), consistently outperforming state-of-the-art classical and neural baselines in solution quality.
 
 ## Limitations
 
-The paper focuses primarily on constraint handling for iterative search paradigms, and scalability across extremely large-scale industry instances requires further investigation.
-
-## Open Questions & Future Work
-
-- [[scaling-efficiency-in-routing-foundation-models]]
+Limitations are not explicitly detailed in the abstract, though the framework focuses primarily on expanding single-task L2S to multi-task routing under complex constraints.
 
 ## Key Concepts
 
-- [[mt-l2s]]: The first Learning-to-Search-based multi-task solver for routing problems capable of handling complex heterogeneous constraints.
+- [[mt-l2s]]: The first Learning-to-Search-based multi-task solver for vehicle routing problems capable of handling diverse constraints across multiple problem variants.
 
 ## Archivist Review
 
-Approved MT-L2S as a distinct multi-task learning-to-search framework for routing problems, and retained the scaling efficiency open question. OVRPBLTW was rejected as it represents a problem variant/benchmark class rather than a discrete dataset.
+Approved MT-L2S as it is already present in the vault and represents a significant milestone as the first multi-task learning-to-search solver. Rejected the subcomponent concept and the computational scalability open question as standard performance/efficiency concerns.
 
 ### Approved Concepts
-- MT-L2S: First Learning-to-Search-based multi-task solver for routing problems, serving as a unified foundation search model across 16 diverse VRP variants.
-
-### Approved Open Questions
-- Efficiency and Scalability of Routing Foundation Models: Crucial for reducing computational overhead during inference and scaling search-based neural routing solvers to larger real-world instances.
+- MT-L2S: It represents the first Learning-to-Search-based multi-task solver for vehicle routing problems, establishing a foundational search model paradigm.
 
 ### Rejected Candidates
-- [dataset] OVRPBLTW (`ovrpbltw`) - paper_local: OVRPBLTW is a problem variant/benchmark domain rather than a distinct dataset name.
+- [concept] Adaptive Dimensionless Near-Feasible Region (`adaptive-dimensionless-near-feasible-region`) - subcomponent_of_broader_mechanism: Subcomponent of the broader constraint-handling framework proposed for L2S.
+- [open_question] Scalability and Efficiency of Iterative Inference (`scalability-and-efficiency-of-iterative-inference`) - not_novel: Routine computational scalability and efficiency limitations for iterative inference models.
 
 ## Links
 

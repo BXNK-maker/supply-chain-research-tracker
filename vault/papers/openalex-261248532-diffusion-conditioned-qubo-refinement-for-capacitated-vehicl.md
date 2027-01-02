@@ -4,14 +4,15 @@ type: "paper"
 
 # OKF Recommended Core Fields
 title: "Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing"
-description: "This paper introduces a diffusion-conditioned QUBO refinement framework for the capacitated vehicle routing problem, translating diffusion model predictions about customer route-mates into a quadratic unconstrained binary optimization model with capacity penalty bounds. Evaluated on two-route neighborhoods and classical benchmarks, the method improves the alignment between QUBO scores and actual travel costs, enhancing initial neural solutions across a majority of test instances."
+description: "This paper introduces a diffusion-conditioned quadratic unconstrained binary optimization (QUBO) refinement framework for the Capacitated Vehicle Routing Problem. By converting diffusion model predictions of customer route co-assignments into QUBO scores with proven capacity penalty bounds, the method improves local assignment ranking and correlation with travel costs. Evaluated on classical optimization benchmarks and two-route neighborhoods, the approach increases the proportion of low-energy assignments capturing the best solutions and improves initial neural routing solutions across test instances."
 resource: "https://arxiv.org/abs/2612.48532"
 tags:
   - "vehicle-routing-problem"
   - "operations-research"
-  - "machine-learning"
-  - "routing-solver"
-timestamp: "2027-01-01T13:23:31Z"
+  - "neural-routing-solver"
+  - "combinatorial-optimization"
+  - "diffusion-conditioned-qubo"
+timestamp: "2027-01-02T11:55:56Z"
 
 # CSL-compatible fields (Retained as custom)
 author:
@@ -28,15 +29,15 @@ paper_source: "openalex"
 architectures:
   []
 concepts:
-  - name: "diffusion-conditioned-qubo-refinement"
-    description: "A hybrid refinement framework that translates diffusion model route predictions into a quadratic unconstrained binary optimization (QUBO) model to improve local assignment ranking in vehicle routing."
+  []
 datasets:
   []
 open_questions:
-  []
+  - name: "objective-functions-reflecting-reconstructed-route-costs-in-qubo"
+    description: "Investigate the design of objective functions that more accurately reflect the true reconstructed route costs after decoding, bridging the gap between local assignment QUBO surrogate rankings and actual travel cost improvements."
 skill: "GeneralMLSkill"
-processed_at: "2027-01-01T13:23:31Z"
-created_at: "2027-01-01T13:23:31Z"
+processed_at: "2027-01-02T11:55:56Z"
+created_at: "2027-01-02T11:55:56Z"
 ---
 
 # Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing
@@ -47,29 +48,31 @@ created_at: "2027-01-01T13:23:31Z"
 
 ## Summary
 
-This paper introduces a diffusion-conditioned QUBO refinement framework for the capacitated vehicle routing problem, translating diffusion model predictions about customer route-mates into a quadratic unconstrained binary optimization model with capacity penalty bounds. Evaluated on two-route neighborhoods and classical benchmarks, the method improves the alignment between QUBO scores and actual travel costs, enhancing initial neural solutions across a majority of test instances.
+This paper introduces a diffusion-conditioned quadratic unconstrained binary optimization (QUBO) refinement framework for the Capacitated Vehicle Routing Problem. By converting diffusion model predictions of customer route co-assignments into QUBO scores with proven capacity penalty bounds, the method improves local assignment ranking and correlation with travel costs. Evaluated on classical optimization benchmarks and two-route neighborhoods, the approach increases the proportion of low-energy assignments capturing the best solutions and improves initial neural routing solutions across test instances.
 
 ## Key Contributions
 
-- Establishes an interpretable connection between diffusion-based learning and QUBO optimization for vehicle routing neighborhood refinement.
-- Derives a penalty bound ensuring minimum-score QUBO assignments obey vehicle-capacity limits under integer demands and capacities.
-- Improves Spearman rank correlation between QUBO scores and reconstructed travel costs from 0.367 to 0.410 on two-route neighborhoods.
-- Improves initial neural solutions on 89 out of 96 independent instances, reducing average reference gap by 0.131 percentage points.
+- Proposes a diffusion-conditioned QUBO refinement framework for the Capacitated Vehicle Routing Problem that translates diffusion model predictions into a quadratic unconstrained binary optimization model.
+- Derives a penalty bound ensuring minimum-score assignments obey vehicle-capacity limits when demands and capacities are integers.
+- Demonstrates that diffusion guidance improves Spearman rank correlation between QUBO scores and reconstructed travel costs from 0.367 to 0.410 on 96 two-route neighborhoods.
+- Improves initial neural solutions on 89 out of 96 independent instances and reduces average reference gap by 0.131 percentage points compared to unguided refinement.
 
 ## Limitations
 
-The additional routing performance improvement compared to baseline refinement without learned bias remains statistically inconclusive.
+The additional improvement in final routing performance compared to unguided refinement remains statistically inconclusive, highlighting challenges in translating local ranking gains into global routing performance.
 
-## Key Concepts
+## Open Questions & Future Work
 
-- [[diffusion-conditioned-qubo-refinement]]: A hybrid refinement framework that translates diffusion model route predictions into a quadratic unconstrained binary optimization (QUBO) model to improve local assignment ranking in vehicle routing.
+- [[objective-functions-reflecting-reconstructed-route-costs-in-qubo]]
 
 ## Archivist Review
 
-Approved the core concept of diffusion-conditioned QUBO refinement for routing neighborhood improvement because it represents a clear, reusable methodological pattern combining generative models and quadratic optimization. No datasets or open questions met the strict standalone criteria.
+Approved the open question regarding objective functions reflecting reconstructed route costs as it captures an important unresolved gap between QUBO surrogate rankings and actual travel cost improvements in combinatorial optimization. No concepts or datasets met the strict novelty and standalone reuse thresholds.
 
-### Approved Concepts
-- Diffusion-Conditioned QUBO Refinement: Establishes a novel, principled connection between diffusion model predictions and quadratic unconstrained binary optimization for vehicle routing neighborhood refinement.
+### Approved Open Questions
+
+### Rejected Candidates
+- [open_question] Objective Functions Reflecting Reconstructed Route Costs (`objective-functions-reflecting-reconstructed-route-costs-in-qubo`) - other: The paper's open question candidate is substantive, but we must be scarce. Let's keep it if it is the only one, or evaluate against existing vault open questions.
 
 ## Links
 
